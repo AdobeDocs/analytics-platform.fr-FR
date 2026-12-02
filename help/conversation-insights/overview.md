@@ -30,12 +30,12 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: b8df7948f34976921078790fe74b57bf4489173b
 workflow-type: tm+mt
-source-wordcount: '1117'
+source-wordcount: '1179'
 ht-degree: 1%
 ---
-# Informations sur la conversation
+# Statistiques de conversation
 
 {{release-limited-testing}}
 
@@ -60,15 +60,20 @@ Avec les informations de conversation, vous pouvez comprendre :
 
 Vous pouvez déterminer les performances de vos agents par rapport aux directives, le degré de respect des directives de la marque par les agents et si les résultats justifient le coût de fonctionnement des agents.
 
+>[!IMPORTANT]
+>
+>Il vous incombe de vous assurer que les données de conversation que vous fournissez à Adobe sont conformes à vos obligations en matière de confidentialité et de protection des données applicables, y compris la suppression ou le traitement des informations d’identification personnelle (PII) si nécessaire. Adobe n’analyse pas les données de conversation à la recherche d’informations d’identification personnelles ou d’autres informations sensibles et n’assainit pas, ne supprime pas ou ne supprime pas automatiquement ces informations des données que vous fournissez.
+
+
 
 ## Concepts
 
-À un niveau élevé dans les informations sur la conversation, une [conversation](#conversation) est une séquence de [tours](#turn) corrélés. Chaque tour peut avoir des événements [invite](#prompt), [réponse](#response) et [retour](#feedback) délivrés indépendamment. Les [signaux](#signal) sont des observations structurées dérivées de la conversation, tandis que le jeu de données combiné rassemble les événements et les signaux sources pour la création de rapports.
+À un niveau élevé dans les informations sur la conversation, une [conversation](#conversation) est une séquence de [tours](#turn) corrélés. Chaque tour peut avoir indépendamment diffusé [invite](#prompt), [réponse](#response) et [commentaires](#feedback) événements. [Les signaux](#signal) sont des observations structurées dérivées de la conversation, tandis que le jeu de données combiné rassemble les événements et signaux sources pour la création de rapports.
 
 Conversation Insights analyse les interactions des agents à deux niveaux :
 
-* Niveau [Conversation](#conversation) : interaction complète entre un utilisateur et un agent, qui contient plusieurs tours.
-* [Niveau tour](#turn) : un cycle d’interaction au sein de cette conversation, composé d’une invite utilisateur et d’une réponse de l’agent.
+* [Niveau de conversation](#conversation) : interaction complète entre un utilisateur et un agent, qui comporte plusieurs tours.
+* [Tourner](#turn) niveau : un cycle d’interaction dans cette conversation, composé d’une invite utilisateur et d’une réponse de l’agent.
 
 L’application ou le service de l’agent émet des événements d’expérience liés à la conversation dans Experience Platform. Les données d’événement d’invite, de réponse et de retour peuvent arriver indépendamment. Les services Platform corrélent et fusionnent ces événements dans un enregistrement au niveau du tour, enrichissent éventuellement les données avec les signaux extraits et rendent les données obtenues disponibles pour la création de rapports Customer Journey Analytics.
 
@@ -83,7 +88,7 @@ Une conversation est le niveau de conteneur ou de regroupement. Ce conteneur est
 * Comment le sentiment a-t-il changé au cours d’une conversation ?
 * Quelles conversations ont finalement abouti à une conversion ?
 
-Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [conversation](./implement.md#conversation) dans la documentation [&#x200B; Implémenter des informations sur la conversation](./implement.md).
+Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [conversation](./implement.md#conversation) dans la documentation [Implémenter les informations de conversation](./implement.md).
 
 ### Tourner
 
@@ -97,7 +102,7 @@ Un virage typique consiste à :
 
 Le tour est l’objet analytique principal à des fins de création de rapports. Le service de mélangeur de conversation combine les informations disponibles sur les invites, les réponses, les retours et les signaux dans des enregistrements au niveau du tour.
 
-Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [tourner](./implement.md#turn) dans la documentation [Implémenter des informations de conversation](./implement.md).
+Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [turn](./implement.md#turn) dans la documentation [Implémenter les informations de conversation](./implement.md).
 
 ### Invite
 
@@ -117,7 +122,7 @@ L’invite est l’entrée principale à partir de laquelle les informations de 
 * Sentiment de l’utilisateur
 * Autres signaux pris en charge
 
-Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [prompt](./implement.md#prompt) dans la documentation [Implémenter des informations sur les conversations](./implement.md).
+Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [prompt](./implement.md#prompt) dans la documentation [Implémenter les informations de conversation](./implement.md).
 
 ### Réponse
 
@@ -133,7 +138,7 @@ Une réponse contient souvent différents types de contenu. Par exemple :
 
 Cette distinction est utile, car l’analyse doit séparer la réponse principale des liens, citations, publicités ou autres composants de réponse annexes.
 
-Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [response](./implement.md#response) dans la documentation [Implémenter des informations sur les conversations](./implement.md).
+Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [response](./implement.md#response) dans la documentation [Implémenter des informations sur la conversation](./implement.md).
 
 ### Commentaires
 
@@ -148,13 +153,13 @@ Le retour d’informations peut contenir :
 
 Les commentaires ne sont pas nécessairement disponibles en même temps que l’invite ou la réponse. Vous pouvez envoyer le retour d’informations ultérieurement à partir de l’application ou du service de l’agent, une fois que l’utilisateur a évalué la réponse.
 
-Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [feedback](./implement.md#feedback) dans la documentation [Implémenter des informations sur les conversations](./implement.md).
+Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [feedback](./implement.md#feedback) dans la documentation [Implémenter les informations de conversation](./implement.md).
 
 ### Signal
 
 Un signal est une observation analytique structurée du contenu de la conversation. Le service d&#39;extraction de signaux extrait des signaux.
 
-Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [signal](./implement.md#signal) dans la documentation [Implémenter des informations de conversation](./implement.md).
+Pour plus d’informations sur l’implémentation, reportez-vous à l’objet [signal](./implement.md#signal) dans la documentation [Implémenter les informations de conversation](./implement.md).
 
 
 ### Agent
@@ -176,14 +181,14 @@ Conversation Insights repose sur trois fonctionnalités principales :
 * **Extraction des signaux et fusion des conversations** : transforme les invites et les réponses non structurées (également appelées conversions) en points de données à signaler, comme l’intention et le sentiment. Pour que les utilisateurs puissent créer des rapports sur ces points de données à grande échelle.
 * **Reporting** : pour déterminer l’efficacité et le retour sur investissement d’un agent, analysez les conversations à grande échelle dans le cadre du parcours client.
 
-Le processus global de collecte de données, d&#39;extraction de signaux et de mixage de conversations est décrit ci-dessous.
+Le processus global de collecte de données, d&#39;extraction de signaux et de mixage de conversations est décrit dans la section suivante.
 
-![Illustration de la conversation et de son fonctionnement](assets/conversation-insights.png){zoomable="yes"}
+![Illustration De La Fonctionnement De Conversation Insights](assets/conversation-insights.png){zoomable="yes"}
 
 | | Description |
 |---|---|
-| 1 | Vous instrumentez votre application ou service d’agent pour créer des événements contenant des jeux de données d’invites ![CommentText](/help/assets/icons2/CommentText.svg), de réponses ![CommentReply](/help/assets/icons2/CommentReply.svg) et de commentaires ![Commentaires](/help/assets/icons2/Feedback.svg).<br/>Pour plus d’informations sur la manière d’instrumenter votre application ou service d’agent, reportez-vous à la [documentation d’implémentation](./implement.md). |
-| 2 | Le service d’extraction de signal extrait les signaux des invites ![CommentText](/help/assets/icons2/CommentText.svg), des réponses ![CommentReply](/help/assets/icons2/CommentReply.svg) et des jeux de données de retour ![Feedback](/help/assets/icons2/Feedback.svg) en tant qu’événements de signal ![OnAir](/help/assets/icons/OnAir.svg) et stocke ces événements de signal dans un nouveau jeu de données.<br>Cette étape est implémentée dans le cadre de la définition d’une [configuration Insights de conversation](./configure.md). |
-| 3 | Le service de mélangeur de conversation fusionne les événements des invites ![CommentText](/help/assets/icons2/CommentText.svg), des réponses ![CommentReply](/help/assets/icons2/CommentReply.svg), des commentaires ![Feedback](/help/assets/icons2/Feedback.svg) et des signaux ![OnAir](/help/assets/icons/OnAir.svg) des jeux de données d’événement et génère les événements ![Merge](/help/assets/icons/Merge.svg)mélangés dans un nouveau jeu de données.<br>Cette étape est implémentée dans le cadre de la définition d’une [configuration Insights de conversation](./configure.md). |
-| 4 | Le jeu de données ![Fusion](/help/assets/icons/Merge.svg) fusionné fait alors partie de la connexion et les composants définis dans le schéma utilisé pour le jeu de données fusionné font partie de la vue de données.<br>Cette étape est implémentée dans le cadre de la définition d’une [configuration Insights de conversation](./configure.md). |
+| 1 | Vous instrumentez votre application ou service d’agent pour créer des événements contenant des jeux de données d’invites ![CommentText](/help/assets/icons2/CommentText.svg), de réponses ![CommentReply](/help/assets/icons2/CommentReply.svg) et de commentaires ![Commentaires](/help/assets/icons2/Feedback.svg).<br/>Pour plus d&#39;informations sur la manière d&#39;instrumenter votre application ou service agent, consultez la [documentation d&#39;implémentation](./implement.md). |
+| 2 | Le service d’extraction de signal extrait les signaux des invites ![CommentText](/help/assets/icons2/CommentText.svg), des réponses ![CommentReply](/help/assets/icons2/CommentReply.svg) et des jeux de données de retour ![Feedback](/help/assets/icons2/Feedback.svg) en tant qu’événements de signal ![OnAir](/help/assets/icons/OnAir.svg) et stocke ces événements de signal dans un nouveau jeu de données.<br>Cette étape est implémentée dans le cadre de la définition d’une [configuration des informations de conversation](./configure.md). |
+| 3 | Le service de mélangeur de conversations fusionne les événements des invites ![CommentText](/help/assets/icons2/CommentText.svg), des réponses ![CommentReply](/help/assets/icons2/CommentReply.svg), des commentaires ![Feedback](/help/assets/icons2/Feedback.svg) et des signaux des jeux de données d’événement ![OnAir](/help/assets/icons/OnAir.svg) et génère les événements ![Merge](/help/assets/icons/Merge.svg) fusionnés dans un nouveau jeu de données.<br>Cette étape est implémentée dans le cadre de la définition d’une [configuration des informations de conversation](./configure.md). |
+| 4 | Le jeu de données ![Fusionner](/help/assets/icons/Merge.svg) fusionné fait partie de la connexion et les composants définis dans le schéma utilisé pour le jeu de données fusionné font partie de la vue de données.<br>Cette étape est implémentée dans le cadre de la définition d’une [configuration des informations de conversation](./configure.md). |
 
