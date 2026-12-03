@@ -41,14 +41,14 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '2440'
+source-wordcount: '2441'
 ht-degree: 12%
 ---
 # Mécanismes de sécurisation de Customer Journey Analytics
 
-Ce document fournit des limites pour divers composants de Customer Journey Analytics. Pour les mécanismes de sécurisation, les paramètres de définition de la portée et les droits, reportez-vous aux sections [Description du produit pour Customer Journey Analytics](https://helpx.adobe.com/fr/legal/product-descriptions/customer-journey-analytics.html?lang=fr), [Description du produit pour le module complémentaire Adobe Analytics : Customer Journey Analytics](https://helpx.adobe.com/fr/legal/product-descriptions/adobe-analytics-addon-customer-journey-analytics.html?lang=fr) ou [Description du produit pour Customer Journey Analytics B2B edition](https://helpx.adobe.com/fr/legal/product-descriptions/customer-journey-analytics-b2b.html?lang=fr).
+Ce document fournit des limites pour divers composants de Customer Journey Analytics. Pour les mécanismes de sécurisation, les paramètres de définition de la portée et les droits, consultez la [Description du produit pour Customer Journey Analytics](https://helpx.adobe.com/fr/legal/product-descriptions/customer-journey-analytics.html?lang=fr), la [Description du produit pour le module complémentaire Adobe Analytics : Customer Journey Analytics](https://helpx.adobe.com/fr/legal/product-descriptions/adobe-analytics-addon-customer-journey-analytics.html?lang=fr) ou la [Description du produit pour Customer Journey Analytics B2B edition](https://helpx.adobe.com/fr/legal/product-descriptions/customer-journey-analytics-b2b.html?lang=fr).
 
 ## Types de limite
 
@@ -56,7 +56,7 @@ Ce document comprend deux types de limites par défaut :
 
 | type de mécanisme de sécurisation | Description |
 |----------|---------|
-| **Mécanismes de sécurisation des performances (limite soft)** | Les mécanismes de sécurisation de performances sont des limites d’utilisation liées à la portée de vos cas d’utilisation. Si vous dépassez les mécanismes de sécurisation des performances, vous pouvez rencontrer une dégradation des performances et une latence. Adobe n’est pas responsable de cette dégradation des performances. Les clients qui dépassent régulièrement un mécanisme de sécurisation des performances peuvent choisir de se procurer une licence pour une capacité supplémentaire afin d’éviter une dégradation des performances. |
+| **Mécanismes de sécurisation des performances (limite souple)** | Les mécanismes de sécurisation de performances sont des limites d’utilisation liées à la portée de vos cas d’utilisation. Si vous dépassez les mécanismes de sécurisation des performances, vous pouvez rencontrer une dégradation des performances et une latence. Adobe n’est pas responsable de cette dégradation des performances. Les clients qui dépassent régulièrement un mécanisme de sécurisation des performances peuvent choisir de se procurer une licence pour une capacité supplémentaire afin d’éviter une dégradation des performances. |
 | **Mécanismes de sécurisation appliqués par le système (limite stricte)** | Les mécanismes de sécurisation appliqués par le système sont appliqués par l’interface utilisateur ou l’API Customer Journey Analytics. Il s’agit de limites que vous ne pouvez pas dépasser, car l’interface utilisateur et l’API vous en empêchent ou renvoient une erreur. |
 
 {style="table-layout:auto"}
@@ -119,14 +119,14 @@ Certaines des fonctionnalités et leur valeur associée pour la limite dépenden
 |---|--:|---|---|
 | Segments d’audience | 20 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de [segments](../components/segments/seg-overview.md) par audience. |
 | Nombre d’identités d’audience | 20 million | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal d’identités par audience. |
-| Fréquence d’actualisation de l’audience | 4 | Mécanisme de sécurisation mis en œuvre par le système | Fréquence maximale en heures pendant laquelle une [&#x200B; audience &#x200B;](../components/audiences/audiences-overview.md) peut être actualisée. |
+| Fréquence d’actualisation de l’audience | 4 | Mécanisme de sécurisation mis en œuvre par le système | Fréquence maximale en heures pour l’actualisation d’une [audience](../components/audiences/audiences-overview.md). |
 | Intervalle De Recherche En Amont De L’Actualisation D’Audience | 90 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de jours pour l’intervalle de recherche en amont de l’actualisation. |
 | Actualisation de la date d’expiration de l’audience | 13 | Mécanisme de sécurisation mis en œuvre par le système | Le nombre maximal de mois pendant lesquels l’audience cesse d’être actualisée à partir de la date de création. Les clients peuvent prolonger ce délai de 13 mois supplémentaires. |
-| Nombre d’audiences en cours d’actualisation | 75 - 150 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal d’audiences [audiences configurées pour être actualisées](/help/components/audiences/publish.md#audience-builder) selon une fréquence planifiée (les actualisations uniques ne sont pas prises en compte dans cette limite). La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
+| Nombre d’audiences en cours d’actualisation | 75 - 150 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal d’audiences [configurées pour s’actualiser](/help/components/audiences/publish.md#audience-builder) à une fréquence planifiée (les actualisations uniques ne sont pas prises en compte dans cette limite). La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
 
 {style="table-layout:auto"}
 
-Consultez également la section Experience Platform [&#x200B; Mécanismes de sécurisation de Real-time Customer Data Platform &#x200B;](https://experienceleague.adobe.com/fr/docs/experience-platform/rtcdp/guardrails/overview).
+Consultez également la section [Mécanismes de sécurisation de Real-time Customer Data Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/rtcdp/guardrails/overview) d’Experience Platform.
 
 
 ## Expiration automatisée des jeux de données
@@ -153,7 +153,7 @@ Consultez également la section Experience Platform [&#x200B; Mécanismes de sé
 | Dimensions | 5 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de dimensions dans une vue de données. |
 | Titre de l’annotation | 100 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de caractères pour le titre d’une annotation. |
 | Description de l’annotation | 250 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de caractères pour la description d’une annotation. |
-| Champs de schéma | 10 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs de schéma (champs standard non inclus) lors de la définition de règles pour un [champ dérivé](../data-views/derived-fields/derived-fields.md). |
+| Champs de schéma | 10 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs de schéma (champs standard non inclus) lors de la définition de règles pour un champ dérivé [&#128279;](../data-views/derived-fields/derived-fields.md). |
 | Champs de recherche/profil | 3 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs de schéma de recherche ou de profil dans le nombre maximal de champs de schéma (champs standard non inclus) lors de la définition de règles pour un champ dérivé. |
 | Champs dérivés | 100 - 500 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs dérivés par connexion. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
 
@@ -165,15 +165,15 @@ Consultez également la section Experience Platform [&#x200B; Mécanismes de sé
 | Nom | Valeur | Type de limite | Description |
 |---|--:|---|---|
 | Champs | 10 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de propriétés ou de champs par ligne dans un jeu de données. |
-| Chaînes uniques | 10 millions - 1 milliard | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de clés uniques par jeu de données de recherche. Dépend du package Customer Journey Analytics (voir Description du produit).<ul><li>Fondation : 10 millions.</li><li>Sélectionner : 100 millions.</li><li>Prime : 250 millions.</li><li>Ultimate : 1 milliard</li><ul> |
+| Chaînes uniques | 10 millions - 1 milliard | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de clés uniques par jeu de données de recherche. Dépend du package Customer Journey Analytics (voir Description du produit).<ul><li>Fondation : 10 millions.</li><li>Select : 100 millions.</li><li>Prime : 250 millions.</li><li>Ultimate : 1 milliard</li><ul> |
 | Lignes par personne | 1 million | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de lignes par ID de personne unique au cours d’un mois donné dans une connexion. |
 | Lignes par jour | 2,5 milliards | Mécanisme de sécurisation des performances | Nombre moyen maximal de lignes par jour dans une connexion. |
-| Lignes par connexion par an | Varie selon le centre de données affecté (voir la description pour plus d’informations). | Mécanisme de sécurisation des performances | Limite de lignes par an dans une connexion. Les limites répertoriées ci-dessous sont effectives à compter du 20 janvier 2026 et peuvent augmenter au fil du temps pour autoriser plus de lignes par connexion. <p>La limite des lignes varie comme suit en fonction du centre de données affecté :</p><ul><li>**ÉTATS-UNIS Azure (valeur par défaut pour les clients américains)** : environ 500 milliards (environ 42 milliards par mois)</li><li>**ÉTATS-UNIS AWS (disponible sur demande pour les clients américains)** : environ 30 milliards (environ 2,5 milliards par mois)</li><li>**Amsterdam** : Environ 200 milliards (environ 16,5 milliards par mois)</li><li>**Tous les autres centres de données** : 25 milliards (environ 2 milliards par mois)</li></ul><p>Si vous prévoyez de dépasser ces limites et souhaitez éviter des problèmes de dégradation des performances, contactez l’équipe de votre compte Adobe pour discuter des autres configurations.</p><p>Les entreprises peuvent choisir leur centre de données lors de la mise en œuvre initiale d’AEP+Apps. Cette décision est généralement basée sur les propres exigences de résidence des données de chaque client. Tous les cas d’utilisation AEP+Apps (et pas seulement les volumes de lignes dans Customer Journey Analytics) doivent être pris en compte lors du choix d’un centre de données.</p><p>Pour plus d’informations sur l’affichage du centre de données qui vous est affecté, consultez [Emplacements d’hébergement &#x200B;](/help/technotes/data-centers.md).</p> |
+| Lignes par connexion par an | Varie selon le centre de données affecté (voir la description pour plus d’informations). | Mécanisme de sécurisation des performances | Limite de lignes par an dans une connexion. Les limites répertoriées ci-dessous peuvent augmenter au fil du temps pour autoriser plus de lignes par connexion. <p>La limite des lignes varie comme suit en fonction du centre de données affecté :</p><ul><li>**ÉTATS-UNIS Azure (valeur par défaut pour les clients américains)** : environ 500 milliards (environ 42 milliards par mois)</li><li>**ÉTATS-UNIS AWS (disponible sur demande pour les clients américains)** : environ 250 milliards (environ 21 milliards par mois)</li><li>**Amsterdam** : environ 250 milliards (environ 21 milliards par mois)</li><li>**Canada** : Environ 250 milliards (environ 21 milliards par mois)</li><li>**Tous les autres centres de données** : 25 milliards (environ 2 milliards par mois)</li></ul><p>Si vous prévoyez de dépasser ces limites et souhaitez éviter des problèmes de dégradation des performances, contactez l’équipe de votre compte Adobe pour discuter des autres configurations.</p><p>Les entreprises peuvent choisir leur centre de données lors de la mise en œuvre initiale d’AEP+Apps. Cette décision est généralement basée sur les propres exigences de résidence des données de chaque client. Tous les cas d’utilisation AEP+Apps (et pas seulement les volumes de lignes dans Customer Journey Analytics) doivent être pris en compte lors du choix d’un centre de données.</p><p>Pour plus d’informations sur la manière d’afficher le centre de données qui vous est affecté, consultez [les emplacements d’hébergement Customer Journey Analytics](/help/technotes/data-centers.md).</p> |
 | Taille de ligne | 2 | Mécanisme de sécurisation des performances/mécanisme de sécurisation appliqué par le système | Taille moyenne en kilo-octets par ligne de données ingérées dans Customer Journey Analytics (limite conditionnelle). Une limite statique pour la taille des lignes est déterminée par les mécanismes de sécurisation pour l’ingestion des données dans Experience Platform. |
 
 {style="table-layout:auto"}
 
-Consultez également la section Experience Platform [&#x200B; Mécanismes de sécurisation pour l’ingestion de données](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=fr).
+Consultez également la section Mécanismes de sécurisation d’Experience Platform [pour l’ingestion de données](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=fr).
 
 
 ## Exportation des données des destinations
@@ -185,7 +185,7 @@ Consultez également la section Experience Platform [&#x200B; Mécanismes de sé
 
 {style="table-layout:auto"}
 
-Consultez également la section Mécanismes de sécurisation d’Experience Platform [Exportation de jeu de données](https://experienceleague.adobe.com/fr/docs/experience-platform/destinations/guardrails#dataset-exports)
+Consultez également la section Mécanismes de sécurisation de l’exportation de [jeux de données Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/destinations/guardrails#dataset-exports)
 
 
 ## Zone d’atterrissage des données
@@ -303,7 +303,7 @@ Consultez également la section Mécanismes de sécurisation d’Experience Plat
 
 >[!NOTE]
 >
->Les délais de traitement ci-dessous sont des mécanismes de sécurisation, et non des contrats de niveau de service (SLA). La latence varie en fonction de la configuration du client, des volumes de données et des applications clientes. Les temps de traitement réels sont souvent plus rapides. Consultez votre contrat Customer Journey Analytics pour connaître les conditions contractuelles et les contrats de niveau de service spécifiques. Voir Experience Platform [Mécanismes de sécurisation pour l’ingestion de données](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=fr) pour plus d’informations.
+>Les délais de traitement ci-dessous sont des mécanismes de sécurisation, et non des contrats de niveau de service (SLA). La latence varie en fonction de la configuration du client, des volumes de données et des applications clientes. Les temps de traitement réels sont souvent plus rapides. Consultez votre contrat Customer Journey Analytics pour connaître les conditions contractuelles et les contrats de niveau de service spécifiques. Consultez la section [Mécanismes de sécurisation d’Experience Platform pour l’ingestion de données](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=fr) pour plus d’informations.
 
 | Flux de données | Latence attendue |
 |---|---|
@@ -313,7 +313,7 @@ Consultez également la section Mécanismes de sécurisation d’Experience Plat
 | Ingestion de données dans le lac de données à partir d’Edge Network ou ingestion par flux | &lt; 60 minutes |
 | Ingestion de données dans le lac de données à partir du connecteur Adobe Analytics Source | &lt; 2,25 heures |
 | Ingestion de données dans Customer Journey Analytics à partir du lac de données | &lt; 90 minutes |
-| Groupement (fonctionnalité facultative ; voir [présentation du groupement](../stitching/overview.md) pour plus d’informations) | &lt; 4 heures |
+| Groupement (fonctionnalité facultative ; voir [Présentation du groupement](../stitching/overview.md) pour plus d’informations) | &lt; 4 heures |
 | Renvoi du connecteur Adobe Analytics Source de moins de 10 milliards d’événements (maximum de 13 mois de données historiques) | &lt; 4 semaines |
 | Publication d’audiences dans le profil client en temps réel, y compris la création automatique du segment de diffusion en continu et la possibilité pour le segment d’être prêt à recevoir les données. | ≈ 60 minutes |
 | Fréquence d’actualisation des audiences | Actualiser toutes les 4 heures, tous les jours, toutes les semaines, tous les mois. |

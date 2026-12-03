@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '7516'
+source-wordcount: '7541'
 ht-degree: 91%
 ---
 
@@ -69,6 +69,8 @@ Les mises à jour suivantes ont été apportées à la documentation de Customer
 
 | Fonctionnalité | Description |
 |---|---|
+| **Décembre 2026** | |
+| Mécanismes de sécurisation pour les lignes par connexion et par an | Mise à jour du mécanisme de sécurisation [pour les lignes par connexion et par an](/help/technotes/guardrails.md#data-transfer-limits) avec des limites plus élevées pour certains centres de données. |
 | **Novembre 2026** | |
 | Utiliser un collègue lors de la mise à niveau vers Customer Journey Analytics | Mise à jour de [Mise à niveau d’Adobe Analytics vers Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md) avec des liens vers de nouvelles fonctionnalités d’Adobe CX Enterprise Coworker, telles que la génération d’étapes de mise à niveau et la validation de vos données. |
 | Portée de la déduplication des mesures | Suppression de la mise en garde qui s’appliquait lorsque la portée de déduplication d’une mesure [était définie sur Personne](/help/data-views/component-settings/metric-deduplication.md), qui indiquait que la mesure était évaluée par mois calendaires complets. Pour une mesure dont la portée de déduplication est définie sur Personne, la déduplication s’applique désormais uniquement dans la fenêtre de création de rapports sélectionnée. |
