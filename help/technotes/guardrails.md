@@ -153,7 +153,7 @@ Consultez également la section [Mécanismes de sécurisation de Real-time Custo
 | Dimensions | 5 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de dimensions dans une vue de données. |
 | Titre de l’annotation | 100 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de caractères pour le titre d’une annotation. |
 | Description de l’annotation | 250 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de caractères pour la description d’une annotation. |
-| Champs de schéma | 10 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs de schéma (champs standard non inclus) lors de la définition de règles pour un champ dérivé [](../data-views/derived-fields/derived-fields.md). |
+| Champs de schéma | 10 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs de schéma (champs standard non inclus) lors de la définition de règles pour un champ dérivé [&#128279;](../data-views/derived-fields/derived-fields.md). |
 | Champs de recherche/profil | 3 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs de schéma de recherche ou de profil dans le nombre maximal de champs de schéma (champs standard non inclus) lors de la définition de règles pour un champ dérivé. |
 | Champs dérivés | 100 - 500 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs dérivés par connexion. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
 
