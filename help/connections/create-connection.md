@@ -205,7 +205,7 @@ L’expérience de workflow de création et de modification de connexion apporte
 
 >[!BEGINSHADEBOX]
 
-Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Connexion aux sources de données](https://experienceleague.adobe.com/fr/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"} pour une vidéo de démonstration.
+Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Connexion aux sources de données](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"} pour une vidéo de démonstration.
 
 >[!ENDSHADEBOX]
 
@@ -267,14 +267,14 @@ Sur l’écran **[!UICONTROL Connexions]** > **[!UICONTROL *Nom de la connexion
    | **[!UICONTROL Nombre d’enregistrements]** | Total des enregistrements du mois précédent pour le jeu de données dans Experience Platform. |
    | **[!UICONTROL Schéma]** | Le [schéma](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/schema/composition) à partir duquel le jeu de données a été créé dans Adobe Experience Platform. |
    | **[!UICONTROL Type de jeu de données]** | Pour chaque jeu de données que vous avez ajouté à cette connexion, Customer Journey Analytics définit automatiquement le [type de jeu de données](#dataset-types) en fonction des données qui y sont entrées. Il existe trois types de jeux de données différents : les données Événement, les données Profil et les données de Recherche. Consultez le tableau ci-dessous pour obtenir une explication des types de jeux de données. |
-   | **[!UICONTROL Assemblé]** | Si un jeu de données est [activé pour le groupement dans l’interface utilisateur de connexion](/help/stitching/use-stitching-ui.md), la valeur est **[!UICONTROL true]**. Sinon, la valeur est **[!UICONTROL false]**. Les jeux de données groupés qui sont le résultat de la procédure [requête d’assemblage](/help/stitching//use-stitching.md) ne sont pas identifiés comme groupés dans ce tableau et ont par défaut une valeur de **[!UICONTROL false]**. |
+   | **[!UICONTROL Assemblé]** | Si un jeu de données est [activé pour le groupement dans l’interface utilisateur de connexion](/help/stitching/use-stitching-ui.md), la valeur est **[!UICONTROL true]**. Sinon, la valeur est **[!UICONTROL false]**. Les jeux de données groupés qui sont le résultat de la [procédure de demande de groupement](/help/stitching//use-stitching.md) ne sont pas identifiés comme groupés dans ce tableau et ont par défaut une valeur de **[!UICONTROL false]**. |
    | **[!UICONTROL Granularité]** | Granularité des données du jeu de données, applicable uniquement aux jeux de données de résumé. |
    | **[!UICONTROL Type de source de données]** | Type de source de données du jeu de données. Non applicable pour les jeux de données de résumé. |
    | **[!UICONTROL ID de personne]** | ID de personne utilisé pour prendre en charge les rapports des personnes pour le jeu de données. |
    | **[!UICONTROL Clé]** | Clé utilisée pour un jeu de données de recherche. |
    | **[!UICONTROL Clé correspondante]** | Clé correspondante utilisée pour un jeu de données de recherche. |
-   | **[!UICONTROL Importer de nouvelles données]** | Statut de l’import des nouvelles données pour le jeu de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ activés]**&#x200B;si le jeu de données est configuré pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** si le jeu de données est configuré pour ne pas importer de nouvelles données. |
-   | **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour le jeu de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**&#x200B;pour le nombre de renvois ayant échoué,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**&#x200B;pour le nombre de renvois en cours de traitement,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**&#x200B;pour le nombre de renvois terminés, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est configuré. |
+   | **[!UICONTROL Importer de nouvelles données]** | Statut de l’import des nouvelles données pour le jeu de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ activés]**si le jeu de données est configuré pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** si le jeu de données est configuré pour ne pas importer de nouvelles données. |
+   | **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour le jeu de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**pour le nombre de renvois ayant échoué,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**pour le nombre de renvois en cours de traitement,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**pour le nombre de renvois terminés, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est configuré. |
 
    Vous pouvez rechercher un jeu de données spécifique à l’aide du champ ![Rechercher](/help/assets/icons/Search.svg).
 
@@ -319,8 +319,8 @@ Sur l’écran **[!UICONTROL Connexions]** > **[!UICONTROL *Nom de la connexion
    | **[!UICONTROL ID de personne]** | ID de personne utilisé pour prendre en charge les rapports des personnes pour le jeu de données. |
    | **[!UICONTROL Clé]** | Clé utilisée pour un jeu de données de recherche. |
    | **[!UICONTROL Clé correspondante]** | Clé correspondante utilisée pour un jeu de données de recherche. |
-   | **[!UICONTROL Importer de nouvelles données]** | Statut de l’import des nouvelles données pour le jeu de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ activés]**&#x200B;si le jeu de données est configuré pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** si le jeu de données est configuré pour ne pas importer de nouvelles données. |
-   | **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour le jeu de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**&#x200B;pour le nombre de renvois ayant échoué,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**&#x200B;pour le nombre de renvois en cours de traitement,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**&#x200B;pour le nombre de renvois terminés, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est configuré. |
+   | **[!UICONTROL Importer de nouvelles données]** | Statut de l’import des nouvelles données pour le jeu de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ activés]**si le jeu de données est configuré pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** si le jeu de données est configuré pour ne pas importer de nouvelles données. |
+   | **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour le jeu de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**pour le nombre de renvois ayant échoué,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**pour le nombre de renvois en cours de traitement,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**pour le nombre de renvois terminés, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est configuré. |
 
    Vous pouvez rechercher un jeu de données spécifique à l’aide du champ ![Rechercher](/help/assets/icons/Search.svg).
 
@@ -344,7 +344,7 @@ Vous [ajoutez un ou plusieurs jeux de données](#add-datasets) ou [modifiez des 
 >[!CONTEXTUALHELP]
 >id="cja_connection_optionalcontainers"
 >title="Conteneurs facultatifs"
->abstract="Sélectionnez des conteneurs supplémentaires.<br/><br/>**[!UICONTROL Compte global &#x200B;]** : permet la configuration de comptes globaux dans une connexion. <br/>**[!UICONTROL Opportunité]** : permet la configuration d’opportunités dans une connexion.<br/>**[!UICONTROL Groupe d’achat &#x200B;]** : permet la configuration des groupes d’achat dans une connexion."
+>abstract="Sélectionnez des conteneurs supplémentaires.<br/><br/>**[!UICONTROL Compte global ]** : permet la configuration de comptes globaux dans une connexion. <br/>**[!UICONTROL Opportunité]** : permet la configuration d’opportunités dans une connexion.<br/>**[!UICONTROL Groupe d’achat ]** : permet la configuration des groupes d’achat dans une connexion."
 
 >[!CONTEXTUALHELP]
 >id="cja_connection_accountid"
@@ -409,7 +409,7 @@ Vous [ajoutez un ou plusieurs jeux de données](#add-datasets) ou [modifiez des 
 >[!CONTEXTUALHELP]
 >id="connection_optionalcontainers"
 >title="Conteneurs facultatifs"
->abstract="Sélectionnez des conteneurs supplémentaires.<br/><br/>**[!UICONTROL Compte global &#x200B;]** : permet la configuration de comptes globaux dans une connexion. <br/>**[!UICONTROL Opportunité]** : permet la configuration d’opportunités dans une connexion.<br/>**[!UICONTROL Groupe d’achat &#x200B;]** : permet la configuration des groupes d’achat dans une connexion."
+>abstract="Sélectionnez des conteneurs supplémentaires.<br/><br/>**[!UICONTROL Compte global ]** : permet la configuration de comptes globaux dans une connexion. <br/>**[!UICONTROL Opportunité]** : permet la configuration d’opportunités dans une connexion.<br/>**[!UICONTROL Groupe d’achat ]** : permet la configuration des groupes d’achat dans une connexion."
 
 >[!CONTEXTUALHELP]
 >id="connection_personid"
@@ -459,7 +459,7 @@ Vous [ajoutez un ou plusieurs jeux de données](#add-datasets) ou [modifiez des 
 >[!CONTEXTUALHELP]
 >id="connection_matchingkeytype"
 >title="Type de clé correspondante"
->abstract="Sélectionnez le mode de jointure : selon une correspondance par champ ou une correspondance par conteneur.<br/><br/>**[!UICONTROL Correspondance par champ &#x200B;]** : sélectionnez un champ à joindre à l’un des jeux de données d’événement. Si cette liste est vide, vous n’avez probablement pas ajouté ni configuré de jeu de données d’événement.<br/>**[!UICONTROL Conteneur correspondant]** : sélectionnez un conteneur à utiliser à joindre à l’un des jeux de données d’événement."
+>abstract="Sélectionnez le mode de jointure : selon une correspondance par champ ou une correspondance par conteneur.<br/><br/>**[!UICONTROL Correspondance par champ ]** : sélectionnez un champ à joindre à l’un des jeux de données d’événement. Si cette liste est vide, vous n’avez probablement pas ajouté ni configuré de jeu de données d’événement.<br/>**[!UICONTROL Conteneur correspondant]** : sélectionnez un conteneur à utiliser à joindre à l’un des jeux de données d’événement."
 
 >[!CONTEXTUALHELP]
 >id="connection_importnewdata"
@@ -531,8 +531,8 @@ Il existe différents types de jeux de données : données d’[!UICONTROL Év�
 | Type de jeu de données | Description | Date et heure | Schéma | ID de personne <br/> ID de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} |
 |---|---|---|---|---|
 | **[!UICONTROL Événement]** | Données qui représentent les événements dans le temps. Par exemple, visites web, interactions, transactions, données de point de vente, données d’enquête, données d’impression publicitaire, etc. Ces données peuvent être des données de flux de clics typiques, avec un ID client ou un ID de cookie, ainsi qu’une date et une heure. Les données d’événement vous offrent la possibilité d’utiliser l’ID comme ID de personne. | Définissez sur le champ d’horodatage par défaut des schémas basés sur un événement dans [!UICONTROL Experience Platform]. | Tout schéma intégré ou personnalisé basé sur une classe XDM avec le comportement *Série temporelle*. Par exemple, *Événement d’expérience XDM* ou *Événement de décision XDM*. | Vous pouvez choisir l’ID de personne ou l’ID de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} que vous souhaitez inclure. Chaque schéma de jeu de données défini dans Experience Platform peut avoir son propre jeu d’une ou de plusieurs identités définies et associées à un espace de noms d’identité. N’importe laquelle de ces identités peut être utilisée comme ID de personne ou ID de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. Par exemple, ID de cookie, ID groupé, ID d’utilisation, code de suivi, ID de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}, etc. |
-| **[!UICONTROL Recherche]** | Vous pouvez ajouter des jeux de données en tant que recherches de champs dans tous les types de jeux de données : Profil, Recherche et Événement (ce dernier a toujours été pris en charge). Cette fonctionnalité supplémentaire accroît la capacité de Customer Journey Analytics à prendre en charge des modèles de données complexes, y compris B2B. Ces données sont utilisées pour rechercher des valeurs ou des clés trouvées dans vos données d’événement, de profil ou de recherche. Vous pouvez ajouter jusqu’à trois niveaux de recherche. Vous pouvez, par exemple, charger des données de recherche qui font correspondre les ID numériques de vos données d’événement aux noms de produits. Voir l’[exemple B2B](/help/use-cases/b2b/example.md). <br/><br/>**Remarque** : <ul><li>[Les champs dérivés](/help/data-views/derived-fields/derived-fields.md) ne peuvent pas être utilisés comme clés correspondantes pour les recherches dans les connexions.</li><li>Les recherches volumineuses ne sont pas prises en charge pour les [clés gérées par le client](/help/privacy/cmk.md) et [jeux de données ad hoc](#ad-hoc-dataset).</li></ul> | S.O. | Tout schéma intégré ou personnalisé basé sur une classe XDM avec le comportement *Enregistrement*, à l’exception de la classe *Profil XDM individuel*. | S.O. |
-| **[!UICONTROL Profil]** | Données appliquées à vos comptes, personnes, utilisateurs et utilisatrices ou clientes et clients dans les données [!UICONTROL Événement]. Vous permet, par exemple, de charger des données CRM à propos de vos clients. | S.O. | Tout schéma intégré ou personnalisé basé sur la classe *Profil XDM individuel*. | Vous pouvez choisir l’identifiant de personne/l’identifiant de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} à inclure. Chaque jeu de données (à l’exception des jeux de données de résumé) défini dans [!DNL Experience Platform] dispose de son propre jeu d’un ou de plusieurs ID de personne ou ID de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} définis. Par exemple, identifiant de cookie, identifiant assemblé, identifiant utilisateur, code de suivi, identifiant de compte, etc.<br>![ID de personne &#x200B;](assets/person-id.png)**Note** : si vous créez une connexion qui comprend des jeux de données avec des ID différents, les rapports le reflèteront. Pour fusionner des jeux de données, vous devez utiliser le même ID de personne ou ID de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. |
+| **[!UICONTROL Recherche]** | Vous pouvez ajouter des jeux de données en tant que recherches de champs dans tous les types de jeux de données : Profil, Recherche et Événement (ce dernier a toujours été pris en charge). Cette fonctionnalité supplémentaire accroît la capacité de Customer Journey Analytics à prendre en charge des modèles de données complexes, y compris B2B. Ces données sont utilisées pour rechercher des valeurs ou des clés trouvées dans vos données d’événement, de profil ou de recherche. Vous pouvez ajouter jusqu’à trois niveaux de recherche. Vous pouvez, par exemple, charger des données de recherche qui font correspondre les ID numériques de vos données d’événement aux noms de produits. Voir l’[exemple B2B](/help/use-cases/b2b/example.md). <br/><br/>**Remarque** : <ul><li>[Les champs dérivés](/help/data-views/derived-fields/derived-fields.md) ne peuvent pas être utilisés comme clés correspondantes pour les recherches dans les connexions.</li><li>Les recherches volumineuses ne sont pas prises en charge pour les [jeux de données ](/help/privacy/cmk.md) et [ad hoc](#ad-hoc-dataset) gérés par le client.</li></ul> | S.O. | Tout schéma intégré ou personnalisé basé sur une classe XDM avec le comportement *Enregistrement*, à l’exception de la classe *Profil XDM individuel*. | S.O. |
+| **[!UICONTROL Profil]** | Données appliquées à vos comptes, personnes, utilisateurs et utilisatrices ou clientes et clients dans les données [!UICONTROL Événement]. Vous permet, par exemple, de charger des données CRM à propos de vos clients. | S.O. | Tout schéma intégré ou personnalisé basé sur la classe *Profil XDM individuel*. | Vous pouvez choisir l’identifiant de personne/l’identifiant de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} à inclure. Chaque jeu de données (à l’exception des jeux de données de résumé) défini dans [!DNL Experience Platform] dispose de son propre jeu d’un ou de plusieurs ID de personne ou ID de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} définis. Par exemple, identifiant de cookie, identifiant assemblé, identifiant utilisateur, code de suivi, identifiant de compte, etc.<br>![ID de personne ](assets/person-id.png)**Note** : si vous créez une connexion qui comprend des jeux de données avec des ID différents, les rapports le reflèteront. Pour fusionner des jeux de données, vous devez utiliser le même ID de personne ou ID de compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. |
 | **Résumé** | Données de série temporelle qui ne sont pas liées à un identifiant de personne individuel. Les données de résumé représentent des données agrégées à un niveau d’agrégation différent, par exemple des campagnes. Vous pouvez utiliser ces données dans Customer Journey Analytics pour prendre en charge divers cas d’utilisation. Voir la section [Données de résumé](/help/data-views/summary-data.md) pour plus d’informations. | Défini automatiquement sur le champ de date et heure par défaut des schémas Mesures de synthèse basés sur des événements dans Experience Platform. Seule la granularité horaire ou quotidienne est prise en charge. | Tout schéma intégré ou personnalisé basé sur la classe *Mesure de résumé XDM*. | S.O. |
 
 Les types de jeux de données répertoriés ci-dessus peuvent également être basés sur un schéma ad hoc ou relationnel au lieu d’un schéma XDM générique.
@@ -560,7 +560,7 @@ Vous pouvez ajouter un ou plusieurs jeux de données Experience Platform lorsque
 
    | Colonne | Description |
    |---|---|
-   | **[!UICONTROL Jeu de données]** | Nom du jeu de données. Sélectionnez le nom pour accéder au jeu de données dans Experience Platform. Sélectionnez ![InfoOutline](/help/assets/icons/InfoOutline.svg) pour afficher une fenêtre contextuelle contenant plus de détails sur le jeu de données. Vous pouvez sélectionner **[!UICONTROL Modifier dans Platform]** pour modifier le jeu de données directement dans Experience Platform. |
+   | **[!UICONTROL Jeu de données]** | Nom du jeu de données. Sélectionnez le nom pour accéder au jeu de données dans Experience Platform. Select ![InfoOutline](/help/assets/icons/InfoOutline.svg) pour afficher une fenêtre contextuelle contenant plus de détails sur le jeu de données. Vous pouvez sélectionner **[!UICONTROL Modifier dans Platform]** pour modifier le jeu de données directement dans Experience Platform. |
    | **[!UICONTROL Type de jeu de données]** | Le type de jeu de données : [Événement](#event-dataset), [Profil](#profile-dataset), [Recherche](#lookup-dataset), [Résumé](#summary-dataset), [Ad hoc](#ad-hoc-dataset) ou [Relationnel](#relational-dataset). |
    | **[!UICONTROL Nombre d’enregistrements]** | Total des enregistrements du mois précédent pour le jeu de données dans Experience Platform. |
    | **[!UICONTROL Schéma]** | Schéma du jeu de données. Sélectionnez le nom pour vous diriger vers le schéma dans Experience Platform. |
@@ -570,7 +570,7 @@ Vous pouvez ajouter un ou plusieurs jeux de données Experience Platform lorsque
 
    * Pour modifier les colonnes affichées pour la liste des jeux de données, sélectionnez ![ColumnSetting](/help/assets/icons/ColumnSetting.svg) et sélectionnez les colonnes à afficher dans la boîte de dialogue [!UICONTROL Personnaliser le tableau].
    * Pour rechercher un jeu de données spécifique, utilisez le champ de recherche ![Rechercher](/help/assets/icons/Search.svg).
-   * Pour afficher ou masquer les jeux de données sélectionnés, sélectionnez ![SelectBoxAll](/help/assets/icons/SelectBoxAll.svg) **[!UICONTROL Hide selected]** ou **[!UICONTROL Show selected]**.
+   * Pour basculer entre l’affichage ou le masquage des jeux de données sélectionnés, sélectionnez ![SelectBoxAll](/help/assets/icons/SelectBoxAll.svg) **[!UICONTROL Masquer la sélection]** ou **[!UICONTROL Afficher la sélection]**.
    * Pour supprimer un jeu de données de la liste des jeux de données sélectionnés, utilisez ![Fermer](/help/assets/icons2/Close.svg). Pour supprimer tous les jeux de données sélectionnés, sélectionnez **[!UICONTROL Effacer tout]**.
    * Pour afficher les détails d’un jeu de données, sélectionnez ![Aperçu des informations](/help/assets/icons/InfoOutline.svg).
 
@@ -582,25 +582,25 @@ Vous pouvez ajouter un ou plusieurs jeux de données Experience Platform lorsque
    ![Ajouter des jeux de données](assets/add-dataset.png)
 
    * Pour supprimer un jeu de données de la connexion, sélectionnez ![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**.
-   * Pour revenir en arrière, sélectionnez **[!UICONTROL Précédent]**.
+   * Pour revenir en arrière, sélectionnez **[!UICONTROL Retour]**.
    * Pour annuler l’ajout de jeux de données à une connexion, sélectionnez **[!UICONTROL Annuler]**.
 
 1. Vous devez spécifier tous les paramètres requis pour les jeux de données sélectionnés avant de pouvoir continuer. Si une entrée requise est manquante, un nombre rouge indique le nombre de jeux de données d’un type spécifique manquants pour cette entrée requise. Un ![AlertRed](/help/assets/icons/AlertRed.svg) et une explication en rouge identifient les champs obligatoires qui n&#39;ont pas d&#39;entrée ou de valeur sélectionnée. Une fois que vous avez configuré tous les paramètres requis pour tous les jeux de données, sélectionnez **[!UICONTROL Suivant]**.
-1. Dans **[!UICONTROL Aperçu des jeux de données]** vous voyez un aperçu de chaque jeu de données basé sur un simple jeu de données provenant de données récemment ingérées.❸
+1. Dans l’aperçu ❸ **[!UICONTROL Jeux de données]**, vous voyez un aperçu pour chaque jeu de données basé sur un simple ensemble de données provenant de données récemment ingérées.
 
-   ![Prévisualisation d’un jeu de données lors de l’ajout de jeux de données dans le cadre d’une connexion](/help/connections/assets/add-dataset-preview.png)
+   ![Aperçu d’un jeu de données lors de l’ajout de jeux de données dans le cadre d’une connexion](/help/connections/assets/add-dataset-preview.png)
 
-   * Pour afficher les espaces de noms de chacune des colonnes du tableau, activez **[!UICONTROL Afficher l’espace de noms de colonne]**.
-   * Pour effectuer une recherche dans les données d’exemple, utilisez ![Rechercher](/help/assets/icons/Search.svg).
+   * Pour afficher les espaces de noms de chacune des colonnes du tableau, activez **[!UICONTROL Afficher l&#39;espace de noms des colonnes]**.
+   * Pour rechercher dans les données d’exemple, utilisez ![Rechercher](/help/assets/icons/Search.svg).
    * Pour configurer les colonnes à afficher, sélectionnez ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). <br/>Dans la boîte de dialogue **[!UICONTROL Personnaliser le tableau]** :
-     1. Sélectionnez les colonnes à afficher dans le tableau.
-     1. Sélectionnez **[!UICONTROL Appliquer]** pour appliquer la sélection ou **[!UICONTROL Annuler]** pour annuler la sélection.
+     1. Select les colonnes à afficher dans le tableau.
+     1. Select **[!UICONTROL Appliquer]** pour appliquer la sélection ou **[!UICONTROL Annuler]** pour annuler la sélection.
    * Pour afficher les données des colonnes qui contiennent des données de tableau ou d’objet, sélectionnez **[!UICONTROL Valeurs]**.
 
-   Le volet **[!UICONTROL Informations sur le jeu de données]** affiche des détails sur le jeu de données. Sélectionnez la valeur de **[!UICONTROL Schéma]** ou **[!UICONTROL Jeu de données]** pour ouvrir l’interface correspondante dans Experience Platform dans un nouvel onglet du navigateur.
+   Le volet **[!UICONTROL Informations sur le jeu de données]** affiche des détails sur le jeu de données. Select la valeur de **[!UICONTROL Schéma]** ou **[!UICONTROL Jeu de données]** pour ouvrir l’interface appropriée dans Experience Platform dans un nouvel onglet du navigateur.
 
    * Pour supprimer un jeu de données de la connexion, sélectionnez ![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**.
-   * Pour revenir en arrière, sélectionnez **[!UICONTROL Précédent]**.
+   * Pour revenir en arrière, sélectionnez **[!UICONTROL Retour]**.
    * Pour annuler l’ajout de jeux de données à une connexion, sélectionnez **[!UICONTROL Annuler]**.
 
 
@@ -656,11 +656,11 @@ Pour modifier un jeu de données déjà configuré pour une connexion, accédez 
 
 #### Pour les connexions basées sur la personne
 
-1. Sélectionnez ![&#x200B; Modifier &#x200B;](/help/assets/icons/Edit.svg) **[!UICONTROL Modifier la connexion]**.
-1. Sélectionnez ![Plus](/help/assets/icons/More.svg) pour le jeu de données répertorié dans le tableau du jeu de données que vous souhaitez modifier.
+1. Select ![Modifier](/help/assets/icons/Edit.svg) **[!UICONTROL Modifier la connexion]**.
+1. Select ![Plus](/help/assets/icons/More.svg) pour le jeu de données répertorié dans le tableau du jeu de données que vous souhaitez modifier.
 1. Sélectionnez ![Modifier](/help/assets/icons/Edit.svg) **[!UICONTROL Modifier le jeu de données]**.
 
-1. Dans ❶ **[!UICONTROL Paramètres du jeu de données]**, configurez le [paramètres du jeu de données](#dataset-settings) dans la boîte de dialogue **[!UICONTROL Modifier le jeu de données : _Nom du jeu de données_]**.
+1. Dans ❶ **[!UICONTROL Paramètres du jeu de données]**, configurez les [paramètres du jeu de données](#dataset-settings) dans la boîte de dialogue **[!UICONTROL Modifier le jeu de données : _Nom du jeu de données_]**.
 
    ![Modifier le jeu de données](assets/edit-dataset-b2c.png)
 
@@ -678,21 +678,21 @@ Pour modifier un jeu de données déjà configuré pour une connexion, accédez 
 
    Une fois que vous avez configuré tous les paramètres requis pour le jeu de données, sélectionnez **[!UICONTROL Suivant]**.
 
-1. Dans **[!UICONTROL Aperçu des jeux de données]** vous voyez un aperçu de chaque jeu de données basé sur un simple jeu de données provenant de données récemment ingérées.❷
+1. Dans l’aperçu ❷ **[!UICONTROL Jeux de données]**, vous voyez un aperçu pour chaque jeu de données basé sur un simple ensemble de données provenant de données récemment ingérées.
 
-   ![Prévisualisation d’un jeu de données lors de l’ajout de jeux de données dans le cadre d’une connexion](/help/connections/assets/add-dataset-preview.png)
+   ![Aperçu d’un jeu de données lors de l’ajout de jeux de données dans le cadre d’une connexion](/help/connections/assets/add-dataset-preview.png)
 
-   * Pour afficher les espaces de noms de chacune des colonnes du tableau, activez **[!UICONTROL Afficher l’espace de noms de colonne]**.
-   * Pour effectuer une recherche dans les données d’exemple, utilisez ![Rechercher](/help/assets/icons/Search.svg).
+   * Pour afficher les espaces de noms de chacune des colonnes du tableau, activez **[!UICONTROL Afficher l&#39;espace de noms des colonnes]**.
+   * Pour rechercher dans les données d’exemple, utilisez ![Rechercher](/help/assets/icons/Search.svg).
    * Pour configurer les colonnes à afficher, sélectionnez ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). <br/>Dans la boîte de dialogue **[!UICONTROL Personnaliser le tableau]** :
-     1. Sélectionnez les colonnes à afficher dans le tableau.
-     1. Sélectionnez **[!UICONTROL Appliquer]** pour appliquer la sélection ou **[!UICONTROL Annuler]** pour annuler la sélection.
+     1. Select les colonnes à afficher dans le tableau.
+     1. Select **[!UICONTROL Appliquer]** pour appliquer la sélection ou **[!UICONTROL Annuler]** pour annuler la sélection.
    * Pour afficher les données des colonnes qui contiennent des données de tableau ou d’objet, sélectionnez **[!UICONTROL Valeurs]**.
 
-   Le volet **[!UICONTROL Informations sur le jeu de données]** affiche des détails sur le jeu de données. Sélectionnez la valeur de **[!UICONTROL Schéma]** ou **[!UICONTROL Jeu de données]** pour ouvrir l’interface correspondante dans Experience Platform dans un nouvel onglet du navigateur.
+   Le volet **[!UICONTROL Informations sur le jeu de données]** affiche des détails sur le jeu de données. Select la valeur de **[!UICONTROL Schéma]** ou **[!UICONTROL Jeu de données]** pour ouvrir l’interface appropriée dans Experience Platform dans un nouvel onglet du navigateur.
 
    * Pour supprimer un jeu de données de la connexion, sélectionnez ![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**.
-   * Pour revenir en arrière, sélectionnez **[!UICONTROL Précédent]**.
+   * Pour revenir en arrière, sélectionnez **[!UICONTROL Retour]**.
    * Pour annuler l’ajout de jeux de données à une connexion, sélectionnez **[!UICONTROL Annuler]**.
 
 1. Sélectionnez **[!UICONTROL Appliquer]** pour appliquer les paramètres du jeu de données. Sélectionnez **[!UICONTROL Annuler]** pour annuler.
@@ -700,8 +700,8 @@ Pour modifier un jeu de données déjà configuré pour une connexion, accédez 
 
 #### Pour les connexions basées sur un compte
 
-1. Sélectionnez ![&#x200B; Modifier &#x200B;](/help/assets/icons/Edit.svg) **[!UICONTROL Modifier la connexion]**.
-1. Sélectionnez ![Plus](/help/assets/icons/More.svg) pour le jeu de données répertorié dans le tableau du jeu de données que vous souhaitez modifier.
+1. Select ![Modifier](/help/assets/icons/Edit.svg) **[!UICONTROL Modifier la connexion]**.
+1. Select ![Plus](/help/assets/icons/More.svg) pour le jeu de données répertorié dans le tableau du jeu de données que vous souhaitez modifier.
 1. Sélectionnez ![Modifier](/help/assets/icons/Edit.svg) **[!UICONTROL Modifier le jeu de données]**.
 
 1. Configurez le [paramètres du jeu de données](#dataset-settings) dans la boîte de dialogue **[!UICONTROL Modifier le jeu de données : _Nom du jeu de données_]**.
@@ -761,7 +761,7 @@ Pour un jeu de données d’événement dans une connexion basée sur une person
 | Paramètre | Description |
 | --- | --- |
 | **[!UICONTROL ID de personne]** | Sélectionnez un ID de personne dans le menu déroulant des identités disponibles. Ces identités ont été définies dans le schéma du jeu de données dans Experience Platform. Voir [Utiliser le mappage d’identité comme ID de personne](#use-identity-map-as-a-person-id) pour plus d’informations sur cette action.<p>Si aucun ID de personne n’est disponible, cela signifie qu’aucun ID de personne n’est défini dans le schéma. Voir [Définir des champs d’identité dans l’interface utilisateur](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/ui/fields/identity) pour plus d’informations. <p>La valeur de l’ID de personne sélectionné est considérée comme sensible à la casse. Par exemple : `abc123` et `ABC123` sont deux valeurs différentes.<p>Si un enregistrement ne contient pas de valeur pour l’identité que vous avez sélectionnée en tant qu’ID de personne pour le jeu de données d’événement, l’enregistrement est ignoré. |
-| **[!UICONTROL Activer la combinaison d’identités]** | Sélectionnez pour [activer la combinaison d’identités](/help/stitching/overview.md) pour ce jeu de données d’événement. |
+| **[!UICONTROL Activer la combinaison d’identités]** | Select sur [activer l&#39;assemblage d&#39;identités](/help/stitching/overview.md) pour ce jeu de données d&#39;événement. |
 | **[!UICONTROL Date et heure]** | Ce paramètre est automatiquement défini sur le champ de date et heure par défaut à partir des schémas basés sur un événement dans Experience Platform. |
 | **[!UICONTROL Type de source de données]** | Sélectionnez un type de source de données. Les types de sources de données incluent les éléments suivants : <ul><li>[!UICONTROL Données web]</li><li>[!UICONTROL Données d’application mobile]</li><li>[!UICONTROL Données de point de vente]</li><li>[!UICONTROL Données CRM]</li><li>[!UICONTROL Données de l’enquête]</li><li>[!UICONTROL Données du centre d’appels]</li><li>[!UICONTROL Données du produit]</li><li> [!UICONTROL Données des comptes]</li><li> [!UICONTROL Données de transaction]</li><li>[!UICONTROL Données de commentaires client]</li><li> [!UICONTROL Autre]</li></ul>Ce champ est utilisé pour interroger les types de sources de données en cours d’utilisation. |
 | **[!UICONTROL Description de la source de données]** | Description de la source de données lorsque vous avez sélectionné Autre comme type de source de données. |
@@ -777,7 +777,7 @@ Pour un jeu de données d’événement dans une connexion basée sur un compte,
 
 | Paramètre | Description |
 | --- | --- |
-| **[!UICONTROL ID de compte global]** | Applicable lorsque vous avez ajouté le compte global en tant que conteneur à votre connexion.<br/>Sélectionnez un identifiant de compte global (l’identifiant unique d’un compte) à partir des champs de non-identité ou d’identité non-personne disponibles définis dans le schéma du jeu de données dans Experience Platform. Les valeurs contenues sont utilisées comme identifiants de compte uniques au niveau de la ligne, chaque fois que les informations d’identifiant de compte associées ne sont pas disponibles dans le jeu de données Personne à compte.  <p>Si un enregistrement ne contient pas de valeur pour l’identité que vous avez sélectionnée comme ID de compte pour le jeu de données d’événement, l’enregistrement est ignoré. |
+| **[!UICONTROL ID de compte global]** | Applicable lorsque vous avez ajouté le compte global en tant que conteneur à votre connexion.<br/>Select un identifiant de compte global (identifiant unique d’un compte) à partir des champs de non-identité ou d’identité non-personne disponibles définis dans le schéma du jeu de données dans Experience Platform. Les valeurs contenues sont utilisées comme identifiants de compte uniques au niveau de la ligne, chaque fois que les informations d’identifiant de compte associées ne sont pas disponibles dans le jeu de données Personne à compte.  <p>Si un enregistrement ne contient pas de valeur pour l’identité que vous avez sélectionnée comme ID de compte pour le jeu de données d’événement, l’enregistrement est ignoré. |
 | **[!UICONTROL ID de compte]** | Sélectionnez un ID de compte (l’identifiant unique d’un compte) parmi les identités disponibles définies dans le schéma du jeu de données d’Experience Platform. Applicable lorsque vous n’avez pas ajouté le compte global en tant que conteneur à votre connexion. |
 | **[!UICONTROL ID d’opportunité]** | Sélectionnez un ID d’opportunité (l’identifiant unique d’une d’opportunité) parmi les identités disponibles définies dans le schéma du jeu de données d’Experience Platform. |
 | **[!UICONTROL ID de groupe d’achat]** | Sélectionnez un ID de groupe d’achat (l’identifiant unique d’un groupe d’achat) parmi les identités disponibles définies dans le schéma du jeu de données d’Experience Platform. |
@@ -874,7 +874,7 @@ Les paramètres spécifiques à un jeu de données ad hoc sont les suivants :
 
 | Paramètre | Type de jeu de données sélectionné | Description |
 |---|---|---|
-| **[!UICONTROL Type de jeu de données]** | S.O. | Type de données dans le jeu de données ad hoc. Les valeurs possibles sont les suivantes : **[!UICONTROL Événement]**, **[!UICONTROL Profil]** (non disponible pour [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}), **[!UICONTROL Recherche]** et **[!UICONTROL Résumé]**. Si vous souhaitez utiliser des données de profil ad hoc pour une connexion basée sur un compte, sélectionnez **[!UICONTROL Recherche]** comme **[!UICONTROL Type de jeu de données]** et utilisez **[!UICONTROL Clé]** et **[!UICONTROL Clé correspondante]** pour importer les données du compte. |
+| **[!UICONTROL Type de jeu de données]** | S.O. | Type de données dans le jeu de données ad hoc. Les valeurs possibles sont : **[!UICONTROL Événement]**, **[!UICONTROL Profil]** (non disponible pour [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}), **[!UICONTROL Recherche]** et **[!UICONTROL Résumé]**. Si vous souhaitez utiliser des données de profil ad hoc pour une connexion basée sur un compte, sélectionnez **[!UICONTROL Recherche]** comme **[!UICONTROL type de jeu de données]** et utilisez **[!UICONTROL Clé]** et **[!UICONTROL Clé correspondante]** pour importer les données du compte. |
 | **[!UICONTROL ID de personne]** | Événement, Profil | Sélectionnez un champ dans le schéma ad hoc ou relationnel qui représente l’identifiant de personne. Ce champ peut être n’importe quel champ du jeu de données. Choisissez parmi les **[!UICONTROL champs d’espace de noms d’identité]** ou les **[!UICONTROL champs sans identité]**. <br/>Vous ne pouvez sélectionner un identifiant parmi les **[!UICONTROL espaces de noms d’identité]** que si un ou plusieurs champs du schéma ad hoc sont étiquetés comme identités et possèdent un espace de noms d’identité. |
 | **[!UICONTROL Espace de noms d’identité]** | Événement | Sélectionnez un espace de noms d’identité si vous avez sélectionné un identifiant de personne dans des champs **[!UICONTROL sans identité]**. |
 | **[!UICONTROL Date et heure]** | Événement, Résumé | Sélectionnez un champ dans le schéma ad hoc qui représente le champ d’horodatage. Ce champ peut être n’importe lequel des champs disponibles de type `DateTime`. |
@@ -895,7 +895,7 @@ Les paramètres spécifiques à un jeu de données relationnel sont les suivants
 
 | Paramètre | Type de jeu de données sélectionné | Description |
 |---|---|---|
-| **[!UICONTROL Type de jeu de données]** | S.O. | Le type de données dans le jeu de données relationnel.<br/>Si le jeu de données contient des données de série temporelle, les valeurs possibles sont les suivantes : **[!UICONTROL Événement]** et **[!UICONTROL Résumé]**. <br/>Si le jeu de données contient des données d’enregistrement, les valeurs possibles sont les suivantes : **[!UICONTROL Profil]** (non disponible pour [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}) et **[!UICONTROL Recherche]**. Si vous souhaitez utiliser des données de profil relationnelles pour une connexion basée sur un compte, sélectionnez **[!UICONTROL Recherche]** comme **[!UICONTROL Type de jeu de données]** et utilisez **[!UICONTROL Clé]** et **[!UICONTROL Clé correspondante]** pour importer les données du compte. |
+| **[!UICONTROL Type de jeu de données]** | S.O. | Le type de données dans le jeu de données relationnel.<br/>Si le jeu de données contient des données de série temporelle, les valeurs possibles sont les suivantes : **[!UICONTROL Événement]** et **[!UICONTROL Résumé]**. <br/>Si le jeu de données contient des données d’enregistrement, les valeurs possibles sont : **[!UICONTROL Profil]** (non disponible pour [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}) et **[!UICONTROL Recherche]**. Si vous souhaitez utiliser les données de profil relationnel pour une connexion basée sur un compte, sélectionnez **[!UICONTROL Recherche]** comme **[!UICONTROL type de jeu de données]** et utilisez **[!UICONTROL Clé]** et **[!UICONTROL Clé correspondante]** pour importer les données du compte. |
 | **[!UICONTROL ID de personne]** | Événement, Profil | Sélectionnez un champ dans le schéma relationnel qui représente l’identifiant de personne. La sélection se limite à la liste des champs du schéma relationnel qui sont marqués comme identité et qui possèdent un espace de noms d’identité. |
 | **[!UICONTROL Date et heure]** | Événement, Résumé | Champ défini comme descripteur d’horodatage dans le schéma. Ce champ est automatiquement renseigné. |
 | **[!UICONTROL Clé]** | Recherche | Clé à utiliser pour un jeu de données de recherche.<br/>Si un enregistrement ne contient pas de valeur pour la clé que vous avez sélectionnée pour le jeu de données de recherche, l’enregistrement est ignoré. |
@@ -936,7 +936,7 @@ Lorsque vous supprimez un jeu de données, un avertissement s’affiche concerna
 
 ### Renvois précédents
 
-Lorsque vous sélectionnez ![Historique](/help/assets/icons/History.svg) **[!UICONTROL Renvois précédents]** dans l’interface, une boîte de dialogue **[!UICONTROL Renvois précédents : _Nom du jeu de données_]**&#x200B;affiche les renvois les plus récents du jeu de données.
+Lorsque vous sélectionnez ![Historique](/help/assets/icons/History.svg) **[!UICONTROL Renvois précédents]** dans l’interface, une boîte de dialogue **[!UICONTROL Renvois précédents : _Nom du jeu de données_]**affiche les renvois les plus récents du jeu de données.
 
 
 ## Prévisualisation de la connexion {#preview}
@@ -992,8 +992,8 @@ Ce tableau présente les deux options de configuration disponibles en présence 
 
 | Option | Aucun ID présent dans le mappage d’identité | Plusieurs ID, dont aucun n’est marqué comme principal | Plusieurs ID sont marqués comme principaux | ID unique, marqué comme principal ou non | Espace de noms non valide avec un ID marqué comme principal |
 |---|---|---|---|---|---|
-| **[!UICONTROL Utiliser l’espace de noms d’identité principal] coché**<br/>![&#x200B; Utiliser l’espace de noms d’identité principal](assets/use-primary-identity-namespace.png) | Customer Journey Analytics supprime la ligne. | Customer Journey Analytics supprime la ligne, car aucun ID principal n’est spécifié. | Tous les identifiants marqués comme principaux, sous tous les espaces de noms, sont extraits dans une liste. Ils sont ensuite triés par ordre alphabétique. Avec ce nouveau tri, le premier espace de noms avec son premier ID est utilisé comme ID de personne. | L’ID unique est utilisé comme ID de personne. | Même si l’espace de noms peut être non valide (il n’est pas présent dans Adobe Experience Platform), Customer Journey Analytics utilise l’ID principal sous cet espace de noms comme ID de personne. |
-| **[!UICONTROL Espace de noms de carte des identités spécifique] sélectionné**<br/>![&#x200B; Ne pas utiliser l’espace de noms d’identité principal](assets/not-use-primary-identity-namespace.png) | Customer Journey Analytics supprime la ligne. | Tous les identifiants sous l’espace de noms sélectionné sont extraits dans une liste et le premier est utilisé comme ID de personne. | Tous les identifiants sous l’espace de noms sélectionné sont extraits dans une liste et le premier est utilisé comme ID de personne. | Tous les identifiants sous l’espace de noms sélectionné sont extraits dans une liste et le premier est utilisé comme ID de personne. | Tous les identifiants sous l’espace de noms sélectionné sont extraits dans une liste et le premier est utilisé comme ID de personne. (Seul un espace de noms valide peut être sélectionné au moment de la création de la connexion. Il n’est donc pas possible qu’un espace de noms/ID non valide soit utilisé comme ID de personne). |
+| **[!UICONTROL Utiliser l&#39;espace de noms d&#39;identité principal] coché**<br/>![ Utiliser l&#39;espace de noms d&#39;identité principal](assets/use-primary-identity-namespace.png) | Customer Journey Analytics supprime la ligne. | Customer Journey Analytics supprime la ligne, car aucun ID principal n’est spécifié. | Tous les identifiants marqués comme principaux, sous tous les espaces de noms, sont extraits dans une liste. Ils sont ensuite triés par ordre alphabétique. Avec ce nouveau tri, le premier espace de noms avec son premier ID est utilisé comme ID de personne. | L’ID unique est utilisé comme ID de personne. | Même si l’espace de noms peut être non valide (il n’est pas présent dans Adobe Experience Platform), Customer Journey Analytics utilise l’ID principal sous cet espace de noms comme ID de personne. |
+| **[!UICONTROL Espace de noms de carte des identités spécifique] sélectionné**<br/>![ Ne pas utiliser l&#39;espace de noms d&#39;identité principal](assets/not-use-primary-identity-namespace.png) | Customer Journey Analytics supprime la ligne. | Tous les identifiants sous l’espace de noms sélectionné sont extraits dans une liste et le premier est utilisé comme ID de personne. | Tous les identifiants sous l’espace de noms sélectionné sont extraits dans une liste et le premier est utilisé comme ID de personne. | Tous les identifiants sous l’espace de noms sélectionné sont extraits dans une liste et le premier est utilisé comme ID de personne. | Tous les identifiants sous l’espace de noms sélectionné sont extraits dans une liste et le premier est utilisé comme ID de personne. (Seul un espace de noms valide peut être sélectionné au moment de la création de la connexion. Il n’est donc pas possible qu’un espace de noms/ID non valide soit utilisé comme ID de personne). |
 
 {style="table-layout:auto"}
 
@@ -1017,5 +1017,5 @@ Ce calcul est effectué pour chaque jeu de données de la connexion.
 >[!MORELIKETHIS]
 >
 >* [Vue d’ensemble de l’ingestion de données](/help/data-ingestion/data-ingestion.md)
->* Blog : [utilisation des jeux de données d’événement, de recherche et de profil dans Adobe Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?profile.language=fr&lang=fr)
+>* Blog : [utilisation des jeux de données d’événement, de recherche et de profil dans Adobe Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699)
 

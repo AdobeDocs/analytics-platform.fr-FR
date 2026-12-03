@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: 3199a70eee577f4e283208e2c5089c05fe20ed0d
 workflow-type: tm+mt
 source-wordcount: '1323'
-ht-degree: 4%
+ht-degree: 13%
 ---
 
 # Configuration d’une visualisation de matrice
@@ -75,14 +75,14 @@ Voir [Présentation de la matrice](/help/analysis-workspace/visualizations/matri
 
 1. Continuez avec la section suivante, [Afficher le nombre de chevauchements ou l&#39;intensité de la corrélation](#view-overlap-count-or-correlation-strength).
 
-## Afficher le nombre de chevauchements ou l&#39;intensité de corrélation
+## Afficher le nombre de chevauchements ou l’intensité de corrélation
 
 <!-- markdownlint-disable MD034 -->
 
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="Nombre de chevauchements par rapport à l’intensité de corrélation"
->abstract="<p>**Le nombre de chevauchements** est la valeur de la mesure sélectionnée où un élément de dimension de ligne et un élément de dimension de colonne se chevauchent.</p><p>**L’intensité de la corrélation** est une corrélation linéaire, de -1 à +1, de la proximité de la mesure pour les deux éléments de dimension qui se déplacent ensemble au fil du temps. Une valeur de +1 signifie qu&#39;ils s&#39;élèvent et tombent ensemble, 0 signifie qu&#39;il n&#39;y a aucune relation, et -1 signifie qu&#39;ils se déplacent dans des directions opposées. La force de corrélation est calculée séparément du chevauchement, de sorte que les éléments de dimension avec peu de chevauchement peuvent toujours avoir une forte corrélation.</p>"
+>abstract="<p>**Le nombre de chevauchements** est la valeur de la mesure sélectionnée où un élément de dimension de ligne et un élément de dimension de colonne se chevauchent.</p><p>**L’intensité de la corrélation** est une corrélation linéaire, de -1 à +1, de la proximité de la mesure pour les deux éléments de dimension qui se déplacent ensemble au fil du temps. Une valeur de +1 signifie qu’ils s’élèvent et baissent ensemble, 0 signifie qu’il n’y a aucune relation, et -1 signifie qu’ils se déplacent dans des directions opposées. L’intensité de corrélation est calculée séparément du chevauchement, de sorte que les éléments de dimension avec peu de chevauchement peuvent toujours avoir une forte corrélation.</p>"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -94,7 +94,7 @@ Vous pouvez activer/désactiver la visualisation de la matrice pour afficher le 
 
    * [!UICONTROL **Nombre de chevauchements**] : indique le niveau de chevauchement existant pour chaque élément de dimension de ligne avec chaque élément de dimension de colonne. Chaque cellule affiche la valeur de la mesure sélectionnée pour les personnes, les sessions ou les événements (selon le conteneur) où les deux éléments de dimension se produisent.
 
-   * [!UICONTROL **Intensité de la corrélation**] : indique la proximité de la mesure sélectionnée pour chaque élément de dimension de ligne et chaque élément de dimension de colonne se déplace ensemble sur la période du panneau, sous la forme d’une corrélation linéaire de -1 à +1. Une valeur de +1 signifie que les deux éléments de dimension montent et descendent toujours ensemble, 0 signifie qu’il n’y a aucune relation, et -1 signifie qu’ils se déplacent toujours dans des directions opposées. La force de corrélation est calculée séparément du chevauchement, de sorte que les éléments de dimension avec peu de chevauchement peuvent toujours avoir une forte corrélation. La corrélation est calculée à la granularité temporelle indiquée dans le paramètre [!UICONTROL **Granularité de la corrélation**]. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+   * [!UICONTROL **Intensité de la corrélation**] : indique la proximité de la mesure sélectionnée pour chaque élément de dimension de ligne et chaque élément de dimension de colonne se déplace ensemble sur la période du panneau, sous la forme d’une corrélation linéaire de -1 à +1. Une valeur de +1 signifie que les deux éléments de dimension montent et descendent toujours ensemble, 0 signifie qu’il n’y a aucune relation, et -1 signifie qu’ils se déplacent toujours dans des directions opposées. L’intensité de corrélation est calculée séparément du chevauchement, de sorte que les éléments de dimension avec peu de chevauchement peuvent toujours avoir une forte corrélation. La corrélation est calculée à la granularité temporelle indiquée dans le paramètre [!UICONTROL **Granularité de la corrélation**]. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
    Une légende dans le coin supérieur droit de la visualisation Matrice affiche l’échelle de couleur de la vue actuelle : faible à élevée pour le nombre de chevauchements ou négative (-1) à positive (+1) pour l’intensité de la corrélation.
 
@@ -154,7 +154,7 @@ Pour afficher le chevauchement dans une visualisation de Venn :
 
 1. Dans une visualisation de la matrice, cliquez avec le bouton droit sur la cellule dont vous souhaitez afficher le chevauchement.
 
-1. Sélectionnez [!UICONTROL **Afficher à Venn**].
+1. Select [!UICONTROL **Afficher à Venn**].
 
    Une visualisation de Venn est ajoutée au panneau. Un cercle représente l’élément de dimension de ligne et l’autre cercle représente l’élément de dimension de colonne. La visualisation de Venn utilise la même mesure que la visualisation Matrice. <!-- SME CHECK: Where is the Venn visualization added? Are segments created for each dimension item, and do they use the Matrix container? Is the option available for diagonal cells and in the Correlation strength view? -->
 

@@ -53,7 +53,7 @@ ht-degree: 86%
 >abstract="Annule les fonctionnalités avancées de création de rapports de Customer Journey Analytics avec Journey Optimizer."
 
 
-Une fois que vous avez [créé ou modifié une ou plusieurs connexions](/help/connections/create-connection.md), vous pouvez les gérer dans **[!UICONTROL Connexions]**. L’interface [!UICONTROL Connexions] vous permet d’effectuer les opérations suivantes :
+Une fois que vous avez [créé ou modifié une ou plusieurs connexions](/help/connections/create-connection.md), vous pouvez les gérer dans **[!UICONTROL Connexions]**. L&#39;interface [!UICONTROL Connexions] vous permet d&#39;effectuer les opérations suivantes :
 
 * Affichez toutes vos connexions, y compris le propriétaire, le sandbox et la date de création et de modification des connexions.
 * Modifiez une connexion.
@@ -83,14 +83,14 @@ Les colonnes ou icônes suivantes sont disponibles dans le tableau.
 | ![Informations](/help/assets/icons/InfoOutline.svg) | Pour afficher des informations sur [!UICONTROL Jeux de données inclus], [!UICONTROL Sandbox], [!UICONTROL Propriétaire], etc., sélectionnez ![Informations](/help/assets/icons/InfoOutline.svg) en regard du nom de la connexion.<p>Une fenêtre contextuelle affiche des détails sur le jeu de données. <p>![Fenêtre contextuelle des informations de connexion](assets/connection-info-popup.png) |
 | ![Vue de données](/help/assets/icons/DataAdd.svg) | Pour [créer une vue de données](#create-a-data-view) pour la connexion, sélectionnez ![Vue de données](/help/assets/icons/DataAdd.svg). Cette icône s’affiche uniquement lorsqu’aucune vue de données n’est déjà associée à la connexion. |
 | ![Plus](/help/assets/icons/More.svg) | Sélectionnez ![Plus](/help/assets/icons/More.svg) pour ouvrir un menu contextuel. Vous pouvez sélectionner : <p>![Modifier](/help/assets/icons/Edit.svg) **[!UICONTROL Modifier]** pour [modifier](#edit-a-connection) une connexion.<p>![Supprimer](/help/assets/icons/Delete.svg) **[!UICONTROL Supprimer]** pour [supprimer](#delete-a-connection) une connexion.<p>![Vue de données](/help/assets/icons/DataAdd.svg) **[!UICONTROL Créer une vue de données]** pour [créer une vue de données](#create-a-data-view) pour la connexion.<p>![GraphPathing](/help/assets/icons/GraphPathing.svg) **[!UICONTROL Mappage de connexion]** pour afficher un [mappage de connexion](#map-a-connection) pour la connexion. |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Type de connexion &#x200B;]** | Type de connexion : connexion basée sur une **[!UICONTROL personne]** ou un **[!UICONTROL compte]**. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Type de connexion ]** | Type de connexion : connexion basée sur une **[!UICONTROL personne]** ou un **[!UICONTROL compte]**. |
 | **[!UICONTROL Jeux de données]** | Un ou plusieurs liens vers les jeux de données qui font partie de la connexion. Vous pouvez sélectionner le lien hypertexte du jeu de données pour afficher le jeu de données dans la connexion. Si d’autres jeux de données font partie de la connexion sélectionnée, sélectionnez **[!UICONTROL +*x* plus]** pour afficher un panneau **[!UICONTROL Jeux de données inclus]**. Ce panneau affiche des liens vers tous les jeux de données et une option permettant de ![Search](/help/assets/icons/Search.svg) rechercher des jeux de données spécifiques faisant partie de la connexion.<p>![Jeux de données inclus](assets/datasets-included.png)<p>Sélectionnez un nom de jeu de données pour ouvrir ce jeu de données dans l’interface d’Experience Platform dans un nouvel onglet. |
 | **[!UICONTROL Sandbox]** | [Sandbox Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/sandbox/home) dʼoù cette connexion tire ses jeux de données. Vous sélectionnez ce sandbox lorsque vous avez créé la connexion. Vous ne pouvez pas modifier le sandbox une fois qu’une connexion est enregistrée. |
 | **[!UICONTROL Propriétaire]** | Personne qui a créé la connexion. |
-| **[!UICONTROL Importer de nouvelles données]** | Statut de l’import de nouvelles données pour les jeux de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _activés]**&#x200B;pour les jeux de données configurés afin d’importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** pour les jeux de données non configurés pour importer de nouvelles données. |
+| **[!UICONTROL Importer de nouvelles données]** | Statut de l’import de nouvelles données pour les jeux de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _activés]**pour les jeux de données configurés afin d’importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** pour les jeux de données non configurés pour importer de nouvelles données. |
 | **[!UICONTROL Date de création]** | Date et heure auxquelles la connexion a été créée. |
 | **[!UICONTROL Dernière modification]** | Date et heure de la dernière mise à jour de la connexion. |
-| **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi sur l’ensemble des jeux de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ont échoué]**&#x200B;pour le nombre de renvois ayant échoué dans les jeux de données,<p>![Statut orange](assets/status-orange.svg) **[!UICONTROL _x _ renvois en cours de traitement]**&#x200B;pour le nombre de renvois en cours de traitement dans les jeux de données,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ renvois terminés]**&#x200B;pour le nombre de renvois terminés pour les jeux de données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est défini pour les jeux de données dans la connexion. |
+| **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi sur l’ensemble des jeux de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ont échoué]**pour le nombre de renvois ayant échoué dans les jeux de données,<p>![Statut orange](assets/status-orange.svg) **[!UICONTROL _x _ renvois en cours de traitement]**pour le nombre de renvois en cours de traitement dans les jeux de données,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ renvois terminés]**pour le nombre de renvois terminés pour les jeux de données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est défini pour les jeux de données dans la connexion. |
 | **[!UICONTROL Intégrations]** | Affiche toutes les applications Experience Platform activées avec la connexion. |
 | **[!UICONTROL Utiliser dans CJA]** | Indique si la connexion a été activée pour une utilisation avec Customer Journey Analytics. |
 
@@ -109,11 +109,11 @@ Pour appliquer un filtre à la liste des connexions, sélectionnez ![Filtrer](/h
 | **[!UICONTROL Jeux de données]** | Seules les connexions associées aux jeux de données que vous sélectionnez s’affichent. |
 | **[!UICONTROL Propriétaire]** | Seules les connexions appartenant aux personnes que vous sélectionnez s’affichent. |
 | **[!UICONTROL Sandbox]** | Seules les connexions disponibles dans les sandbox que vous sélectionnez s’affichent. |
-| **[!UICONTROL Type de connexion]** | Filtrez les connexions {type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} basées sur **[!UICONTROL personne]** ou sur **[!UICONTROL compte]**. |
+| **[!UICONTROL Type de connexion]** | Filtrez les connexions [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} de **[!UICONTROL personne]** ou de **[!UICONTROL compte]**. |
 | **[!UICONTROL Utiliser dans CJA]** | Sélectionnez **[!UICONTROL Activé]** pour afficher uniquement les connexions activées pour une utilisation avec Customer Journey Analytics. Sélectionnez **[!UICONTROL Désactivé]** pour afficher uniquement les connexions qui ne sont pas encore activées pour une utilisation avec Customer Journey Analytics. |
 | **[!UICONTROL Intégrations]** | Seules les connexions avec les intégrations sélectionnées s’affichent. |
 
-Sélectionnez ![Filtrer](/help/assets/icons/Filter.svg) **[!UICONTROL Masquer les filtres]** pour masquer le volet de filtrage.
+Select ![Filtre](/help/assets/icons/Filter.svg) **[!UICONTROL Masquez les filtres]** pour masquer le volet de filtrage.
 
 ### Modifier une connexion
 
@@ -178,7 +178,7 @@ Vous pouvez utiliser une connexion Journey Optimizer dans Customer Journey Analy
 
 * Effectuez une analyse approfondie des données Journey Optimizer dans Customer Journey Analytics (à l’aide du bouton **[!UICONTROL Analyser dans CJA]** dans Journey Optimizer).
 
-  Pour plus d’informations, voir [Analyser dans Customer Journey Analytics](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/reporting/channel-report/report-cja-manage#cja-template).
+  Pour plus d&#39;informations, voir [Analyser dans Customer Journey Analytics](https://experienceleague.adobe.com/fr/docs/journey-optimizer/using/reporting/channel-report/report-cja-manage#cja-template).
 
 * Modifiez la connexion Journey Optimizer et les vues de données associées.
 
@@ -304,12 +304,12 @@ Le tableau des jeux de données affiche les colonnes suivantes pour chaque jeu d
 | **[!UICONTROL Lots ajoutés]** | Nombre de lots qui ont été ajoutés à une connexion au cours de la période sélectionnée. |
 | **[!UICONTROL Dernier ajout]** | Date et heure du dernier lot ajouté à une connexion. |
 | **[!UICONTROL Type de source de données]** | Type de source. Vous définissez le type de source lorsque vous ajoutez un jeu de données à une connexion. |
-| **[!UICONTROL Type de jeu de données]** | [Type de jeu de données](create-connection.md#dataset-types). Le type peut être **[!UICONTROL Événement]**, **[!UICONTROL Profil]**, **[!UICONTROL Recherche]** ou **[!UICONTROL Synthèse]**. Un jeu de données ad hoc ou relationnel est identifié par **[!UICONTROL (ad hoc)]** ou **[!UICONTROL (relationnel)]**. Par exemple, **[!UICONTROL Événement (ad hoc)]** ou **[!UICONTROL Recherche (relationnelle)]**. |
-| **[!UICONTROL Assemblé]** | Si un jeu de données est [activé pour le groupement dans l’interface utilisateur de connexion](/help/stitching/use-stitching-ui.md), la valeur est **[!UICONTROL true]**. Sinon, la valeur est **[!UICONTROL false]**. Les jeux de données groupés qui sont le résultat de la procédure [requête d’assemblage](/help/stitching//use-stitching.md) ne sont pas identifiés comme groupés dans ce tableau et ont par défaut une valeur de **[!UICONTROL false]**. |
+| **[!UICONTROL Type de jeu de données]** | [Type de jeu de données](create-connection.md#dataset-types). Le type peut être **[!UICONTROL Événement]**, **[!UICONTROL Profil]**, **[!UICONTROL Recherche]** ou **[!UICONTROL Synthèse]**. Un jeu de données ad hoc ou relationnel est identifié par **[!UICONTROL (Adhoc)]** ou **[!UICONTROL (Relationnel)]**. Par exemple, **[!UICONTROL Événement (ad hoc)]** ou **[!UICONTROL Recherche (relationnelle)]**. |
+| **[!UICONTROL Assemblé]** | Si un jeu de données est [activé pour le groupement dans l’interface utilisateur de connexion](/help/stitching/use-stitching-ui.md), la valeur est **[!UICONTROL true]**. Sinon, la valeur est **[!UICONTROL false]**. Les jeux de données groupés qui sont le résultat de la [procédure de demande de groupement](/help/stitching//use-stitching.md) ne sont pas identifiés comme groupés dans ce tableau et ont par défaut une valeur de **[!UICONTROL false]**. |
 | **[!UICONTROL Schéma]** | Schéma Experience Platform sur lequel est basé ce jeu de données. |
-| **[!UICONTROL Importer de nouvelles données]** | Statut de l’import des nouvelles données pour le jeu de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ activés]**&#x200B;si le jeu de données est configuré pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** si le jeu de données est configuré pour ne pas importer de nouvelles données. |
-| **[!UICONTROL Transformer les données]** | Statut de transformation des jeux de données de recherche B2B applicables. Voir [Transformer des jeux de données pour les recherches B2B](transform-datasets-b2b-lookups.md) pour plus d’informations.<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _activés]**&#x200B;pour les jeux de données applicables activés pour la transformation, <p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** pour les jeux de données applicables non activés pour la transformation, et<p>**[!UICONTROL N/A]** pour tous les autres jeux de données, non applicables pour la transformation. |
-| **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour le jeu de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**&#x200B;pour le nombre de renvois ayant échoué,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**&#x200B;pour le nombre de renvois en cours de traitement,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**&#x200B;pour le nombre de renvois terminés, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où les renvois ne sont pas configurés. |
+| **[!UICONTROL Importer de nouvelles données]** | Statut de l’import des nouvelles données pour le jeu de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ activés]**si le jeu de données est configuré pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** si le jeu de données est configuré pour ne pas importer de nouvelles données. |
+| **[!UICONTROL Transformer les données]** | Statut de transformation des jeux de données de recherche B2B applicables. Voir [Transformer des jeux de données pour les recherches B2B](transform-datasets-b2b-lookups.md) pour plus d’informations.<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _activés]**pour les jeux de données applicables activés pour la transformation, <p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** pour les jeux de données applicables non activés pour la transformation, et<p>**[!UICONTROL N/A]** pour tous les autres jeux de données, non applicables pour la transformation. |
+| **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour le jeu de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**pour le nombre de renvois ayant échoué,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**pour le nombre de renvois en cours de traitement,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**pour le nombre de renvois terminés, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où les renvois ne sont pas configurés. |
 
 >[!IMPORTANT]
 >
@@ -330,12 +330,12 @@ Lorsqu’aucun jeu de données individuel n’est sélectionné dans le tableau 
 | **[!UICONTROL Description de la connexion]** | Description plus détaillée concernant lʼobjectif de cette connexion. |
 | **[!UICONTROL Sandbox]** | [Sandbox Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/sandbox/home) dʼoù cette connexion tire ses jeux de données. Vous sélectionnez ce sandbox lorsque vous avez créé la connexion. Vous ne pouvez pas modifier le sandbox une fois qu’une connexion est enregistrée. |
 | **[!UICONTROL ID de connexion]** | Identifiant généré pour la connexion. Vous pouvez utiliser ![Copier](/help/assets/icons/Copy.svg) pour copier la valeur. |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Type d’ID principal &#x200B;]** | Type d’identifiant principal pour la connexion : **[!UICONTROL Personne]** pour une connexion basée sur une personne, **[!UICONTROL Compte]** pour une connexion basée sur un compte. |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Conteneurs &#x200B;]** | Conteneurs configurés pour la connexion. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Type d’ID principal ]** | Type d’identifiant principal pour la connexion : **[!UICONTROL Personne]** pour une connexion basée sur une personne, **[!UICONTROL Compte]** pour une connexion basée sur un compte. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Conteneurs ]** | Conteneurs configurés pour la connexion. |
 | **[!UICONTROL Vues de données utilisant la connexion]** | Vues de données qui utilisent cette connexion. |
-| **[!UICONTROL Importer de nouvelles données]** | Statut de l’import de nouvelles données pour les jeux de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _activés]**&#x200B;pour le nombre de jeux de données configurés pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** pour le nombre de jeux de données pour lesquels le nouvel import de données est désactivé. |
-| **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour les jeux de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**&#x200B;pour le nombre de renvois ayant échoué dans les jeux de données,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**&#x200B;pour le nombre de renvois en cours de traitement dans les jeux de données,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**&#x200B;pour le nombre de renvois terminés pour les jeux de données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est défini pour les jeux de données dans la connexion. |
-| **[!UICONTROL Transformer les données]** | Statut de transformation des jeux de données de recherche B2B applicables. Voir [Transformer des jeux de données pour les recherches B2B](transform-datasets-b2b-lookups.md) pour plus d’informations.<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _activés]**&#x200B;pour le nombre de jeux de données activés pour la transformation. |
+| **[!UICONTROL Importer de nouvelles données]** | Statut de l’import de nouvelles données pour les jeux de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _activés]**pour le nombre de jeux de données configurés pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** pour le nombre de jeux de données pour lesquels le nouvel import de données est désactivé. |
+| **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour les jeux de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**pour le nombre de renvois ayant échoué dans les jeux de données,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**pour le nombre de renvois en cours de traitement dans les jeux de données,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**pour le nombre de renvois terminés pour les jeux de données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est défini pour les jeux de données dans la connexion. |
+| **[!UICONTROL Transformer les données]** | Statut de transformation des jeux de données de recherche B2B applicables. Voir [Transformer des jeux de données pour les recherches B2B](transform-datasets-b2b-lookups.md) pour plus d’informations.<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _activés]**pour le nombre de jeux de données activés pour la transformation. |
 | **[!UICONTROL Créé par]** | Nom de la personne qui a créé la connexion. |
 | **[!UICONTROL Dernière modification]** | Date et heure de la dernière modification apportée à la connexion. |
 | **[!UICONTROL Dernière modification par]** | Nom de la personne qui a modifié la connexion pour la dernière fois. |
@@ -346,8 +346,8 @@ Lorsqu’une ligne de jeu de données est sélectionnée dans le tableau des jeu
 
 | Détails | Description |
 | --- | --- |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL ID de compte global &#x200B;]** | Identité que vous avez spécifiée comme ID de compte global pour la connexion. Applicable uniquement pour une connexion basée sur un compte pour laquelle un conteneur de compte global est configuré. |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL ID de compte &#x200B;]** | Identité que vous avez spécifiée comme ID de compte pour la connexion. Applicable uniquement pour une connexion basée sur un compte pour laquelle aucun conteneur de compte global n’est configuré. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL ID de compte global ]** | Identité que vous avez spécifiée comme ID de compte global pour la connexion. Applicable uniquement pour une connexion basée sur un compte pour laquelle un conteneur de compte global est configuré. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL ID de compte ]** | Identité que vous avez spécifiée comme ID de compte pour la connexion. Applicable uniquement pour une connexion basée sur un compte pour laquelle aucun conteneur de compte global n’est configuré. |
 | **[!UICONTROL ID de personne]** | Identité que vous avez spécifiée comme ID de personne pour la connexion. |
 | **[!UICONTROL Clé]** | Clé que vous avez spécifiée pour un jeu de données de recherche. |
 | **[!UICONTROL Clé correspondante]** | Clé correspondante que vous avez spécifiée pour un jeu de données de recherche. |
@@ -358,10 +358,10 @@ Lorsqu’une ligne de jeu de données est sélectionnée dans le tableau des jeu
 | **[!UICONTROL Lots ajoutés]** | Nombre de lots ayant été ajoutés à une connexion. |
 | **[!UICONTROL Enregistrements supprimés]** | Nombre d’enregistrements de jeux de données (lignes) supprimés d’une connexion au cours de la période sélectionnée. |
 | **[!UICONTROL Dernier ajout]** | Date et heure du dernier lot ajouté à une connexion. |
-| **[!UICONTROL Importer de nouvelles données]** | Statut de l’import des nouvelles données pour le jeu de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ activés]**&#x200B;si le jeu de données est configuré pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** si le jeu de données est configuré pour ne pas importer de nouvelles données. |
-| **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour le jeu de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**&#x200B;pour le nombre de renvois ayant échoué,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**&#x200B;pour le nombre de renvois en cours de traitement,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**&#x200B;pour le nombre de renvois terminés, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est configuré.<p>Pour afficher une boîte de dialogue avec une vue d’ensemble des renvois précédents pour le jeu de données, sélectionnez <img src="./assets/pastbackfill.svg" alt="Renvois précédents" width="15"/> **[!UICONTROL Renvois précédents]**. |
+| **[!UICONTROL Importer de nouvelles données]** | Statut de l’import des nouvelles données pour le jeu de données : <p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _ activés]**si le jeu de données est configuré pour importer de nouvelles données, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _x désactivés_]** si le jeu de données est configuré pour ne pas importer de nouvelles données. |
+| **[!UICONTROL Renvoyer les données]** | Statut des données de renvoi pour le jeu de données.<p>![Statut rouge](assets/status-red.svg) **[!UICONTROL _x _renvois ayant échoué]**pour le nombre de renvois ayant échoué,<p>![Statut rouge](assets/status-orange.svg) **[!UICONTROL _x _renvois en cours de traitement]**pour le nombre de renvois en cours de traitement,<p>![Statut vert](assets/status-green.svg) **[!UICONTROL _x _renvois terminés]**pour le nombre de renvois terminés, et<p>![Statut gris](assets/status-gray.svg) **[!UICONTROL _Désactivé_]** au cas où aucun renvoi n’est configuré.<p>Pour afficher une boîte de dialogue avec une vue d’ensemble des renvois précédents pour le jeu de données, sélectionnez <img src="./assets/pastbackfill.svg" alt="Renvois précédents" width="15"/> **[!UICONTROL Renvois précédents]**. |
 | **[!UICONTROL Type de source de données]** | Type de source de données tel que défini lors de l’ajout du jeu de données à la connexion. |
-| **[!UICONTROL Type de jeu de données]** | [Type de jeu de données](create-connection.md#dataset-types). Le type peut être **[!UICONTROL Événement]**, **[!UICONTROL Profil]**, **[!UICONTROL Recherche]** ou **[!UICONTROL Synthèse]**. Un jeu de données ad hoc ou relationnel est identifié par **[!UICONTROL (ad hoc)]** ou **[!UICONTROL (relationnel)]**. Par exemple, **[!UICONTROL Événement (ad hoc)]** ou **[!UICONTROL Recherche (relationnelle)]**. |
+| **[!UICONTROL Type de jeu de données]** | [Type de jeu de données](create-connection.md#dataset-types). Le type peut être **[!UICONTROL Événement]**, **[!UICONTROL Profil]**, **[!UICONTROL Recherche]** ou **[!UICONTROL Synthèse]**. Un jeu de données ad hoc ou relationnel est identifié par **[!UICONTROL (Adhoc)]** ou **[!UICONTROL (Relationnel)]**. Par exemple, **[!UICONTROL Événement (ad hoc)]** ou **[!UICONTROL Recherche (relationnelle)]**. |
 | **[!UICONTROL Schéma]** | Schéma Experience Platform sur lequel est basé ce jeu de données. |
 | **[!UICONTROL Identifiant du jeu de données]** | Identifiant de jeu de données tel que généré dans Experience Platform. |
 
@@ -459,7 +459,7 @@ Lorsqu’une ligne de jeu de données est sélectionnée dans le tableau des jeu
 
 >[!CONTEXTUALHELP]
 >id="connections_usage_aca_monthlyreportablerows"
->title="Lignes Content Analytics mensuelles"
+>title="Lignes Content Analytics mensuelles"
 >abstract="Cette option effectue le suivi du nombre de lignes Content Analytics disponibles pour la création de rapports. Les lignes sur lesquelles effectuer des rapports sont les lignes ingérées moins les lignes ignorées et supprimées lors de l’ingestion. Les lignes sur lesquelles effectuer des rapports servent de mesure clé pour la facturation et l’utilisation des données."
 
 >[!CONTEXTUALHELP]
@@ -501,7 +501,7 @@ Lorsqu’une ligne de jeu de données est sélectionnée dans le tableau des jeu
 
 >[!CONTEXTUALHELP]
 >id="connections_breakdown_aca_monthlyreportablerows"
->title="Lignes Content Analytics mensuelles"
+>title="Lignes Content Analytics mensuelles"
 >abstract="Les lignes Content Analytics mensuelles sont des valeurs d’instantané, et non des totaux agrégés. Ces valeurs sont mises à jour de manière dynamique en fonction du dernier mois de la période sélectionnée. Les valeurs reflètent l’instantané du mois sélectionné."
 
 
@@ -514,7 +514,7 @@ Pour chaque module auquel vous avez droit, une section réductible est disponibl
 
 ### Utilisation de CJA
 
-L’interface **[!UICONTROL Utilisation de]** utilise les mesures suivantes :
+L’interface **[!UICONTROL Utilisation de CJA]** utilise les mesures suivantes :
 
 | Nom de la mesure | Description |
 |---|---|
@@ -531,7 +531,7 @@ L’interface **[!UICONTROL Utilisation de]** utilise les mesures suivantes :
 >Les données sont collectées à partir de juillet 2024 pour les enregistrements principaux, historiques et totaux. Contactez votre gestionnaire de compte pour obtenir des données historiques antérieures.
 >
 
-L’interface **[!UICONTROL Utilisation de]** se compose de deux panneaux :
+L’interface **[!UICONTROL Utilisation de CJA]** se compose de deux panneaux :
 
 * Le panneau **[!UICONTROL Mesures d’utilisation des clés]** qui affiche :
 
@@ -539,11 +539,11 @@ L’interface **[!UICONTROL Utilisation de]** se compose de deux panneaux :
 
     * **[!UICONTROL Lignes de données principales à déclarer]**. Nombre total de lignes disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent. Par exemple, au 1er février 2024, ce nombre indique le nombre total de lignes disponibles dont la date et l’heure d’événement sont comprises entre janvier 2023 et janvier 2024.
     * **[!UICONTROL Lignes de capacité de données étendue]**. Nombre total de lignes disponibles sur une période de plus de 13 mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent. Par exemple, au 1er février 2024, ce nombre indique le nombre total de lignes disponibles dont la date et l’heure d’événement sont antérieures à janvier 2023.
-    * **[!UICONTROL Lignes ingérées mensuelles]**. Lignes ingérées au cours du mois de facturation, avec une modification en pourcentage par rapport au mois précédent
+    * **[!UICONTROL Lignes ingérées mensuellement]**. Lignes ingérées au cours du mois de facturation, avec une modification en pourcentage par rapport au mois précédent
     * **[!UICONTROL Volume de données principal]**. Quantité totale de données stockées sur le disque, horodatées pour le mois en cours (en To), avec un pourcentage de modification par rapport au mois précédent.
     * **[!UICONTROL Taille moyenne des lignes]**. Stockage moyen consommé par chaque ligne ingérée pour le mois en cours (en Ko), avec la modification en pourcentage par rapport au mois précédent.
 
-  * Deux visualisations à barres verticales qui affichent les **[!UICONTROL lignes de données principales à signaler]** et **[!UICONTROL lignes de capacité de données étendue]** au cours des 13 derniers mois.
+  * Visualisation sous forme de deux barres verticales qui affichent les **[!UICONTROL lignes de données principales à signaler]** et **[!UICONTROL lignes de capacité de données étendue]** au cours des 13 derniers mois.
 
     Lorsque vous pointez sur une barre empilée dans la visualisation, une fenêtre contextuelle affiche le nombre de lignes de cette partie spécifique de la barre.
 
@@ -553,7 +553,7 @@ L’interface **[!UICONTROL Utilisation de]** se compose de deux panneaux :
 
   Le sous-panneau **[!UICONTROL Lignes ingérées]** mesure le nombre total d’enregistrements ajoutés au système chaque mois, ce qui fournit des informations sur la croissance des données et les taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
 
-  Vous pouvez pointer sur des points de données dans les visualisations pour afficher une fenêtre contextuelle contenant plus de détails. Vous pouvez sélectionner une **[!UICONTROL Période]** qui s’applique à la fois aux **[!UICONTROL Lignes ingérées]** et **[!UICONTROL Lignes à déclarer]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
+  Vous pouvez pointer sur des points de données dans les visualisations pour afficher une fenêtre contextuelle contenant plus de détails. Vous pouvez sélectionner une **[!UICONTROL période]** qui s’applique à la fois aux **[!UICONTROL lignes ingérées]** et aux **[!UICONTROL lignes à signaler]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
 
   +++
 
@@ -561,10 +561,10 @@ L’interface **[!UICONTROL Utilisation de]** se compose de deux panneaux :
 
   La visualisation **[!UICONTROL Lignes à déclarer]** effectue le suivi du nombre de lignes disponibles pour la création de rapports en soustrayant les lignes ignorées et supprimées des lignes ingérées, ce qui sert de mesure clé pour la facturation et l’utilisation des données. Le sous-panneau fournit deux synthèses :
 
-  * **[!UICONTROL Total des lignes à déclarer]** : synthèse du total des lignes à déclarer jusqu&#39;à ce mois.
-  * **[!UICONTROL Mois de déclaration mensuelle]** : synthèse du total des lignes de déclaration de ce mois et de la modification par rapport au mois précédent.
+  * **[!UICONTROL Total des lignes à signaler]** : résumé du total des lignes à signaler jusqu&#39;à ce mois.
+  * **[!UICONTROL Mois à déclarer mensuel]** : résumé du total des lignes à déclarer de ce mois et de la modification par rapport au mois précédent.
 
-  Vous pouvez pointer sur des points de données dans les visualisations pour afficher une fenêtre contextuelle contenant plus de détails. Vous pouvez sélectionner une **[!UICONTROL Période]** qui s’applique à la fois aux **[!UICONTROL Lignes ingérées]** et **[!UICONTROL Lignes à déclarer]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
+  Vous pouvez pointer sur des points de données dans les visualisations pour afficher une fenêtre contextuelle contenant plus de détails. Vous pouvez sélectionner une **[!UICONTROL période]** qui s’applique à la fois aux **[!UICONTROL lignes ingérées]** et aux **[!UICONTROL lignes à signaler]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
 
   +++
 
@@ -572,7 +572,7 @@ L’interface **[!UICONTROL Utilisation de]** se compose de deux panneaux :
 
   Vous pouvez utiliser le tableau **[!UICONTROL Répartition des détails]** pour afficher les mesures détaillées par connexion, jeu de données, sandbox et balises. Les jeux de données sont indiqués à l’aide de leur identifiant plutôt que de leur nom, car leur nom peut être modifié au cours d’une période de reporting. Les jeux de données ou les connexions inconnus font l’objet de rapport via leurs identifiants.
 
-  Pour les mois précédant septembre 2024, les données ont été collectées au niveau des jeux de données et s’affichent sous la forme [!UICONTROL Autres jeux de données] par souci de clarté. À compter de septembre 2024, les données seront collectées au niveau d’un jeu de données granulaire et [!UICONTROL autres jeux de données] n’apparaîtront plus.
+  Pour les mois précédant septembre 2024, les données ont été collectées au niveau des jeux de données et s’affichent sous la forme [!UICONTROL Autres jeux de données] par souci de clarté. À compter de septembre 2024, les données seront collectées au niveau d’un jeu de données granulaire et [!UICONTROL les autres jeux de données] n’apparaîtront plus.
 
   * Pour modifier la répartition, sélectionnez une combinaison pour **[!UICONTROL Afficher par]** et **[!UICONTROL Répartir par]**.
 
@@ -583,18 +583,18 @@ L’interface **[!UICONTROL Utilisation de]** se compose de deux panneaux :
     | **[!UICONTROL Sandbox]** | **[!UICONTROL Connexion]** |
     | **[!UICONTROL Étiquette]** | **[!UICONTROL Connexion]** |
 
-  Vous pouvez sélectionner le mois pour lequel vous souhaitez obtenir la répartition. Sélectionnez un mois dans **[!UICONTROL Mois de répartition]**.
+  Vous pouvez sélectionner le mois pour lequel vous souhaitez obtenir la répartition. Select par mois à partir du **[!UICONTROL Mois de répartition]**.
 
 
   +++
 
 ### Utilisation de Content Analytics
 
-L’interface **[!UICONTROL Utilisation de]** utilise les mesures suivantes :
+L’interface **[!UICONTROL Utilisation de Content Analytics]** utilise les mesures suivantes :
 
 | Nom de la mesure | Description |
 |---|---|
-| **Lignes principales à signaler de** | Nombre total de lignes spécifiques à Content Analytics disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de lignes disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024. |
+| **Lignes Principales À Signaler De Content Analytics** | Nombre total de lignes spécifiques à Content Analytics disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de lignes disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024. |
 | **Lignes Content Analytics mensuelles** | Cette option effectue le suivi du nombre de lignes Content Analytics disponibles pour la création de rapports. Les lignes sur lesquelles effectuer des rapports sont les lignes ingérées moins les lignes ignorées et supprimées lors de l’ingestion. Les lignes sur lesquelles effectuer des rapports servent de mesure clé pour la facturation et l’utilisation des données. |
 
 >[!NOTE]
@@ -602,26 +602,26 @@ L’interface **[!UICONTROL Utilisation de]** utilise les mesures suivantes :
 >Les données sont collectées à partir de juillet 2024 pour les enregistrements principaux, historiques et totaux. Contactez votre gestionnaire de compte pour obtenir des données historiques antérieures.
 >
 
-L’interface **[!UICONTROL Utilisation de]** se compose de deux panneaux :
+L’interface **[!UICONTROL Utilisation de Content Analytics]** se compose de deux panneaux :
 
 * Le panneau **[!UICONTROL Mesures d’utilisation des clés]** qui affiche :
 
   * Deux visualisations de synthèse qui affichent les modifications totales et en pourcentage par rapport au mois précédent pour :
 
-    * **[!UICONTROL Principales lignes à signaler d’Analytics]**. Nombre total de lignes spécifiques à Content Analytics disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de lignes disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024.
+    * **[!UICONTROL Lignes Core Analytics À Signaler]**. Nombre total de lignes spécifiques à Content Analytics disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de lignes disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024.
     * **Lignes Content Analytics mensuelles**. Cette option effectue le suivi du nombre de lignes Content Analytics disponibles pour la création de rapports. Les lignes sur lesquelles effectuer des rapports sont les lignes ingérées moins les lignes ignorées et supprimées lors de l’ingestion. Les lignes sur lesquelles effectuer des rapports servent de mesure clé pour la facturation et l’utilisation des données.
 
-  * Une visualisation à barres verticales empilées qui affiche les **[!UICONTROL lignes principales à signaler de]** au cours des 13 derniers mois.
+  * Visualisation sous forme de barres verticales empilées qui affiche les **[!UICONTROL lignes principales à signaler de Content Analytics]** au cours des 13 derniers mois.
 
     Lorsque vous pointez sur une barre empilée dans la visualisation, une fenêtre contextuelle affiche le nombre de lignes de cette partie spécifique de la barre.
 
 * Panneau combiné affichant deux sous-panneaux pour :
 
-  +++ Lignes Content Analytics mensuelles
+  +++ Lignes Content Analytics mensuelles
 
-  Le sous-panneau **[!UICONTROL Lignes mensuelles de Content Analytics]** mesure le nombre total d’enregistrements mensuels de Content Analytics ajoutés au système chaque mois, fournissant ainsi insight en termes de croissance des données et de taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
+  Le sous-panneau **[!UICONTROL Lignes mensuelles de Content Analytics]** mesure le nombre total d’enregistrements mensuels de Content Analytics ajoutés au système chaque mois, fournissant ainsi insight en matière de croissance des données et de taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
 
-  Vous pouvez pointer sur des points de données dans la visualisation pour afficher une fenêtre contextuelle contenant plus de détails. Vous pouvez sélectionner une **[!UICONTROL Période]** ou utiliser ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
+  Vous pouvez pointer sur des points de données dans la visualisation pour afficher une fenêtre contextuelle contenant plus de détails. Vous pouvez sélectionner une **[!UICONTROL période]** ou utiliser le ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
 
   +++
 
@@ -629,7 +629,7 @@ L’interface **[!UICONTROL Utilisation de]** se compose de deux panneaux :
 
   Vous pouvez utiliser le tableau **[!UICONTROL Répartition des détails]** pour afficher les mesures détaillées par connexion, jeu de données, sandbox et balises. Les jeux de données sont indiqués à l’aide de leur identifiant plutôt que de leur nom, car leur nom peut être modifié au cours d’une période de reporting. Les jeux de données ou les connexions inconnus font l’objet de rapport via leurs identifiants.
 
-  Pour les mois précédant septembre 2024, les données ont été collectées au niveau des jeux de données et s’affichent sous la forme [!UICONTROL Autres jeux de données] par souci de clarté. À compter de septembre 2024, les données seront collectées au niveau d’un jeu de données granulaire et [!UICONTROL autres jeux de données] n’apparaîtront plus.
+  Pour les mois précédant septembre 2024, les données ont été collectées au niveau des jeux de données et s’affichent sous la forme [!UICONTROL Autres jeux de données] par souci de clarté. À compter de septembre 2024, les données seront collectées au niveau d’un jeu de données granulaire et [!UICONTROL les autres jeux de données] n’apparaîtront plus.
 
   * Pour modifier la répartition, sélectionnez une combinaison pour **[!UICONTROL Afficher par]** et **[!UICONTROL Répartir par]**.
 
@@ -640,40 +640,40 @@ L’interface **[!UICONTROL Utilisation de]** se compose de deux panneaux :
     | **[!UICONTROL Sandbox]** | **[!UICONTROL Connexion]** |
     | **[!UICONTROL Étiquette]** | **[!UICONTROL Connexion]** |
 
-  Vous pouvez sélectionner le mois pour lequel vous souhaitez obtenir la répartition. Sélectionnez un mois dans **[!UICONTROL Mois de répartition]**.
+  Vous pouvez sélectionner le mois pour lequel vous souhaitez obtenir la répartition. Select par mois à partir du **[!UICONTROL Mois de répartition]**.
 
   +++
 
 
 ### Utilisation de CJA B2B Edition
 
-L’interface **[!UICONTROL Utilisation de CJA B2B edition]** utilise les mesures suivantes :
+L’interface **[!UICONTROL Utilisation du B2B edition CJA]** utilise les mesures suivantes :
 
 | Nom de la mesure | Description |
 |---|---|
 | **BPP à déclaration obligatoire principale** | Nombre total de lignes à déclarer de profil professionnel disponibles au cours des 13 derniers mois pour le mois en cours, avec une variation en pourcentage par rapport au mois précédent.  Par exemple, au 1er février 2024, ce nombre indique le nombre total de lignes disponibles dont la date et l’heure d’événement sont comprises entre janvier 2023 et janvier 2024. |
-| **Historique à signaler BPP** | Nombre total de lignes à déclarer de profil professionnel disponibles sur une période de plus de 13 mois pour le mois en cours, avec une variation en pourcentage par rapport au mois précédent. Par exemple, au 1er février 2024, ce nombre indique le nombre total de lignes disponibles dont la date et l’heure d’événement sont antérieures à janvier 2023. |
+| **BPP historique à signaler** | Nombre total de lignes à déclarer de profil professionnel disponibles sur une période de plus de 13 mois pour le mois en cours, avec une variation en pourcentage par rapport au mois précédent. Par exemple, au 1er février 2024, ce nombre indique le nombre total de lignes disponibles dont la date et l’heure d’événement sont antérieures à janvier 2023. |
 
 >[!NOTE]
 >
 >Les données sont collectées à partir de juillet 2024 pour les enregistrements principaux, historiques et totaux. Contactez votre gestionnaire de compte pour obtenir des données historiques antérieures.
 >
 
-L’interface **[!UICONTROL Utilisation de CJA B2B edition]** se compose d’un panneau qui affiche des sous-panneaux pour :
+L’interface **[!UICONTROL Utilisation du B2B edition CJA]** se compose d’un panneau qui affiche des sous-panneaux pour :
 
 +++ BPP à déclaration obligatoire principale.
 
-Le sous-groupe **[!UICONTROL BPP principal à déclaration obligatoire]** mesure le nombre total d’enregistrements mensuels de profil professionnel principal à déclaration obligatoire ajoutés au système chaque mois, fournissant ainsi insight sur la croissance des données et les taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
+Le sous-panneau **[!UICONTROL BPP à déclaration obligatoire de base]** mesure le nombre total d’enregistrements mensuels de profil professionnel à déclaration obligatoire de base ajoutés au système chaque mois, fournissant insight dans la croissance des données et les taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
 
-Vous pouvez pointer sur les points de données dans la visualisation pour afficher une fenêtre contextuelle avec plus de détails s’appliquant à la fois aux **[!UICONTROL principaux produits à déclaration obligatoire]** et aux **[!UICONTROL produits à déclaration obligatoire historiques]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
+Vous pouvez pointer sur les points de données dans la visualisation pour afficher une fenêtre contextuelle avec plus de détails qui s’applique à la fois aux **[!UICONTROL BPP à déclaration obligatoire principaux]** et aux **[!UICONTROL BPP à déclaration historique]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
 
 +++
 
 +++ Historique BPP à déclarer.
 
-Le sous-panneau **[!UICONTROL Historique à reporter BPP]** mesure le nombre total d’enregistrements de profil professionnel historiques à reporter mensuels ajoutés au système chaque mois, fournissant ainsi insight sur la croissance des données et les taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
+Le sous-panneau **[!UICONTROL Historique à signaler]** mesure le nombre total d’enregistrements mensuels historiques à signaler du profil professionnel ajoutés au système chaque mois, fournissant ainsi insight sur la croissance des données et les taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
 
-Vous pouvez pointer sur les points de données dans la visualisation pour afficher une fenêtre contextuelle avec plus de détails s’appliquant à la fois aux **[!UICONTROL principaux produits à déclaration obligatoire]** et aux **[!UICONTROL produits à déclaration obligatoire historiques]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
+Vous pouvez pointer sur les points de données dans la visualisation pour afficher une fenêtre contextuelle avec plus de détails qui s’applique à la fois aux **[!UICONTROL BPP à déclaration obligatoire principaux]** et aux **[!UICONTROL BPP à déclaration historique]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
 
 +++
 
@@ -692,7 +692,7 @@ Pour les mois précédant septembre 2024, les données ont été collectées au
   | **[!UICONTROL Sandbox]** | **[!UICONTROL Connexion]** |
   | **[!UICONTROL Étiquette]** | **[!UICONTROL Connexion]** |
 
-Vous pouvez sélectionner le mois pour lequel vous souhaitez obtenir la répartition. Sélectionnez un mois dans **[!UICONTROL Mois de répartition]**.
+Vous pouvez sélectionner le mois pour lequel vous souhaitez obtenir la répartition. Select par mois à partir du **[!UICONTROL Mois de répartition]**.
 
 +++
 
@@ -703,7 +703,7 @@ L’interface **[!UICONTROL Utilisation des médias en flux continu]** utilise l
 
 | Nom de la mesure | Description |
 |---|---|
-| **démarrages mensuels du média** | Nombre total de démarrages média mensuels disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de démarrages média disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024. |
+| **Démarrages Mensuels Du Média** | Nombre total de démarrages média mensuels disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de démarrages média disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024. |
 
 >[!NOTE]
 >
@@ -715,11 +715,11 @@ L’interface **[!UICONTROL Utilisation des médias en flux continu]** se compos
 
 * Le panneau **[!UICONTROL Mesures d’utilisation des clés]** qui affiche :
 
-  * Visualisation de synthèse qui affiche les modifications totales et en pourcentage par rapport au mois précédent pour **[!UICONTROL démarrages mensuels du média]**.
+  * Une visualisation de synthèse qui affiche les modifications totales et en pourcentage par rapport au mois précédent pour **[!UICONTROL démarrages mensuels de médias]**.
 
     Nombre total de démarrages média mensuels disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de démarrages média disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024.
 
-  * Une visualisation à barres verticales empilées qui affiche le **[!UICONTROL démarrages mensuels des médias]** au cours des 13 derniers mois.
+  * Une visualisation à barres verticales empilées qui affiche les **[!UICONTROL démarrages mensuels de médias]** au cours des 13 derniers mois.
 
     Lorsque vous pointez sur une barre empilée dans la visualisation, une fenêtre contextuelle affiche le nombre de lignes de cette partie spécifique de la barre.
 
@@ -727,9 +727,9 @@ L’interface **[!UICONTROL Utilisation des médias en flux continu]** se compos
 
   +++ Démarrages mensuels du contenu multimédia
 
-  Le sous-panneau **[!UICONTROL Démarrages mensuels des médias]** mesure le nombre total d’enregistrements de démarrage mensuels des médias ajoutés au système chaque mois, fournissant ainsi insight en matière de croissance des données et de taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
+  Le sous-panneau **[!UICONTROL Démarrages mensuels des médias]** mesure le nombre total d’enregistrements de démarrages mensuels des médias ajoutés au système chaque mois, fournissant ainsi insight en matière de croissance des données et de taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
 
-  Vous pouvez pointer sur des points de données dans la visualisation pour afficher une fenêtre contextuelle contenant plus de détails. Vous pouvez sélectionner une **[!UICONTROL Période]** ou utiliser ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
+  Vous pouvez pointer sur des points de données dans la visualisation pour afficher une fenêtre contextuelle contenant plus de détails. Vous pouvez sélectionner une **[!UICONTROL période]** ou utiliser le ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
 
   +++
 
@@ -748,7 +748,7 @@ L’interface **[!UICONTROL Utilisation des médias en flux continu]** se compos
     | **[!UICONTROL Sandbox]** | **[!UICONTROL Connexion]** |
     | **[!UICONTROL Étiquette]** | **[!UICONTROL Connexion]** |
 
-  Vous pouvez sélectionner le mois pour lequel vous souhaitez obtenir la répartition. Sélectionnez un mois dans **[!UICONTROL Mois de répartition]**.
+  Vous pouvez sélectionner le mois pour lequel vous souhaitez obtenir la répartition. Select par mois à partir du **[!UICONTROL Mois de répartition]**.
 
   +++
 
