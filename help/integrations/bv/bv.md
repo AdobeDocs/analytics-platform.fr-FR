@@ -15,7 +15,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: d4e5167bfcb453e16eb83e523f8fe8f704df5ce9
 workflow-type: tm+mt
 source-wordcount: '844'
 ht-degree: 3%
@@ -23,13 +23,13 @@ ht-degree: 3%
 
 # Intégration de Adobe Brand Visibility
 
-[&#128279;](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/home){target="_blank"} est une application IA générative pour l&#39;optimisation du moteur de génération, conçue pour aider les marques à améliorer leur visibilité, leur précision et leur influence dans les environnements de recherche pilotés par l&#39;IA. Brand Visibility fournit des informations sur la présence des marques dans les réponses générées par l’IA, propose des recommandations de contenu prescriptives et automatise les correctifs d’optimisation.
+[Adobe Brand Visibility](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/home){target="_blank"} est une application IA générative pour l’optimisation du moteur de génération, conçue pour aider les marques à améliorer leur visibilité, leur précision et leur influence dans les environnements de recherche pilotés par l’IA. Brand Visibility fournit des informations sur la présence des marques dans les réponses générées par l’IA, propose des recommandations de contenu prescriptives et automatise les correctifs d’optimisation.
 
 L’IA est devenue un canal de découverte essentiel. Les agents de grands modèles linguistiques (LLM), tels que ChatGPT, Claude, Copilot et Perplexity, explorent le contenu de la marque.
 
 >[!NOTE]
 >
->Vous devez avoir une offre payante de Visibilité des marques. Vous pouvez ensuite [configurer et activer](./configure.md) la source Adobe Brand Visibility dans votre sandbox Experience Platform.
+>Vous devez avoir une offre payante de Visibilité des marques. Vous devez ensuite [configurer et activer](./configure.md) la source Adobe Brand Visibility dans votre sandbox Experience Platform.
 >
 
 
@@ -77,7 +77,7 @@ Vous activez la source Adobe Brand Visibility dans Experience Platform. La sourc
 
 Le jeu de données :
 
-* Utilise des [jeux de données récapitulatifs](/help/data-views/summary-data.md) basés sur la classe Mesures récapitulatives XDM.
+* Utilise [des jeux de données récapitulatifs](/help/data-views/summary-data.md) basés sur la classe Mesures récapitulatives XDM.
 * Regroupe les données par URL et hôte, heure et caractéristiques de requête telles que le type de robot, le fournisseur de réseau CDN et le statut.
 
 >[!NOTE]
@@ -87,7 +87,7 @@ Le jeu de données :
 
 Comme il s’agit d’un jeu de données de résumé, vous pouvez l’utiliser comme jeu de données de recherche et le joindre à un jeu de données d’événement sur une clé URL complète.
 
-Brand Visibility vous fournit cette clé dans la dimension **URL du réseau CDN**. Il combine l’hôte et le chemin d’accès demandé en une seule URL complète normalisée, comme le stocke Customer Journey Analytics pour les données web. Le succès de la jointure dépend de votre propre collecte de données. Votre jeu de données d’événement a besoin d’un champ d’URL complet équivalent, ou d’un champ que vous pouvez analyser et normaliser pour correspondre à l’URL fournie par Brand Visibility. Lorsque les deux côtés se résolvent sur la même URL complète, l’enregistrement de Visibilité des marques correspond à la page correspondante dans vos données web.
+Brand Visibility vous fournit cette clé dans la dimension **URL CDN**. Il combine l’hôte et le chemin d’accès demandé en une seule URL complète normalisée, comme le stocke Customer Journey Analytics pour les données web. Le succès de la jointure dépend de votre propre collecte de données. Votre jeu de données d’événement a besoin d’un champ d’URL complet équivalent, ou d’un champ que vous pouvez analyser et normaliser pour correspondre à l’URL fournie par Brand Visibility. Lorsque les deux côtés se résolvent sur la même URL complète, l’enregistrement de Visibilité des marques correspond à la page correspondante dans vos données web.
 
 Voir pour plus d’informations :
 
@@ -96,4 +96,5 @@ Voir pour plus d’informations :
 
 ## Intégration sortante
 
-Pour plus d’informations sur l’intégration sortante, consultez la section [Intégration de &#x200B;](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/resources/customer-journey-analytics-integration){target="_blank"} dans la documentation de Adobe Brand Visibility.
+Pour plus d’informations sur l’intégration sortante, consultez la section [Intégration Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/customer-journey-analytics-integration){target="_blank"} dans la documentation de Adobe Brand Visibility.
+
