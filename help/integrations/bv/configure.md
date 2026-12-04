@@ -15,18 +15,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
 workflow-type: tm+mt
-source-wordcount: '2118'
+source-wordcount: '2154'
 ht-degree: 0%
 ---
 # Installation et configuration de l’intégration entrante
 
-Cet article présente les [conditions préalables](#prerequisites), [responsabilités](#responsibilities), [étapes de vérification](#verification), [étapes de dépannage](#troubleshoot) et [critères d’achèvement](#completion-criteria) pour configurer l’intégration entrante de Brand Visibility avec Customer Journey Analytics.
+Cet article présente les [conditions préalables](#prerequisites), les [responsabilités](#responsibilities), les [étapes de vérification](#verification), les [étapes de dépannage](#troubleshoot) et les [critères d’achèvement](#completion-criteria) pour l’installation et la configuration de l’intégration entrante de Brand Visibility avec Customer Journey Analytics.
 
 ## Conditions préalables
 
-Tenez compte des conditions préalables suivantes avant d’activer l’intégration entrante. Utilisez la [procédure de vérification](#verification) ci-dessous pour confirmer chaque condition préalable.
+Tenez compte des conditions préalables suivantes avant d’activer l’intégration entrante. Utilisez la [procédure de vérification](#verification) ci-dessous pour confirmer chaque prérequis.
 
 ### Transfert de journal BYOCDN
 
@@ -40,7 +40,7 @@ Confirmez les deux parties de la remise :
 1. Brand Visibility reçoit et détecte les journaux du site approprié. Le site peut ensuite être sélectionné dans la source Adobe Brand Visibility d’Experience Platform.
 
 Le transfert de journal BYOCDN fournit les données de requête CDN côté serveur utilisées pour l’analyse du trafic des agents automatisés. Les données ne dépendent pas des balises JavaScript exécutées dans un navigateur. L’élément requis
-Le flux de journal du réseau CDN s’assure que le jeu de données de résumé en aval contient les données de trafic agentic de Brand Visibility prévues. Pour plus d’informations, consultez la [référence du transfert de journal BYOCDN](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/log-forwarding/log-forwarding-overview).
+Le flux de journal du réseau CDN s’assure que le jeu de données de résumé en aval contient les données de trafic agentic de Brand Visibility prévues. Pour plus d&#39;informations, consultez la [référence du transfert de journal BYOCDN](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/log-forwarding/log-forwarding-overview).
 
 ### Informations requises
 
@@ -62,7 +62,7 @@ Vérifiez que chaque site est disponible à la sélection dans la source Adobe B
 
 ### Sandbox
 
-Vous pouvez ajouter le jeu de données à la connexion CJA une fois que le jeu de données aura apparu dans **[!UICONTROL Jeux de données]** dans cette sandbox.
+Vous pouvez ajouter le jeu de données à la connexion CJA une fois que le jeu de données aura apparu dans **[!UICONTROL Jeux de données]** dans ce sandbox.
 
 Confirmez ce qui suit :
 
@@ -80,7 +80,7 @@ le trafic.
 
 Brand Visibility utilise les journaux d’accès CDN pour identifier les requêtes provenant des robots et des agents automatisés. Ce trafic ne déclenche pas les balises JavaScript du navigateur et n’est donc pas capturé par le biais d’une implémentation Web Analytics conventionnelle.
 
-Pour obtenir une description détaillée de l’intégration entrante, de la structure du jeu de données et des champs disponibles, voir [&#x200B; à propos du jeu de données &#x200B;](#about-the-dataset).
+Pour obtenir une description détaillée de l&#39;intégration entrante, de la structure du jeu de données et des champs disponibles, consultez [à propos du jeu de données](#about-the-dataset).
 
 La source de Visibilité des marques crée le jeu de données de résumé dans Experience Platform en utilisant :
 
@@ -88,11 +88,11 @@ La source de Visibilité des marques crée le jeu de données de résumé dans E
 * Le groupe de champs **[!UICONTROL Résumé des requêtes CDN]**
 * Champs organisés sous un objet **[!UICONTROL cdn]**
 
-Le connecteur crée le jeu de données pour chaque site Brand Visibility, en utilisant le modèle de dénomination suivant : <code>Jeu de données Adobe Brand Visibility (ABV) - _baseUrl sans schéma_</code>. <br/>Par exemple, `Adobe Brand Visibility (ABV) Dataset - example.com` pour la <https://example.com> du site.
+Le connecteur crée le jeu de données pour chaque site Brand Visibility, en utilisant le modèle de dénomination suivant : <code>Jeu de données Adobe Brand Visibility (ABV) - _baseUrl sans schéma_</code>. <br/>Par exemple `Adobe Brand Visibility (ABV) Dataset - example.com` pour le site <https://example.com>.
 
-Les jeux de données créés avant l’adoption de cette convention de nommage affichent le modèle précédent <code>LLM Optimization (LLMO) Dataset - _baseUrl sans schéma_</code>.
+Les jeux de données créés avant l’adoption de cette convention d’affectation des noms affichent le modèle précédent <code>Jeu de données d’optimisation du LLM (LLMO) - _baseUrl sans schéma_</code>.
 
-Recherchez le jeu de données dans **[!UICONTROL Jeux de données]** dans le sandbox où vous avez créé le flux de données.
+Recherchez le jeu de données dans **[!UICONTROL Jeux de données]** dans le sandbox où vous avez créé le flux de données..
 
 Le jeu de données est constitué de données de synthèse agrégées. Lors de l’analyse du volume de requêtes dans Customer Journey Analytics, utilisez la mesure **[!UICONTROL Nombre de requêtes CDN]** fournie plutôt que de compter les lignes du jeu de données.
 
@@ -124,37 +124,37 @@ n’est pas disponible pour les utilisateurs par le biais d’une vue de donnée
 Pour activer la source :
 
 1. Dans Experience Platform, sélectionnez le sandbox dans lequel vous souhaitez placer le jeu de données. Un site ne peut être alloué qu’une seule fois. Assurez-vous donc que ce sandbox est celui que vous souhaitez.
-1. Accédez à **[!UICONTROL Sources]**, puis **[!UICONTROL Catalogue]** et enfin aux applications Adobe. Sur la carte **&#x200B;**, sélectionnez **[!UICONTROL Configurer]** la première fois. Ensuite, la carte affiche **[!UICONTROL Ajouter des données]**.
+1. Accédez à **[!UICONTROL Sources]**, puis **[!UICONTROL Catalogue]**, puis applications Adobe. Sur la carte **[!UICONTROL Adobe Brand Visibility]**, sélectionnez **[!UICONTROL Configurer]** la première fois. Ensuite, la carte affiche **[!UICONTROL Ajouter des données]**.
 
-   ![Sélectionner la Visibilité des marques à partir des sources](assets/aep-sources-select-bv.png)
+   ![Visibilité des marques Select à partir de sources](assets/aep-sources-select-bv.png)
 
-1. Sélectionnez **[!UICONTROL Ajouter des données]**.
+1. Select **[!UICONTROL Ajouter des données]**.
 
-   ![Ajouter des données à la source de Visibilité des marques &#x200B;](assets/aep-sources-bv-add-data.png)
+   ![Ajouter des données à la source de Visibilité des marques de données](assets/aep-sources-bv-add-data.png)
 
-1. À l’étape ➊ **[!UICONTROL Sélectionner des données]** :
+1. À l’étape ➊ **[!UICONTROL Données Select]** :
 
-   1. Sélectionnez le site dans le tableau **[!UICONTROL Nom du site]**. Une fois qu’un site a été alloué à un flux de données, vous ne pouvez plus sélectionner le site dans ce sandbox ou dans un autre.
+   1. Select le site à partir de la table **[!UICONTROL Nom du site]**. Une fois qu’un site a été alloué à un flux de données, vous ne pouvez plus sélectionner le site dans ce sandbox ou dans un autre.
 
-      ![Étape 1 de la configuration de la source de Visibilité des marques &#x200B;](assets/bv-source-step-1.png)
+      ![Étape 1 de la configuration de la source de Visibilité des marques](assets/bv-source-step-1.png)
 
    1. Sélectionnez **[!UICONTROL Suivant]**.
 
 1. À l’étape ➋ **[!UICONTROL Détails du flux de données]** :
 
-   1. Saisissez un **[!UICONTROL Nom du flux de données]** et un **[!UICONTROL Description]** facultatif. Vous pouvez également vous abonner aux alertes **[!UICONTROL Début de l’exécution du flux de données des sources]**, **[!UICONTROL Succès de l’exécution du flux de données des sources]** et **[!UICONTROL Échec de l’exécution du flux de données des sources]**.
+   1. Saisissez un **[!UICONTROL nom de flux de données]** et une **[!UICONTROL description]** facultative. Vous pouvez également vous abonner aux alertes **[!UICONTROL Début de l’exécution du flux de données des sources]**, **[!UICONTROL Succès de l’exécution du flux de données des sources]** et **[!UICONTROL Échec de l’exécution du flux de données des sources]**.
 
       ![Étape 2 de la configuration de la source Brand Visibulity](assets/bv-source-step-2.png)
 
    1. Sélectionnez **[!UICONTROL Suivant]**.
 
-1. À l’étape ➌ **[!UICONTROL Révision]** :
+1. À l’étape ➌ **[!UICONTROL Réviser]** :
 
    1. Vérifiez la connexion et l’affectation du jeu de données.
 
-      ![Étape 3 de la configuration de la source de Visibilité des marques &#x200B;](assets/bv-source-step-3.png)
+      ![Étape 3 de la configuration de la source de Visibilité des marques](assets/bv-source-step-3.png)
 
-   1. sélectionnez **[!UICONTROL Terminer]**.
+   1. sélectionner **[!UICONTROL Terminer]**.
 
 Le jeu de données est affecté automatiquement et aucun mappage de champ n’est requis.
 
@@ -181,14 +181,14 @@ Procédez comme suit pour vérifier l’intégration entrante :
 1. Vérifiez le jeu de données dans Experience Platform.
 
    Après avoir créé le flux de données :
-   1. Connectez-vous à **&#x200B;**.
-   1. Sélectionnez le sandbox dans lequel vous avez créé le flux de données.
+   1. Connexion à **[!UICONTROL Experience Platform]**.
+   1. Select sandbox dans lequel vous avez créé le flux de données.
    1. Recherchez le jeu de données de votre site Brand Visibility dans **[!UICONTROL Jeux de données]**.
    1. Vérifiez que le jeu de données est associé au site de Visibilité des marques attendu.
-   1. Enregistrez le **[!UICONTROL Identifiant du jeu de données]** et le **[!UICONTROL Schéma]** lié.
+   1. Enregistrez le **[!UICONTROL identifiant du jeu de données]** et le **[!UICONTROL schéma]** lié.
    1. Passez en revue le nombre d’enregistrements du jeu de données, les dernières informations d’ingestion et les données d’exemple disponibles lorsque cela est autorisé.
    1. Ouvrez le schéma lié et vérifiez la structure XDM attendue :
-      * Classe : **[!UICONTROL mesures récapitulatives XDM]**
+      * Classe : **[!UICONTROL Mesures récapitulatives XDM]**
       * Groupe de champs : **[!UICONTROL Résumé des requêtes CDN]**
       * Objet : **[!UICONTROL cdn]**
       * Dimensions et mesures attendues, telles que **[!UICONTROL botType]**, **[!UICONTROL cdnProvider]**, **[!UICONTROL url]**, **[!UICONTROL host]**, **[!UICONTROL status]**, **[!UICONTROL requests]** et **[!UICONTROL timeToFirstByte]**.
@@ -198,7 +198,7 @@ Procédez comme suit pour vérifier l’intégration entrante :
    Votre administrateur Customer Journey Analytics doit ajouter le jeu de données à la connexion prévue :
 
    1. Connectez-vous à Customer Journey Analytics.
-   1. [Créer une connexion ou modifier la connexion existante prévue](/help/connections/create-connection.md). Vérifiez que la connexion utilise le même sandbox Experience Platform dans lequel le jeu de données a été créé.
+   1. [Créez une nouvelle connexion ou modifiez la connexion existante prévue](/help/connections/create-connection.md). Vérifiez que la connexion utilise le même sandbox Experience Platform dans lequel le jeu de données a été créé.
    1. Recherchez le jeu de données par nom ou par identifiant de jeu de données.
    1. Ajoutez le jeu de données à la connexion.
    1. Configurez les paramètres du jeu de données en fonction de la conception Customer Journey Analytics du client.
@@ -210,7 +210,7 @@ Procédez comme suit pour vérifier l’intégration entrante :
    Une fois que le jeu de données fait partie de la connexion :
    1. Connectez-vous à Customer Journey Analytics.
    1. [Créez une vue de données ou modifiez la vue de données](/help/data-views/create-dataview.md) associée au cas d’utilisation de création de rapports prévu.
-   1. Sélectionnez la connexion qui contient le jeu de données Managed Brand Visibility.
+   1. Select la connexion qui contient le jeu de données managed Brand Visibility.
    1. Ajoutez les champs de schéma requis en tant que dimensions ou mesures.
    1. Renseignez les champs nécessaires à l&#39;analyse planifiée, par exemple :
       * **[!UICONTROL Type de robot CDN]**
@@ -219,7 +219,7 @@ Procédez comme suit pour vérifier l’intégration entrante :
       * **[!UICONTROL Hôte CDN]**
       * **[!UICONTROL Statut HTTP du réseau CDN]**
       * **[!UICONTROL Nombre de requêtes CDN]**
-      * **[!UICONTROL Temps moyen jusqu’au premier octet du réseau CDN]**
+      * **[!UICONTROL Temps moyen jusqu&#39;au premier octet du réseau CDN]**
    1. Enregistrez la vue de données.
    1. Validez les champs dans Analysis Workspace ou le workflow de création de rapports sélectionné par le client.
 
@@ -276,7 +276,7 @@ Examinez les étapes suivantes si des problèmes se produisent :
   * Les champs de schéma attendus ont été ajoutés en tant que composants de la vue de données.
   * Les champs ont été placés dans la section **[!UICONTROL Dimensions]** ou **[!UICONTROL Mesures]** prévue.
   * La vue de données a été enregistrée après l’ajout des composants.
-  * Le schéma du jeu de données correspond à la structure attendue du groupe de champs **[!UICONTROL Résumé des requêtes CDN]**.
+  * Le schéma du jeu de données correspond à la structure de groupe de champs **[!UICONTROL Résumé des requêtes CDN]** attendue.
 
 * Le site ne figure pas dans la liste.
 
@@ -291,7 +291,7 @@ Examinez les étapes suivantes si des problèmes se produisent :
 
 * Le flux de données affiche le statut En échec .
 
-  Utilisez le tableau de bord **[!UICONTROL Surveillance]**. La présentation de **[!UICONTROL Sources]** indique qu’un flux de données source qui échoue en continu pendant 30 jours est automatiquement désactivé.
+  Utilisez le tableau de bord **[!UICONTROL Surveillance]**. La présentation des **[!UICONTROL Sources]** indique qu’un flux de données source qui échoue en continu pendant 30 jours est automatiquement désactivé.
 
 
 ## Critères d’achèvement
@@ -307,3 +307,8 @@ L’intégration entrante est prête pour la configuration de Customer Journey A
 * Vous avez ajouté le jeu de données à la connexion CJA prévue.
 * Vous avez configuré les composants de vue de données CJA appropriés.
 
+>[!MORELIKETHIS]
+>
+>* [Connecteur source Adobe Brand Visibility](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [Connexion de Adobe Brand Visibility à Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>
