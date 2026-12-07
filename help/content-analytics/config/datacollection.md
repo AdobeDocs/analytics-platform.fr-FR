@@ -25,17 +25,23 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d9715c3da9893e1c47b702acb4daef5e666bedd7
+source-git-commit: d46b652e5cc3179fe9d76e67a7abe8e38bbe008d
 workflow-type: tm+mt
-source-wordcount: 1093
-ht-degree: 52%
-
+source-wordcount: '1297'
+ht-degree: 36%
 ---
 
+# Collecte de données Content Analytics
 
-# Collecte de données dans Content Analytics
+Cet article explique en détail comment Content Analytics collecte des données.
 
-Cet article explique en détail comment Content Analytics collecte les données
+>[!IMPORTANT]
+>
+>Lorsque vous configurez et implémentez Adobe Content Analytics et que vous commencez effectivement à collecter des données d’analyse de contenu, assurez-vous que votre configuration n’envoie pas de données personnelles à Content Analytics.
+>Vous devez également vous assurer que les données personnelles sensibles ne sont pas collectées, traitées ou stockées via Content Analytics.
+>Pour vous assurer que les informations collectées sont appropriées pour Content Analytics et conformes aux exigences de confidentialité de votre organisation, vérifiez votre configuration avant d’activer la collecte de données.
+>
+
 
 ## Définitions
 
@@ -45,10 +51,10 @@ Les définitions suivantes sont utilisées dans le cadre de cet article :
   * Pour le canal **web**, une expérience est définie comme le contenu textuel d’une page web entière. Pour la collecte de données, Content Analytics enregistre l’Experience ID basé sur l’URL de la page. Ensuite, le texte de la page est capturé via le service de récupération.
   * Pour le canal **mobile**, une expérience est définie et suivie dans l’application mobile à l’aide de l’extension Content Analytics pour Adobe Experience Platform Mobile SDK.
 * **Experience ID** :
-  * Pour le canal web, l’ID d’expérience est une combinaison unique de l’URL appropriée (URL de base plus tous les paramètres qui génèrent du contenu sur la page) et de la [version de l’expérience](manual.md#versioning).
+  * Pour le canal web, l’ID d’expérience est une combinaison unique de l’URL appropriée (URL de base plus tous les paramètres qui génèrent du contenu sur la page) et de la [version d’expérience](manual.md#versioning).
     * Dans le cadre de la [configuration](configuration.md), vous spécifiez les paramètres pertinents pour toute URL complète donnée.
     * Vous définissez un [identifiant de version](manual.md#versioning) à utiliser afin de collecter correctement les modifications apportées à vos expériences.
-  * Pour le canal **mobile**, l’ID d’expérience est la valeur renvoyée par à l’aide de l’appel API `registerExperience`.
+  * Pour le canal **mobile**, l’ID d’expérience est la valeur renvoyée de à l’aide de l’appel API `registerExperience`.
 * **Ressource** : une image. Content Analytics enregistre l’URL de la ressource.
 * **ID de ressource** : URL de la ressource.
 * **URL appropriée** : l’URL de base ainsi que tous les paramètres qui pilotent le contenu sur la page.
@@ -61,13 +67,30 @@ Content Analytics nécessite Experience Platform Edge Network Web SDK (pour le c
 La bibliothèque Content Analytics collecte des données lorsque :
 
 * Content Analytics est inclus dans la bibliothèque de balises chargée sur la page ou utilisée dans l’application mobile.
-* L’URL de la page et l’URL de la ressource sont configurées dans l’extension web [&#128279;](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/extensions/client/content-analytics/overview){target="_blank"}, qui fait partie de la bibliothèque de balises incluse.
-* L’URL de la ressource, l’emplacement de la ressource ou l’emplacement de l’expérience ne sont pas exclus dans l’extension mobile Content Analytics [&#128279;](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/).
+* L’URL de la page et l’URL de la ressource sont configurées dans l’[extension web Content Analytics](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/extensions/client/content-analytics/overview){target="_blank"}, qui fait partie de la bibliothèque de balises incluse.
+* L’URL de la ressource, l’emplacement de la ressource ou l’emplacement de l’expérience ne sont pas exclus dans l’[extension mobile Content Analytics](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/).
+
+### Expériences
+
+Content Analytics présente la version publique d’une page, qui résulte de son URL.
+
+Si la personnalisation ou le contenu dynamique est implémenté par le biais de paramètres dans les paramètres d’URL appropriés (par exemple, les paramètres de requête), les différentes expériences qui résultent de cette personnalisation ou de ce contenu dynamique sont toutes capturées.
+
+Les expériences résultant de la personnalisation ou du contenu dynamique basé sur les profils, les cookies ou les modifications DOM ne sont pas capturées.
+
+
+### Ressources
+
+Les fonctionnalités d’Assets sont basées sur les URL de ressources qui se trouvent dans HTML lors de l’affichage d’une page.
+
+Assets dont l’URL apparaît dans l’HTML d’une page est recherchée et comptabilisée à chaque visite. Ainsi, les images qui apparaissent sur une version d’une page, mais pas sur une autre en raison de la personnalisation ou du contenu dynamique, sont toujours affichées, mises en avant et comptabilisées.
+
+
 
 
 ## Événement Content Analytics
 
-Cette section décrit les spécificités des événements Web Content Analytics. Voir [Tracking d’expérience](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking/) pour plus d’informations sur les événements Content Analytics mobiles.
+Cette section décrit les spécificités des événements Web Content Analytics. Voir [Suivi d’expérience](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking) pour plus d’informations sur les événements Content Analytics mobiles.
 Un événement Content Analytics comprend les éléments suivants :
 
 * Champs standard
@@ -80,16 +103,16 @@ Un événement Content Analytics comprend les éléments suivants :
 
 Les événements Content Analytics sont collectés comme une séquence des éléments suivants :
 
-1. Un [affichage enregistré ou clic](#recorded-view-or-click).
-1. Déclencheur [&#x200B; pour envoyer un événement Content Analytics](#trigger-to-send-a-content-analytics-event).
+1. Un [affichage enregistré ou un clic](#recorded-view-or-click).
+1. Un déclencheur [pour envoyer un événement Content Analytics](#trigger-to-send-a-content-analytics-event).
 
-Content Analytics collecte les données de cette manière pour refléter cette séquence, au lieu de collecter une vue ou un clic séparément à partir de l’événement qui suit immédiatement. Cette méthode de collecte des données d’analyse de contenu réduit également la quantité de données collectées.
+Content Analytics collecte les données dans cet ordre, au lieu de collecter une vue ou un clic séparément de la collecte de l’événement qui suit immédiatement cette vue ou ce clic. Cette méthode de collecte des données Content Analytics réduit également la quantité de données collectées.
 
 ### Vue ou clic enregistrés
 
 Une vue de ressource est enregistrée lorsque :
 
-* La ressource n’a pas été exclue conformément à la configuration de l’extension Content Analytics.
+* La ressource n’a pas été exclue conformément à la configuration de l’extension Content Analytics.
 * La ressource est vue à 75 %.
 * Cette ressource n’a pas encore été enregistrée pour cette page.
 
@@ -97,7 +120,7 @@ Un clic sur une ressource est enregistré dans les cas suivants :
 
 * La ressource a été vue.
 * La ressource n’a pas été exclue conformément à la configuration de l’extension Content Analytics.
-* Un clic direct sur la ressource, qui est un lien, mène à une autre page.
+* L’utilisateur clique sur la ressource. Pour enregistrer également l’URL de destination de la ressource, un lien sur la ressource est obligatoire et l’utilisateur clique dessus.
 
 Une vue d’expérience est enregistrée lorsque :
 
@@ -119,12 +142,12 @@ Pour réduire le nombre de requêtes réseau envoyées à partir de la page, Con
   * Réduire le navigateur
   * Fermer le navigateur
   * Verrouiller l’écran
-* L’URL est modifiée en conséquence.
+* L’URL change, ce qui entraîne la modification de l’URL concernée.
 * Les vues de ressources enregistrées et prêtes à être envoyées dépassent 32.
 
 >[!NOTE]
 >
->Les événements Content Analytics supplémentaires influencent probablement toute définition de taux de rebond basée sur le nombre d’événements dans une session ou sur une page.
+>Les événements Content Analytics supplémentaires affectent toute définition de taux de rebond basée sur le nombre d&#39;événements dans une session ou une page.
 >
 
 ## Identités
@@ -137,10 +160,10 @@ Content Analytics gère les identités du canal web de la manière suivante :
 
 * L’ECID est automatiquement renseigné dans la partie `identityMap` du schéma Content Analytics.
 * Si vous avez besoin d’autres valeurs d’identité dans le `identityMap`, vous devez définir ces valeurs dans le rappel `onBeforeEventSend` dans l’extension Web SDK.
-* Le groupement basé sur les champs n’est pas pris en charge, car le schéma est détenu par le système. Vous ne pouvez donc pas ajouter un autre champ au schéma pour prendre en charge le groupement basé sur les champs.
+* L’assemblage basé sur les champs n’est pas pris en charge, car le schéma est géré par le système. Pour prendre en charge le groupement basé sur les champs, vous ne pouvez pas ajouter un autre champ au schéma.
 
 
-Pour vous assurer que les données d’identité Content Analytics et les données d’identité des données Web SDK sont correctement regroupées au niveau du champ, modifiez l’option de rappel de la SDK Web [activé avant l’envoi de l’événement](https://experienceleague.adobe.com/fr/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
+Pour vous assurer que les données d’identité Content Analytics et les données d’identité Web SDK sont correctement regroupées au niveau du champ, modifiez l’option de SDK Web [activé avant le rappel d’envoi d’événement](https://experienceleague.adobe.com/fr/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
 
 1. Accédez à la propriété **[!UICONTROL Balises]** qui contient l’extension du SDK Web Adobe Experience Platform et l’extension Adobe Content Analytics.
 1. Sélectionnez ![Plug](/help/assets/icons/Plug.svg) **[!UICONTROL Extensions]**.
@@ -171,7 +194,7 @@ Pour vous assurer que les données d’identité Content Analytics et les donné
 
 ### Mobile
 
-Voir les extensions [Identity pour le service Experience Cloud ID](https://developer.adobe.com/client-sdks/home/base/mobile-core/identity/) et [Identity pour l’extension mobile Edge Network](https://developer.adobe.com/client-sdks/edge/identity-for-edge-network/) pour plus d’informations sur l’utilisation des identités dans votre application mobile.
+Pour plus d’informations sur l’utilisation des identités dans votre application mobile, voir les extensions du service [Identity for Experience Cloud ID](https://developer.adobe.com/client-sdks/home/base/mobile-core/identity/) et [Identity for Edge Network](https://developer.adobe.com/client-sdks/edge/identity-for-edge-network/).
 
 Dès que l’identité change dans l’application mobile, le [lot](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/#batching-settings) actuel de données Content Analytics est réinitialisé afin de démarrer une nouvelle collecte de données Content Analytics pour la nouvelle identité.
 
