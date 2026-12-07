@@ -163,7 +163,7 @@ Content Analytics gère les identités du canal web de la manière suivante :
 * L’assemblage basé sur les champs n’est pas pris en charge, car le schéma est géré par le système. Pour prendre en charge le groupement basé sur les champs, vous ne pouvez pas ajouter un autre champ au schéma.
 
 
-Pour vous assurer que les données d’identité Content Analytics et les données d’identité Web SDK sont correctement regroupées au niveau du champ, modifiez l’option de SDK Web [activé avant le rappel d’envoi d’événement](https://experienceleague.adobe.com/en/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
+Pour vous assurer que les données d’identité Content Analytics et les données d’identité Web SDK sont correctement regroupées au niveau du champ, modifiez l’option de SDK Web [activé avant le rappel d’envoi d’événement](https://experienceleague.adobe.com/fr/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
 
 1. Accédez à la propriété **[!UICONTROL Balises]** qui contient l’extension du SDK Web Adobe Experience Platform et l’extension Adobe Content Analytics.
 1. Sélectionnez ![Plug](/help/assets/icons/Plug.svg) **[!UICONTROL Extensions]**.
