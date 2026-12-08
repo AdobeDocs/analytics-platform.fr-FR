@@ -315,7 +315,7 @@ Pour utiliser le modèle, vous devez spécifier les paramètres appropriés pour
 
 ![Copie d’écran du créateur de règles Obtenir toutes les valeurs dans la liste délimitée](assets/function-template-get-all-values-in-delimited-list.png)
 
-Le champ dérivé devient disponible sous la forme d’un [conteneur personnalisé](/help/data-views/create-dataview.md#containers-1) que vous pouvez sélectionner dans votre vue de données et utiliser pour l’[analyse de sous-événement](/help/components/segments/sub-event.md) dans un projet Workspace.
+Le champ dérivé devient disponible sous la forme d’un [conteneur personnalisé](/help/data-views/create-dataview.md#containers-1) que vous pouvez sélectionner dans votre vue de données et utiliser pour l’[analyse de sous-événements](/help/components/segments/sub-event.md) dans un projet Workspace.
 
 +++
 
@@ -363,7 +363,7 @@ Pour utiliser le modèle, vous devez spécifier les paramètres appropriés pour
 
 ### Obtenir le paramètre de la chaîne de requête {#querystring}
 
-Ce modèle de fonction extrait les valeurs de chaîne de requête pour le paramètre de requête spécifié. Le paramètre de requête respecte la casse. Insérez une fonction [Minuscules](#lowercase) pour vous assurer que toutes les variations en majuscules et en minuscules du paramètre de requête sont prises en compte.
+Ce modèle de fonction extrait les valeurs de chaîne de requête pour le paramètre de requête spécifié. Le paramètre de requête respecte la casse. Insérez une fonction [Minuscules](#lowercase) pour vous assurer que toutes les variations majuscules et minuscules du paramètre de requête sont prises en compte.
 
 +++ Détails
 
@@ -470,9 +470,9 @@ Ce modèle de fonction extrait la valeur des paramètres de requête UTM spécif
 
 {{select-package}}
 
-Pour utiliser le modèle, vous devez spécifier les paramètres de chaque fonction répertoriée dans le cadre des règles du modèle. Supprimez des fonctions (par exemple, [URL d’analyse](#url-parse)) ou des paramètres dans des fonctions (par exemple, [Concaténer](#concatenate) et [Cas où](#case-when)) pour les paramètres de requête UTM que vous n’utilisez pas. Consultez [Référence de fonction](#function-reference) pour en savoir plus.
+Pour utiliser le modèle, vous devez spécifier les paramètres de chaque fonction répertoriée dans le cadre des règles du modèle. Supprimez des fonctions (par exemple, [URL d’analyse](#url-parse)) ou des paramètres dans des fonctions (par exemple, [Concaténer](#concatenate) et [Cas lorsque](#case-when)) pour les paramètres de requête UTM que vous n’utilisez pas. Consultez [Référence de fonction](#function-reference) pour en savoir plus.
 
-![Capture d’écran du créateur de règles d’analyse des paramètres UTM](assets/function-template-utm-parameters-parse.png)
+![Capture d&#39;écran du créateur de règles d&#39;analyse des paramètres UTM](assets/function-template-utm-parameters-parse.png)
 
 +++
 
@@ -1685,7 +1685,7 @@ Customer Journey Analytics utilise un sous-ensemble de la syntaxe de l’expre
 | `(?:...)` | Capture sans marquage. Empêche la correspondance d’être référencée dans la chaîne de sortie. |
 | `a?` | Zéro ou un de : `a`. |
 | `a*` | Zéro ou plus de : `a`. |
-| `a+` | Une ou plusieurs des `a`. |
+| `a+` | Un ou plusieurs `a`. |
 | `a{3}` | Exactement 3 de : `a`. |
 | `a{3,}` | 3 ou plus de : `a`. |
 | `a{3,6}` | Entre 3 et 6 de : `a`. |
@@ -1802,7 +1802,7 @@ Vous créez un champ dérivé `Second Response` pour prendre la dernière valeur
 
 ## Conteneur personnalisé
 
-Le champ dérivé devient disponible sous la forme d’un [conteneur personnalisé](/help/data-views/create-dataview.md#containers-1) que vous pouvez sélectionner dans votre vue de données et utiliser pour l’[analyse de sous-événement](/help/components/segments/sub-event.md) dans un projet Workspace.
+Le champ dérivé devient disponible sous la forme d’un [conteneur personnalisé](/help/data-views/create-dataview.md#containers-1) que vous pouvez sélectionner dans votre vue de données et utiliser pour l’[analyse de sous-événements](/help/components/segments/sub-event.md) dans un projet Workspace.
 
 +++
 

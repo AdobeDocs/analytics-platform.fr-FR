@@ -47,7 +47,7 @@ La [!UICONTROL sous-chaîne] est disponible uniquement sur les dimensions et est
 
 ## À partir de la gauche/de la droite
 
-Prenez une partie d’une chaîne en fonction de sa position au début ou à la fin d’une chaîne. **[!UICONTROL De la gauche]** et **[!UICONTROL De la droite]** proposent deux menus déroulants : **[!UICONTROL De]** (où la sortie commence) et **[!UICONTROL À]** (où la sortie se termine).
+Prenez une partie d’une chaîne en fonction de sa position au début ou à la fin d’une chaîne. **[!UICONTROL De la gauche]** et **[!UICONTROL De la droite]** fournissent deux menus déroulants : **[!UICONTROL De]** (où la sortie commence) et **[!UICONTROL À]** (où la sortie se termine).
 
 * **[!UICONTROL Début de chaîne]** : le début de la chaîne.
 * **[!UICONTROL Fin de chaîne]** : la fin de la chaîne.
@@ -65,7 +65,7 @@ Utilisez cette méthode pour les champs qui utilisent un délimiteur pour sépar
 * **[!UICONTROL Critère]** : comment traiter la liste délimitée de valeurs.
   * **[!UICONTROL De la gauche]** : commencez au début de la liste délimitée et comptez vers l’avant.
   * **[!UICONTROL De la droite]** : commencez à la fin de la liste délimitée et comptez à rebours.
-  * **[!UICONTROL Convertir en tableau]** : traitez cette dimension comme s’il s’agissait d’un élément de schéma de tableau d’objets. La dimension devient disponible sous la forme d’un [conteneur personnalisé](/help/data-views/create-dataview.md#containers-1) que vous pouvez sélectionner dans votre vue de données et utiliser pour l’[analyse des sous-événements](/help/components/segments/sub-event.md) dans un projet Workspace.
+  * **[!UICONTROL Convertir en tableau]** : traitez cette dimension comme s’il s’agissait d’un élément de schéma de tableau d’objets. La dimension devient disponible sous la forme d’un [conteneur personnalisé](/help/data-views/create-dataview.md#containers-1) que vous pouvez sélectionner dans votre vue de données et utiliser pour l’[analyse de sous-événements](/help/components/segments/sub-event.md) dans un projet Workspace.
 * **[!UICONTROL Délimiteur]** : le délimiteur utilisé par le champ.
 * **[!UICONTROL Index]** : uniquement présent si le critère est De la gauche/droite. Numéro de l’élément comme s’il se trouvait dans un tableau. Par exemple, si l’entrée de chaîne est `"Fox,Turtle,Rabbit,Wolf"` avec un index de 3, la sortie est `"Rabbit"`. Si l’index est supérieur au nombre d’éléments délimités, [Aucune option de valeur](no-value-options.md) ne s’applique.
 
@@ -125,7 +125,7 @@ Customer Journey Analytics utilise un sous-ensemble de la syntaxe de l’expre
 | `(?:...)` | Capture sans marquage. Empêche la correspondance d’être référencée dans la chaîne de sortie. |
 | `a?` | Zéro ou un de : `a`. |
 | `a*` | Zéro ou plus de : `a`. |
-| `a+` | Une ou plusieurs des `a`. |
+| `a+` | Un ou plusieurs `a`. |
 | `a{3}` | Exactement 3 de : `a`. |
 | `a{3,}` | 3 ou plus de : `a`. |
 | `a{3,6}` | Entre 3 et 6 de : `a`. |
