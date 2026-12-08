@@ -62,7 +62,7 @@ Cette référence permet aux ingénieurs de données d’évaluer les colonnes d
 
 >[!NOTE]
 >
->Cette référence inclut uniquement les colonnes considérées comme actuelles par Adobe, en fonction de la [référence des colonnes de flux de données Analytics](https://experienceleague.adobe.com/fr/docs/analytics/export/analytics-data-feed/data-feed-contents/datafeeds-reference). Si vous utilisez activement une colonne de flux de données Analytics qui ne figure pas dans ce tableau, consultez le document de conception de solution de votre entreprise pour déterminer son meilleur équivalent dans Customer Journey Analytics.
+>Cette référence inclut uniquement les colonnes considérées comme actuelles par Adobe, en fonction de la [référence de colonne de flux de données Analytics](https://experienceleague.adobe.com/en/docs/analytics/export/analytics-data-feed/data-feed-contents/datafeeds-reference). Si vous utilisez activement une colonne de flux de données Analytics qui ne figure pas dans ce tableau, consultez le document de conception de solution de votre entreprise pour déterminer son meilleur équivalent dans Customer Journey Analytics.
 
 +++**`accept_language`**
 
@@ -183,7 +183,7 @@ Indications du client collectées via l’API JavaScript User-Agent Client Hints
 
 Dans Adobe Analytics, les indications du client étaient incluses sous la forme d’une chaîne concaténée dans cette colonne. Il s’agit d’une approche plus moderne que la colonne `user_agent`.
 
-Vous pouvez collecter ces données à l’aide de la chaîne de contexte [`highEntropyUserAgentHints`](https://experienceleague.adobe.com/fr/docs/experience-platform/collection/js/commands/configure/context) lors de la configuration de Web SDK. Plusieurs champs XDM sont renseignés au lieu d’une longue chaîne concaténée :
+Vous pouvez collecter ces données à l’aide de la chaîne de contexte [`highEntropyUserAgentHints`](https://experienceleague.adobe.com/en/docs/experience-platform/collection/js/commands/configure/context) lors de la configuration de Web SDK. Plusieurs champs XDM sont renseignés au lieu d’une longue chaîne concaténée :
 
 * **Version du système d’exploitation** : `xdm.environment.browserDetails.userAgentClientHints.platformVersion`
 * **Architecture** : `xdm.environment.browserDetails.userAgentClientHints.architecture`
@@ -193,7 +193,7 @@ Vous pouvez collecter ces données à l’aide de la chaîne de contexte [`highE
 * **Nom du navigateur** : `xdm.environment.browserDetails.userAgentClientHints.brand`
 * **Version du navigateur** : `xdm.environment.browserDetails.userAgentClientHints.version`
 
-Voir [&#x200B; Indications du client de l’agent utilisateur](https://experienceleague.adobe.com/fr/docs/experience-platform/collection/use-cases/client-hints) pour plus d’informations.
+Voir [Indications du client de l’agent utilisateur](https://experienceleague.adobe.com/en/docs/experience-platform/collection/use-cases/client-hints) pour plus d’informations.
 
 {{cja-df-ua}}
 
@@ -271,7 +271,7 @@ Identifiant numérique représentant la dimension Type de connexion .
 
 +++**`cookies`**
 
-La prise en charge des cookies dimension.<br>Y : Activé<br>N : Désactivé<br>U : Inconnu
+La dimension Prise en charge des cookies.<br>Y : Activé<br>N : Désactivé<br>U : Inconnu
 
 {{cja-df-post}}
 
@@ -321,7 +321,7 @@ Détermine si le hit est un hit mobile en arrière-plan.
 
 {{cja-df-na}}
 
-Customer Journey Analytics ne dispose pas d’un concept natif de type d’événement dans lequel il inclut ou exclut automatiquement les accès en fonction du contexte de l’accès. Vous pouvez utiliser `xdm.eventType` pour déterminer les événements à inclure et à exclure dans la plupart des rapports.
+Customer Journey Analytics ne dispose pas d’un concept natif de type d’événement dans lequel il inclut ou exclut automatiquement les accès en fonction du contexte de l’accès. Vous pouvez utiliser `xdm.eventType` pour aider à déterminer les événements à inclure et à exclure dans la plupart des rapports.
 
 +++
 
@@ -329,7 +329,7 @@ Customer Journey Analytics ne dispose pas d’un concept natif de type d’évé
 
 Suites de rapports avec date et heure uniquement. Date et heure envoyées avec le hit, sur base de l’heure UNIX®.
 
-Customer Journey Analytics ne propose pas le concept de suites de rapports horodatage par rapport aux suites de rapports autres qu’horodatage. Utilisez plutôt `xdm.timestamp` et ajustez les paramètres des composants selon vos besoins.
+Customer Journey Analytics ne propose pas le concept de suites de rapports horodatage par rapport aux suites de rapports autres qu’horodatage. Utilisez `xdm.timestamp` à la place et ajustez les paramètres du composant selon vos besoins.
 
 {{cja-df-post}}
 
@@ -339,7 +339,7 @@ Customer Journey Analytics ne propose pas le concept de suites de rapports horod
 
 Identifiant visiteur ou visiteuse personnalisé, si défini avec `visitorID`.
 
-Customer Journey Analytics prend en charge un nombre illimité d’identités à l’aide de [`identityMap`](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/field-groups/profile/identitymap). Si votre organisation utilise des identités personnalisées, elles se trouvent probablement dans le mappage d’identités.
+Customer Journey Analytics prend en charge un nombre illimité d’identités à l’aide de [`identityMap`](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/field-groups/profile/identitymap). Si votre organisation utilise des identités personnalisées, elles se trouvent probablement dans le mappage d’identités.
 
 {{cja-df-post}}
 
@@ -385,7 +385,7 @@ Vous pouvez utiliser `xdm.timestamp` et appliquer le paramètre du composant **[
 
 La dimension Domaine . Basée sur le point dʼaccès Internet du visiteur ou de la visiteuse.
 
-Activez la **[!UICONTROL recherche réseau]** lors de la [configuration d’un flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/configure). Le champ XDM est `xdm.environment.domain` s’il est inclus dans votre schéma.
+Activez **[!UICONTROL la recherche réseau]** lors de la [configuration d’un flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/configure). Le champ XDM est `xdm.environment.domain` s’il est inclus dans votre schéma.
 
 +++
 
@@ -405,7 +405,7 @@ Répertorie chaque événement comptabilisé comme doublon.
 
 {{cja-df-na}}
 
-Customer Journey Analytics ne dispose pas d’un champ unique qui agit comme un indicateur de déduplication pour toutes les mesures. Au lieu de cela, chaque mesure contient ses propres [paramètres des composants de déduplication des mesures](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-dataviews/component-settings/metric-deduplication). Il n’existe donc pas de champ équivalent dans Customer Journey Analytics pour cette colonne de flux de données Adobe Analytics.
+Customer Journey Analytics ne dispose pas d’un champ unique qui agit comme un indicateur de déduplication pour toutes les mesures. Au lieu de cela, chaque mesure contient ses propres [paramètres de composant de déduplication de mesure](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/metric-deduplication). Il n’existe donc pas de champ équivalent dans Customer Journey Analytics pour cette colonne de flux de données Adobe Analytics.
 
 +++
 
@@ -413,7 +413,7 @@ Customer Journey Analytics ne dispose pas d’un champ unique qui agit comme un 
 
 Indicateur signifiant que l’événement d’achat pour ce hit doit être ignoré, car il s’agit d’un doublon.
 
-Bien qu’il n’y ait pas de traduction directe de cette colonne de flux de données Analytics, sa fonctionnalité d’action pour dédupliquer les achats existe toujours. Si vous utilisez le groupe de champs [[!UICONTROL Détails &#x200B;]](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/field-groups/event/commerce-details), vous pouvez définir les paramètres du composant [Déduplication des mesures](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-dataviews/component-settings/metric-deduplication) où l’**[!UICONTROL ID de déduplication]** est `xdm.commerce.purchases.id`.
+Bien qu’il n’y ait pas de traduction directe de cette colonne de flux de données Analytics, sa fonctionnalité d’action pour dédupliquer les achats existe toujours. Si vous utilisez le groupe de champs [[!UICONTROL Détails du Commerce]](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/field-groups/event/commerce-details), vous pouvez définir [les paramètres des composants de déduplication des mesures](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/metric-deduplication) où l’**[!UICONTROL ID de déduplication]** est `xdm.commerce.purchases.id`.
 
 Si une traduction directe est requise lorsque vous souhaitez un indicateur pour les achats en double, vous pouvez utiliser un [champ dérivé](/help/data-views/derived-fields/derived-fields.md) à l’aide de la fonction **Dédupliquer** dans l’ensemble de règles.
 
@@ -443,31 +443,31 @@ Cette colonne correspond probablement à des dizaines de mesures distinctes, sel
 
 1. Utilisez la recherche `event.tsv` pour mapper chaque valeur numérique à son nom de mesure.
 1. Utilisez le document de conception de votre solution pour mapper chaque nom d’événement Analytics au nom de mesure correspondant dans Customer Journey Analytics.
-1. Sélectionnez le composant mappé dans l’interface utilisateur des vues de données et notez son identifiant de composant. Si l’identifiant du composant est trop difficile à gérer, vous pouvez renseigner le champ d’identifiant d’alias de flux de données et l’utiliser à la place.
+1. Select le composant mappé dans l’interface utilisateur des vues de données et notez son identifiant de composant. Si l’identifiant du composant est trop difficile à gérer, vous pouvez renseigner le champ d’identifiant d’alias de flux de données et l’utiliser à la place.
 1. Répétez l’opération pour chaque mesure utilisée par votre organisation.
 
 {{cja-df-post}}
 
-Si votre schéma utilise le groupe de champs [[!UICONTROL Détails &#x200B;]](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/field-groups/event/commerce-details), certaines mesures peuvent directement correspondre aux champs XDM suivants :
+Si votre schéma utilise le groupe de champs [[!UICONTROL Détails du Commerce]](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/field-groups/event/commerce-details), certaines mesures peuvent correspondre directement aux champs XDM suivants :
 
 * **Passages en caisse** : `xdm.commerce.checkouts.value`
 * **Ajouts au panier** : `xdm.commerce.productListAdds.value`
 * **Ouvertures de panier** : `xdm.commerce.productListOpens.value`
 * **Retraits du panier** : `xdm.commerce.productListRemovals.value`
-* **Vues du panier** : `xdm.commerce.productListViews.value`
+* **Consultations du panier** : `xdm.commerce.productListViews.value`
 * **Consultations de produit** : `xdm.commerce.productViews.value`
 * **Commandes** : `xdm.commerce.purchases.value`
 
-Certaines mesures peuvent utiliser la sérialisation des événements, ce qui permet à Adobe Analytics de contrôler entièrement la déduplication. Vous pouvez utiliser le paramètre de composant [Déduplication des mesures](/help/data-views/component-settings/metric-deduplication.md) pour atteindre la parité de déduplication.
+Certaines mesures peuvent utiliser la sérialisation des événements, ce qui permet à Adobe Analytics de contrôler entièrement la déduplication. Vous pouvez utiliser le paramètre du composant [Déduplication des mesures](/help/data-views/component-settings/metric-deduplication.md) pour atteindre la parité de déduplication.
 
 * Si votre mesure déduplique par visite dans Adobe Analytics, vous pouvez définir la portée de la déduplication sur session dans les paramètres des composants de cette mesure.
-* Si votre mesure se déduplique par identifiant d’événement dans Adobe Analytics, il est probable que l’objet XDM de cette mesure contienne un champ `value` et `id`. Si votre schéma utilise le groupe de champs [[!UICONTROL Détails &#x200B;]](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/field-groups/event/commerce-details), ces mesures résident probablement dans ces champs XDM, que vous pouvez définir dans le champ **[!UICONTROL Identifiant de déduplication]** dans les paramètres des composants de la mesure :
+* Si votre mesure se déduplique par identifiant d’événement dans Adobe Analytics, il est probable que l’objet XDM pour cette mesure contienne un champ `value` et `id`. Si votre schéma utilise le groupe de champs [[!UICONTROL Détails du Commerce]](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/field-groups/event/commerce-details), ces mesures résident probablement dans ces champs XDM, que vous pouvez définir dans le champ **[!UICONTROL ID de déduplication]** des paramètres de composant de la mesure :
 
   * **Passages en caisse** : `xdm.commerce.checkouts.id`
   * **Ajouts au panier** : `xdm.commerce.productListAdds.id`
   * **Ouvertures de panier** : `xdm.commerce.productListOpens.id`
   * **Retraits du panier** : `xdm.commerce.productListRemovals.id`
-  * **Vues du panier** : `xdm.commerce.productListViews.id`
+  * **Consultations du panier** : `xdm.commerce.productListViews.id`
   * **Consultations de produit** : `xdm.commerce.productViews.id`
 
 Si vous souhaitez dédupliquer la mesure Commandes , reportez-vous à la section `duplicate_purchase`.
@@ -480,10 +480,10 @@ Indicateur qui détermine si le hit est exclu de la création de rapports. La co
 
 Customer Journey Analytics ne respecte pas les « accès exclus » prêts à l’emploi. Cependant, vous pouvez recréer cette fonctionnalité si vous disposez d’un champ XDM qui signale certains accès à exclure :
 
-1. Assurez-vous que le champ XDM qui signale les accès exclus est inclus en tant que composant (dimension ou mesure, selon la configuration de cet indicateur). L’option [&#x200B; Masquer le composant dans les rapports &#x200B;](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-dataviews/component-settings/overview) est probablement bénéfique pour ce champ.
-1. Dans [Paramètres de la vue de données](/help/data-views/session-settings.md), sélectionnez le menu déroulant **[!UICONTROL Ajouter un segment]** et sélectionnez **[!UICONTROL Créer un segment]**.
+1. Assurez-vous que le champ XDM qui signale les accès exclus est inclus en tant que composant (dimension ou mesure, selon la configuration de cet indicateur). La sélection de [Masquer le composant dans le compte rendu des performances](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/overview) est probablement bénéfique pour ce champ.
+1. Dans les [paramètres de la vue de données](/help/data-views/session-settings.md), sélectionnez le menu déroulant **[!UICONTROL Ajouter un segment]** et sélectionnez **[!UICONTROL Créer un segment]**.
 1. Créez un segment qui exclut tous les événements où votre composant d’accès d’exclusion existe ou contient des valeurs que vous souhaitez exclure.
-1. Sélectionnez **[!UICONTROL Enregistrer]** à la fois sur le segment et sur la vue de données.
+1. Select **[!UICONTROL Enregistrez]** sur le segment et la vue de données.
 
 Les accès exclus n’existent plus dans les rapports Customer Journey Analytics, mais sont toujours disponibles dans les exportations de flux de données.
 
@@ -571,7 +571,7 @@ Utilisée en combinaison avec `hitid_high` pour identifier un hit.
 
 +++**`hit_source`**
 
-Indique la source de l’accès. Les sources 1 et 2 sont facturées. <br>1 : demande d’image standard sans horodatage <br>2 : demande d’image standard avec horodatage <br>3 : chargement de la source de données active avec horodatage <br>4 : non utilisée <br>5 : chargement de la source de données générique <br>6 : plus utilisée ; chargement de la source de données à traitement complet <br>7 : chargement de la source de données TransactionID <br>8 : plus utilisée ; versions précédentes des sources de données Adobe Advertising <br>9 : plus utilisée ; mesures de résumé des réseaux sociaux Adobe <br>10 : transfert côté serveur Audience Manager utilisé
+Indique la source de l’accès. Les sources 1 et 2 sont facturées. <br>1 : demande d’image standard sans horodatage <br>2 : demande d’image standard avec horodatage <br>3 : chargement de la source de données active avec horodatage <br>4 : non utilisée <br>5 : chargement de la source de données générique <br>6 : plus utilisé ; chargement de la source de données à traitement complet <br>7 : chargement de la source de données TransactionID <br>8 : plus utilisé ; versions précédentes des sources de données Adobe Advertising <br>9 : plus utilisé ; mesures de résumé des réseaux sociaux Adobe <br>10 : transfert côté serveur Audience Manager utilisé
 
 +++
 
@@ -1008,9 +1008,9 @@ Identifiant numérique représentant le système d’exploitation du visiteur ou
 
 Lors de la [configuration d’un flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/configure), vous pouvez activer la **[!UICONTROL recherche d’appareil]**. Si cette option est activée, cochez la case **[!UICONTROL Système d’exploitation]**. Les champs XDM suivants sont alors automatiquement renseignés si vous avez inclus ces champs dans votre schéma :
 
-* **Fournisseur du système d’exploitation** : `xdm.environment.operatingSystemVendor`
-* **Nom du système d’exploitation** : `xdm.environment.operatingSystem`
-* **Version du système d’exploitation** : `xdm.environment.operatingSystemVersion`
+* **Fournisseur du système d&#39;exploitation** : `xdm.environment.operatingSystemVendor`
+* **Nom du système d&#39;exploitation** : `xdm.environment.operatingSystem`
+* **Version du système d&#39;exploitation** : `xdm.environment.operatingSystemVersion`
 
 {{cja-df-ua}}
 
@@ -1068,7 +1068,7 @@ La dimension Pages introuvables , généralement utilisée pour les pages 404.
 
 +++**`page_url`**
 
-**`page_url`** : URL de l’accès. Utilise un type de données text.<br>**`post_page_url`**: supprimé pour les demandes d’image de suivi de liens (`tl()`).
+**`page_url`** : URL de l’accès. Utilise un type de données de texte.<br>**`post_page_url`**: supprimé pour les demandes d&#39;image de suivi de liens (`tl()`).
 
 {{cja-df-post}}
 
@@ -1153,7 +1153,7 @@ La dimension Domaine référent . Basé sur la colonne `referrer`.
 +++**`ref_type`**
 
 
-Identifiant numérique représentant le type de référence pour l’accès. Utilisé dans la dimension de type Référent.<br>1 : à l’intérieur de votre site<br>2 : autres sites web<br>3 : moteurs de recherche<br>4 : disque dur<br>5 : USENET<br>6 : dactylographié/mis en signet (pas de référent)<br>7 : e-mail<br>8 : pas de JavaScript<br>9 : réseaux sociaux<br>10 : outils d’IA conversationnelle
+Identifiant numérique représentant le type de référence pour l’accès. Utilisé dans la dimension Type de référent.<br>1 : à l’intérieur de votre site<br>2 : autres sites web<br>3 : moteurs de recherche<br>4 : disque dur<br>5 : USENET<br>6 : dactylographiés/marqués d’un signet (pas de référent)<br>7 : e-mail<br>8 : pas de JavaScript<br>9 : réseaux sociaux<br>10 : outils d’IA dédiée à la conversation
 
 +++
 
@@ -1689,7 +1689,7 @@ Si l’identifiant visiteur a été récemment généré, indique la date et l�
 
 +++**`visid_type`**
 
-Uniquement destinée à un usage interne. Utilisée en interne par Adobe pour les optimisations de traitement. Identifiant numérique qui représente la méthode utilisée pour identifier le visiteur. <br>`0` : Identifiant visiteur personnalisé ou Inconnu/non applicable <br>`1` : <br>`2` de secours de l’IP et de l’agent utilisateur : en-tête de l’abonné mobile HTTP <br>`3` : valeur du cookie hérité (`s_vi`) <br>`4` : valeur du cookie de secours (`s_fid`) <br>`5` : Service d’identités
+Uniquement destinée à un usage interne. Utilisée en interne par Adobe pour les optimisations de traitement. Identifiant numérique qui représente la méthode utilisée pour identifier le visiteur.<br>`0` : identifiant visiteur personnalisé ou Inconnu/non applicable<br>`1` : solution de secours de l’IP et de l’agent utilisateur <br>`2` : en-tête de l’abonné mobile HTTP <br>`3` : valeur du cookie hérité (`s_vi`) <br>`4` : valeur du cookie de secours (`s_fid`) <br>`5` : Service d’identités
 
 {{cja-df-post}}
 
@@ -1697,7 +1697,7 @@ Uniquement destinée à un usage interne. Utilisée en interne par Adobe pour le
 
 +++**`visit_keywords`**
 
-La dimension Mot-clé de recherche . Cette colonne utilise une limite de caractères non standard pour varchar(244) pour s’adapter à la logique de back-end utilisée par Adobe. La colonne post-traitée est `**post_keywords**` et non `**post_visit_keywords**`.
+La dimension Mot-clé de recherche . Cette colonne utilise une limite de caractères non standard pour varchar(244) pour s’adapter à la logique de back-end utilisée par Adobe. La colonne post-traitée est `**post_keywords**`, et non `**post_visit_keywords**`.
 
 {{cja-df-post}}
 

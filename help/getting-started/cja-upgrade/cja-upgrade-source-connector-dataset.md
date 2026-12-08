@@ -115,7 +115,7 @@ Pour ajouter le jeu de données créé automatiquement à la même connexion que
 
 1. Dans la section **[!UICONTROL Renvoi du jeu de données]**, sélectionnez **[!UICONTROL Demander un renvoi]**.
 
-1. Définissez la période que vous souhaitez inclure dans le renvoi de connexion à Customer Journey Analytics en saisissant les dates de début et de fin ou en sélectionnant l’icône de calendrier ![Calendrier](/help/assets/icons/Calendar.svg).
+1. Définissez la période que vous souhaitez inclure dans le renvoi de la connexion à Customer Journey Analytics en saisissant les dates de début et de fin ou en sélectionnant l’icône de calendrier ![Calendrier](/help/assets/icons/Calendar.svg).
 
    Soyez explicite lors de la spécification des dates de renvoi que vous demandez. Selon plusieurs facteurs, vous pouvez effectuer l’une des opérations suivantes :
 
