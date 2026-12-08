@@ -47,37 +47,37 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 9d4f64103cb8a270fd34e2ff4b55806b83fb3215
 workflow-type: tm+mt
-source-wordcount: '1476'
-ht-degree: 9%
+source-wordcount: '1497'
+ht-degree: 7%
 ---
 # Rapport sur les données Marketo Engage
 
-Vous pouvez exploiter les jeux de données Marketo Engage disponibles dans Experience Platform pour fournir des solutions d’analyse et de création de rapports utiles aux spécialistes du marketing B2B. Créez ensuite des rapports sur ces jeux de données dans Customer Journey Analytics.
+Pour fournir des solutions d’analyse et de création de rapports utiles aux spécialistes du marketing B2B, exploitez les jeux de données Marketo Engage disponibles dans Experience Platform. Créez ensuite des rapports sur ces jeux de données dans Customer Journey Analytics.
 
 Gardez à l’esprit que :
 
 * Le compte rendu des performances de Marketo Engage est idéal pour mesurer et optimiser les programmes marketing directement dans Marketo. Il est rapide, normatif et convivial pour les marketeurs.
-* Customer Parcours Analytics offre une solution d’analyse personnalisable et beaucoup plus large pour les parcours clients qui s’étendent sur plusieurs canaux, produits et unités commerciales, y compris, mais sans s’y limiter, les données Marketo.
+* Customer Journey Analytics offre une solution d’analyse personnalisable et plus large pour les parcours clients qui s’étendent sur plusieurs canaux, produits et unités commerciales, y compris, mais sans s’y limiter, les données Marketo.
 
 Voir [comparaison des rapports](#reporting-comparison) pour plus d’informations.
 
 >[!NOTE]
 >
->Vous pouvez envisager le [B2B edition Customer Journey Analytics](/help/getting-started/cja-b2b-edition.md) pour tirer le meilleur parti des données Marketo Engage. Vous pouvez combiner des jeux de données Marketo Engage avec des jeux de données de compte et de recherche. Et créer des rapports sur le niveau de compte et d’opportunité dans Customer Journey Analytics B2B edition.
+>Utilisez le [B2B edition Customer Journey Analytics](/help/getting-started/cja-b2b-edition.md) pour tirer le meilleur parti des données Marketo Engage. Vous pouvez combiner des jeux de données Marketo Engage avec des jeux de données de compte et de recherche. Et créer des rapports sur le niveau de compte et d’opportunité dans Customer Journey Analytics B2B edition.
 >
 
 
 Pour créer des rapports sur les données Marketo Engage dans Customer Journey Analytics, procédez comme suit :
 
-+++Sélectionner la stratégie d’ID
++++Stratégie de Select ID
 
 Si vous souhaitez ingérer des données d’activité Marketo dans Customer Journey Analytics, vous devez sélectionner une stratégie d’identifiant appropriée pour vous assurer que les données Marketo peuvent être liées aux données Customer Journey Analytics.
 
-Les données Marketo ne contiennent pas d’ECID de manière native, mais le champ ECID peut être ajouté en tant que champ personnalisé collecté avec la bibliothèque `munchkin.js`. Cet ajout crée un identifiant partagé entre Marketo et les données web Customer Journey Analytics existantes.
+Les données Marketo ne contiennent pas nativement d’ECID, mais le champ ECID peut être ajouté en tant que champ personnalisé collecté avec la bibliothèque `munchkin.js`. Cet ajout crée un identifiant partagé entre Marketo et les données web Customer Journey Analytics existantes.
 
-Pour lier les données Marketo et Customer Journey Analytics, utilisez le [groupement basé sur les graphiques](/help/stitching/gbs.md) sur les jeux de données appropriés. Vous pouvez utiliser plusieurs identifiants disponibles en fonction de votre implémentation :
+Pour lier les données Marketo et Customer Journey Analytics, utilisez [l’assemblage basé sur les graphiques](/help/stitching/gbs.md) sur les jeux de données appropriés. Vous pouvez utiliser plusieurs identifiants disponibles en fonction de votre implémentation :
 
 * ECID, fourni par Experience Platform Identity Service
 * Courriel
@@ -96,16 +96,18 @@ L’assemblage basé sur les graphiques offre les avantages suivants :
 L’assemblage basé sur les graphiques est une solution viable pour lier les données Marketo et Customer Journey Analytics, car :
 
 * Les données d’événement web possèdent un identifiant persistant sur chaque ligne (par exemple, ECID).
-* Les données Marketo comportent des identifiants fiables dans les données avec l’identifiant Munckin, l’ECID et l’adresse e-mail.
+* Les données Marketo comportent des identifiants fiables dans les données avec Munchkin ID, ECID et adresse e-mail.
 * L’assemblage basé sur les graphiques relie de manière déterministe l’ECID à l’ID Munchkin, à l’adresse e-mail ou à tout autre identifiant disponible dans les données Marketo.
 * L’assemblage basé sur des graphiques utilise les règles de liaison et les espaces de noms du graphique d’identités configurés explicitement.
 
-Pour vérifier cette stratégie d’ID, vous devez exécuter un pilote de groupement contrôlé basé sur les graphiques.
+Pour vérifier cette stratégie d’ID, exécutez un pilote de groupement contrôlé basé sur les graphiques.
 
-1. Ajoutez ECID en tant que champ personnalisé dans Marketo et ajoutez le champ personnalisé au code JavaScript côté client munckin.js pour la collecte de données Marketo Engage.
+1. Ajoutez ECID en tant que champ personnalisé dans Marketo et ajoutez le champ personnalisé au code JavaScript côté client munchkin.js pour la collecte de données Marketo Engage.
 1. Configurez une connexion temporaire au Parcours client qui comprend au moins un jeu de données Marketo et un jeu de données d’événement web.
 1. Définissez une plage de données étroite pour importer une quantité limitée mais représentable de données.
 1. Vérifier l’assemblage à travers la configuration d’une vue de données et de rapports dans Workspace. Pour plus d’informations, reportez-vous aux étapes ci-dessous.
+
+Pour garantir un comportement plus stable de l’ingestion des données et de la gestion des identités, consultez [Migrer le mappage ECID du jeu de données Personne vers le jeu de données Activité](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"} dans la documentation Experience Platform.
 
 +++
 
@@ -117,7 +119,7 @@ Mappez les objets [Personnes](https://experienceleague.adobe.com/fr/docs/experie
 
 +++Ingestion de données Marketo dans Adobe Experience Platform
 
-Utilisez le connecteur [&#128279;](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) pour importer les données de Marketo dans Experience Platform et les tenir à jour à l’aide des applications Experience Platform.
+Utilisez le [connecteur Marketo Engage](https://experienceleague.adobe.com/fr/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) pour importer les données de Marketo dans Experience Platform et les tenir à jour à l’aide des applications Experience Platform.
 
 +++
 
@@ -130,30 +132,30 @@ Pour générer des rapports sur des jeux de données Experience Platform, vous d
 
 +++Créer une ou plusieurs vues de données
 
-Une [vue de données](/help/data-views/data-views.md) est un conteneur spécifique à Customer Journey Analytics qui vous permet de déterminer comment interpréter les données d’une connexion. Elle spécifie toutes les dimensions et mesures disponibles dans Analysis Workspace, en l’occurrence les mesures et dimensions spécifiques à Marketo. Elle spécifie également les colonnes à partir desquelles ces dimensions et mesures obtiennent leurs données. Les vues de données sont définies en vue de la création de comptes rendus des performances dans Analysis Workspace.
+Une [vue de données](/help/data-views/data-views.md) est un conteneur spécifique à Customer Journey Analytics qui vous permet de déterminer comment interpréter les données d’une connexion. Elle spécifie toutes les dimensions et mesures disponibles dans Analysis Workspace, y compris les mesures et dimensions spécifiques à Marketo. Elle spécifie également les colonnes à partir desquelles ces dimensions et mesures obtiennent leurs données. Les vues de données sont définies pour préparer le compte rendu des performances dans Analysis Workspace.
 
 +++ 
 
 +++Rapport dans Analysis Workspace
 
-Voici un cas pratique que vous pouvez explorer : Combien de visites de pages web par prospect avez-vous eues en avril-juin 2020 ?
+Un cas d’utilisation à explorer est le suivant : combien de visites de pages web par prospect aviez-vous entre avril et juin 2020 ?
 
 1. Ouvrez [Analytics Workspace](/help/analysis-workspace/home.md) et créez un projet.
 Les clients disposant de la plateforme de données clients B2B/B2P peuvent effectuer une analyse de type B2C dans Customer Journey Analytics. Les objets B2B ne sont pas encore disponibles.
 
 1. Créez un [segment](/help/components/segments/seg-create.md) pour les pages vues web comme suit - Type d’événement = web.webpagedetails.pageViews :
 
-   ![Fenêtre de définition affichant l’événement et le type d’événement](../assets/marketo-filter.png)
+   ![Fenêtre de définition affichant l&#39;événement et le type d&#39;événement](../assets/marketo-filter.png)
 
 1. Extrayez le segment que vous avez créé dans le tableau à structure libre - Pages vues web, puis extrayez la période Mois. Cette action permet d’obtenir les visites de pages web par prospect chaque mois :
 
-   ![Tableau à structure libre présentant les événements par mois.](../assets/marketo-freeform.png)
+   ![Tableau à structure libre affichant les événements par mois.](../assets/marketo-freeform.png)
 
 1. Vous pouvez également inclure les dimensions suivantes : Clé de la personne ou Adresse e-mail professionnelle. Cette action vous donne les visites de pages web par prospect :
 
    ![Tableau à structure libre affichant les événements et workEmail.Address et les vues de page web.](../assets/marketo-freeform2.png)
 
-Les données Marketo Engage dans Customer Journey Analytics peuvent différer de ce que vous voyez dans les rapports de Marketo Engage.
+Les données Marketo Engage dans Customer Journey Analytics peuvent différer des rapports dans Marketo Engage.
 
 +++
 
@@ -169,18 +171,18 @@ Customer Journey Analytics est un outil d’analyse cross-canal avancé basé su
 #### Fonctionnalités principales
 
 * **Sources de données** : peut combiner plusieurs jeux de données (web, CRM, e-mail, centre d’appel, hors ligne, Marketo, etc.) pour les rapports de parcours client à 360°.
-* **Analyse en libre-service** : espace de travail par glisser-déposer avec des tableaux de bord et des visualisations hautement interactifs et personnalisables.
-* **Attribution avancée** : prend en charge des modèles d’attribution complexes, multipoint et personnalisés pour toutes les données connectées, et pas seulement les programmes marketing.
-* **Analyse de l’audience et du cheminement** : segmentation profonde, analyse des cohortes et des chemins d’accès sur les parcours des acheteurs.
-* **Informations exploitables** : permet une orchestration pilotée par les données (par exemple, renvoyer les informations aux moteurs de marketing ou de personnalisation).
-* **À l’échelle de l’entreprise** : adapté aux organisations ayant besoin d’une gouvernance d’entreprise, de plusieurs marques et d’un volume de données élevé.
+* **Analyse en libre-service** : faites glisser et déposez l’espace de travail avec des tableaux de bord et des visualisations hautement interactifs et personnalisables.
+* **Attribution avancée** : prend en charge des modèles d’attribution complexes, multipoint et personnalisés pour toutes les données connectées, et pas seulement pour les programmes marketing.
+* **Analyse de l’audience et du cheminement** : segmentation profonde, analyse des cohortes et analyse du cheminement sur les parcours acheteur.
+* **Informations exploitables** : permet une orchestration pilotée par les données (par exemple, l’envoi d’informations aux moteurs de marketing ou de personnalisation).
+* **Échelle de l’entreprise** : adapté aux organisations ayant besoin d’une gouvernance d’entreprise, de plusieurs marques et d’un volume de données élevé.
 
 #### Cas d’utilisation standard de Customer Journey Analytics
 
 * Mappage avancé du parcours client sur plusieurs canaux et points de contact.
 * Segmentation et combinaison complexes des données en ligne et hors ligne.
 * Tableaux de bord des indicateurs clés de performance personnalisés pour le reporting exécutif et opérationnel.
-* Modélisation d’attribution holistique (au-delà du numérique ou de l’e-mail).
+* Modélisation de l’attribution (au-delà du numérique ou des e-mails).
 
 
 ### Marketo Engage
@@ -190,10 +192,10 @@ Marketo Engage offre des rapports in-app axés sur les indicateurs clés de perf
 #### Fonctionnalités principales
 
 * **Analyse marketing native** : rapports standard pour l’e-mail, les pages de destination, les campagnes, les prospects, les opportunités, le pipeline et l’attribution des recettes (première, dernière, multicontact).
-* **Module complémentaire Analyses BI avancées)** : faites glisser et déposez le créateur de rapports personnalisé (par glisser-déposer) pour analyser les données de programme/compte/prospect (voir Présentation récente des analyses BI avancées).
-* **Tableaux de bord préconfigurés** : pour les performances de la campagne, l’efficacité des canaux, la contribution au pipeline/au chiffre d’affaires.
+* **Advanced BI Analytics (module complémentaire)** : faites glisser et déposez le créateur de rapports personnalisé (par glisser-déposer) pour analyser les données de programme/compte/prospect (voir Présentation récente d’Advanced BI Analytics).
+* **Tableaux de bord préconfigurés** : pour les performances de la campagne, l’efficacité des canaux, la contribution du pipeline/du chiffre d’affaires.
 * **Analyse des programmes et des canaux** : attribution et retour sur investissement spécifiques aux parcours gérés par Marketo.
-* **Orienté marketing** : axé sur les utilisateurs et utilisatrices qui ont besoin de transparence dans le funnel marketing : statistiques sur les e-mails, formulaires, campagnes intelligentes et impact sur le chiffre d’affaires.
+* **Axé sur le marketing** : axé sur les utilisateurs qui ont besoin de transparence dans le funnel marketing : statistiques sur les e-mails, formulaires, campagnes intelligentes et impact sur le chiffre d’affaires.
 
 
 #### Cas d’utilisation standard de Marketo Engage
@@ -215,6 +217,6 @@ Consultez ci-dessous un tableau de comparaison rapide des fonctionnalités de cr
 | **Rapports personnalisés et flexibilité** | Advanced BI (module complémentaire) pour les séances approfondies sur les programmes et les comptes. | Très flexible dans la façon dont vous créez des espaces de travail, des tableaux de bord ou des rapports personnalisés à l’aide de toutes les données disponibles. |
 | **Analyse de l’audience** | Filtrer et segmenter les listes de programmes, l’engagement et les listes intelligentes. | Visualisations riches en rôles et en parcours, cheminement des audiences et analyse du chevauchement des segments. |
 | **Utilisateurs prévus** | Marketeurs, opérateurs marketing, intervenants dans la génération de la demande, agents des recettes. | Analystes, spécialistes des données, stratèges marketing, professionnels de l’expérience client. |
-| **Déduplication des mesures** | Pour les rapports de performances des e-mails, les mesures sont automatiquement dédupliquées par l’identifiant du prospect, l’identifiant de campagne et l’identifiant de ressource de messagerie. Si plusieurs e-mails sont créés à partir de la même ressource e-mail et sont envoyés au même prospect à partir du même programme, ces e-mails ne seront comptabilisés que comme un seul. | Sans filtres et mesures supplémentaires appliqués, les données de rapport par e-mail sont signalées comme un nombre total de performances d’e-mail sans [déduplication des mesures](/help/data-views/component-settings/metric-deduplication.md). |
+| **Déduplication des mesures** | Pour les rapports de performances des e-mails, les mesures sont automatiquement dédupliquées par l’identifiant du prospect, l’identifiant de campagne et l’identifiant de ressource de messagerie. Si plusieurs e-mails sont créés à partir de la même ressource e-mail et sont envoyés au même prospect à partir du même programme, ces e-mails ne seront comptabilisés que comme un seul. | Sans filtres et mesures supplémentaires appliqués, les données de rapports par e-mail sont signalées comme un nombre total de performances des e-mails sans [déduplication des mesures](/help/data-views/component-settings/metric-deduplication.md). |
 
 {style="table-layout:fixed"}
