@@ -73,7 +73,7 @@ Assurez-vous de répondre à toutes les exigences suivantes avant d’utiliser l
 
 Experience Platform Query Service vous permet d’interroger et de joindre n’importe quel jeu de données du lac de données d’Experience Platform comme s’il s’agissait d’une table de base de données. Vous pouvez ensuite capturer les résultats sous la forme d’un nouveau jeu de données à utiliser dans les rapports ou à exporter.
 
-Vous pouvez utiliser l’interface utilisateur de Query Service [1}, un client [ connecté via le protocole PostgresQL](https://experienceleague.adobe.com/fr/docs/experience-platform/query/clients/overview) ou des [API RESTful](https://experienceleague.adobe.com/en/docs/experience-platform/query/api/getting-started) pour créer et planifier des requêtes qui collectent les données pour votre flux de données.](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/overview)
+Vous pouvez utiliser l’interface utilisateur de Query Service [&#128279;](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/overview)1&rbrace;, un client [&#x200B; connecté via le protocole PostgresQL](https://experienceleague.adobe.com/fr/docs/experience-platform/query/clients/overview) ou des [API RESTful](https://experienceleague.adobe.com/en/docs/experience-platform/query/api/getting-started) pour créer et planifier des requêtes qui collectent les données pour votre flux de données.
 
 ### Créer la requête
 
@@ -400,7 +400,7 @@ Vous pouvez exporter et planifier l’exportation de vos jeux de données de sor
 
 #### Destination Select
 
-Déterminez la destination d’espace de stockage vers laquelle vous souhaitez exporter le jeu de données de sortie. Sélectionnez ensuite la destination [1. ](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/ui/activate/export-datasets#select-destination)Lorsque vous n’avez pas encore configuré de destination pour votre espace de stockage dans le cloud préféré, vous devez [créer une nouvelle connexion de destination](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/ui/connect-destination).
+Déterminez la destination d’espace de stockage vers laquelle vous souhaitez exporter le jeu de données de sortie. Sélectionnez ensuite la destination [1. &#x200B;](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/ui/activate/export-datasets#select-destination)Lorsque vous n’avez pas encore configuré de destination pour votre espace de stockage dans le cloud préféré, vous devez [créer une nouvelle connexion de destination](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/ui/connect-destination).
 
 Lors de la configuration d’une destination, vous pouvez :
 
