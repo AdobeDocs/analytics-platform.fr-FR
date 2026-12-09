@@ -41,14 +41,14 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c793e65dbd291209fa2c5382f32ae58c40aae6db
+source-git-commit: ce4c06290385493708dee973ee69de87209ddd8e
 workflow-type: tm+mt
 source-wordcount: '2491'
 ht-degree: 11%
 ---
 # Mécanismes de sécurisation de Customer Journey Analytics
 
-Ce document fournit des limites pour divers composants de Customer Journey Analytics. Pour les mécanismes de sécurisation, les paramètres de définition de la portée et les droits, consultez la [Description du produit pour Customer Journey Analytics](https://helpx.adobe.com/fr/legal/product-descriptions/customer-journey-analytics.html?lang=fr), la [Description du produit pour le module complémentaire Adobe Analytics : Customer Journey Analytics](https://helpx.adobe.com/fr/legal/product-descriptions/adobe-analytics-addon-customer-journey-analytics.html?lang=fr) ou la [Description du produit pour Customer Journey Analytics B2B edition](https://helpx.adobe.com/fr/legal/product-descriptions/customer-journey-analytics-b2b.html?lang=fr).
+Ce document fournit des limites pour divers composants de Customer Journey Analytics. Pour les mécanismes de sécurisation, les paramètres de définition de la portée et les droits, consultez la [Description du produit pour Customer Journey Analytics](https://helpx.adobe.com/legal/product-descriptions/customer-journey-analytics.html?lang=fr), la [Description du produit pour le module complémentaire Adobe Analytics : Customer Journey Analytics](https://helpx.adobe.com/legal/product-descriptions/adobe-analytics-addon-customer-journey-analytics.html?lang=fr) ou la [Description du produit pour Customer Journey Analytics B2B edition](https://helpx.adobe.com/legal/product-descriptions/customer-journey-analytics-b2b.html?lang=fr).
 
 ## Types de limite
 
@@ -122,7 +122,7 @@ Certaines des fonctionnalités et leur valeur associée pour la limite dépenden
 
 {style="table-layout:auto"}
 
-Consultez également la section [Mécanismes de sécurisation de Real-time Customer Data Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/rtcdp/guardrails/overview) d’Experience Platform.
+Consultez également la section [Mécanismes de sécurisation de Real-time Customer Data Platform](https://experienceleague.adobe.com/en/docs/experience-platform/rtcdp/guardrails/overview) d’Experience Platform.
 
 
 ## Expiration automatisée des jeux de données
@@ -149,7 +149,7 @@ Consultez également la section [Mécanismes de sécurisation de Real-time Custo
 | Dimensions | 5 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de dimensions dans une vue de données. |
 | Titre de l’annotation | 100 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de caractères pour le titre d’une annotation. |
 | Description de l’annotation | 250 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de caractères pour la description d’une annotation. |
-| Champs de schéma | 10 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs de schéma (champs standard non inclus) lors de la définition de règles pour un champ dérivé [&#128279;](../data-views/derived-fields/derived-fields.md). |
+| Champs de schéma | 10 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs de schéma (champs standard non inclus) lors de la définition de règles pour un champ dérivé [](../data-views/derived-fields/derived-fields.md). |
 | Champs de recherche/profil | 3 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs de schéma de recherche ou de profil dans le nombre maximal de champs de schéma (champs standard non inclus) lors de la définition de règles pour un champ dérivé. |
 | Champs dérivés | 100 - 500 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs dérivés par connexion. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
 
@@ -169,7 +169,7 @@ Consultez également la section [Mécanismes de sécurisation de Real-time Custo
 
 {style="table-layout:auto"}
 
-Consultez également la section Mécanismes de sécurisation d’Experience Platform [pour l’ingestion de données](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=fr).
+Consultez également la section Mécanismes de sécurisation d’Experience Platform [pour l’ingestion de données](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html).
 
 
 ## Exportation des données des destinations
@@ -181,7 +181,7 @@ Consultez également la section Mécanismes de sécurisation d’Experience Plat
 
 {style="table-layout:auto"}
 
-Consultez également la section Mécanismes de sécurisation de l’exportation de [jeux de données Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/destinations/guardrails#dataset-exports)
+Consultez également la section Mécanismes de sécurisation de l’exportation de [jeux de données Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/guardrails#dataset-exports)
 
 
 ## Zone d’atterrissage des données
@@ -218,7 +218,7 @@ Consultez également la section Mécanismes de sécurisation de l’exportation 
 
 | Nom | Valeur | Type de limite | Description |
 |---|--:|---|---|
-| Intervalle de recherche en amont à court terme/fréquence de relecture | 7/7 | Mécanisme de sécurisation mis en œuvre par le système | Intervalle de recherche en amont en jours/fréquence de relecture en jours. Chaque semaine, l’assemblage de [personnes B2B avec le compte](../stitching/b2b/b2b-person-to-account-stitching.md#data-update-schedule) met à jour les données des 7 derniers jours. |
+| Fenêtre de relecture à court terme/fréquence de relecture | 7/7 | Mécanisme de sécurisation mis en œuvre par le système | Intervalle de recherche en amont en jours/fréquence de relecture en jours. Chaque semaine, l’assemblage de [personnes B2B avec le compte](../stitching/b2b/b2b-person-to-account-stitching.md#data-update-schedule) met à jour les données des 7 derniers jours. |
 | Fenêtre de relecture à long terme/fréquence de relecture | 3 - 6 mois / mensuel | Mécanisme de sécurisation mis en œuvre par le système | Chaque mois, l’assemblage des personnes B2B avec les comptes met à jour les données des 3 derniers mois (Prime) ou des 6 derniers mois (Ultimate). |
 
 {style="table-layout:auto"}
@@ -308,7 +308,7 @@ Consultez également la section Mécanismes de sécurisation de l’exportation 
 
 >[!NOTE]
 >
->Les délais de traitement ci-dessous sont des mécanismes de sécurisation, et non des contrats de niveau de service (SLA). La latence varie en fonction de la configuration du client, des volumes de données et des applications clientes. Les temps de traitement réels sont souvent plus rapides. Consultez votre contrat Customer Journey Analytics pour connaître les conditions contractuelles et les contrats de niveau de service spécifiques. Consultez la section [Mécanismes de sécurisation d’Experience Platform pour l’ingestion de données](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=fr) pour plus d’informations.
+>Les délais de traitement ci-dessous sont des mécanismes de sécurisation, et non des contrats de niveau de service (SLA). La latence varie en fonction de la configuration du client, des volumes de données et des applications clientes. Les temps de traitement réels sont souvent plus rapides. Consultez votre contrat Customer Journey Analytics pour connaître les conditions contractuelles et les contrats de niveau de service spécifiques. Consultez la section [Mécanismes de sécurisation d’Experience Platform pour l’ingestion de données](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html) pour plus d’informations.
 
 | Flux de données | Latence attendue |
 |---|---|
