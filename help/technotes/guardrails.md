@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: ce4c06290385493708dee973ee69de87209ddd8e
 workflow-type: tm+mt
-source-wordcount: '2441'
-ht-degree: 12%
+source-wordcount: '2491'
+ht-degree: 11%
 ---
 # Mécanismes de sécurisation de Customer Journey Analytics
 
@@ -88,13 +88,9 @@ Certaines des fonctionnalités et leur valeur associée pour la limite dépenden
 | Visualisations par panneau | 25 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de [visualisations](../analysis-workspace/home.md#visualizations) par panneau. |
 | Champs dérivés par tableau à structure libre | 5 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de champs dérivés différents dans un seul tableau à structure libre. |
 | Commentaires par projet | 1 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de commentaires par projet. |
-| Commentaires par projet | 1 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de commentaires par projet. |
 | Réponses par commentaire | 100 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximum de réponses par commentaire. |
 | Images par commentaire | 5 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal d’images par commentaire. |
 | Taille de l’image | 2 | Mécanisme de sécurisation mis en œuvre par le système | Taille maximale de chargement par image en Mo. |
-| Réponses par commentaire | 100 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximum de réponses par commentaire. |
-| Images par commentaire | 5 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal d’images par commentaire. |
-| Taille de l’image | 2 | Mécanisme de sécurisation mis en œuvre par le système | Taille maximale de chargement par image en Mo |
 
 {style="table-layout:auto"}
 
@@ -144,8 +140,8 @@ Consultez également la section [Mécanismes de sécurisation de Real-time Custo
 | Nom | Valeur | Type de limite | Description |
 |---|--:|---|---|
 | Projets | 50 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de projets pour une organisation. |
-| Vues des données | 5 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de [vues de données](../data-views/data-views.md) pour une organisation. |
-| Vues des données | 500-1000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de vues de données pour une connexion. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
+| Vues de données par organisation | 5 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de [vues de données](../data-views/data-views.md) pour une organisation. |
+| Vues de données par connexion | 500-1000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de vues de données pour une connexion. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
 | Jeux de données | 100 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de [jeux de données](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html?lang=fr) par connexion. |
 | Connexions | 1 000 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de [connexions](../connections/overview.md) pour une organisation. |
 | Titre de la connexion | 500 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de caractères pour un titre de connexion. |
@@ -204,7 +200,7 @@ Consultez également la section Mécanismes de sécurisation de l’exportation 
 |---|--:|---|---|
 | Jeux de données groupés | 5 - 50 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de jeux de données groupés par client. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
 | Longueur de renvoi | 6 - 25 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de mois de données de renvoi. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
-| Intervalle de recherche en amont/Fréquence de relecture | 1/1 - 30/7 | Mécanisme de sécurisation mis en œuvre par le système | Intervalle de recherche en amont maximal en jours/fréquence de relecture. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
+| Fenêtre/fréquence de relecture | 1/1 - 30/7 | Mécanisme de sécurisation mis en œuvre par le système | Intervalle de recherche en amont maximal en jours/fréquence de relecture. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
 
 {style="table-layout:auto"}
 
@@ -215,7 +211,17 @@ Consultez également la section Mécanismes de sécurisation de l’exportation 
 |---|--:|---|---|
 | Jeux de données groupés | 15 - 50 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de jeux de données groupés par client. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
 | Longueur de renvoi | 6 - 25 | Mécanisme de sécurisation mis en œuvre par le système | Nombre maximal de mois de données de renvoi. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
-| Intervalle de recherche en amont/Fréquence de relecture | 1/1 - 30/7 | Mécanisme de sécurisation mis en œuvre par le système | Intervalle de recherche en amont maximal en jours/fréquence de relecture. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
+| Fenêtre/fréquence de relecture | 1/1 - 30/7 | Mécanisme de sécurisation mis en œuvre par le système | Intervalle de recherche en amont maximal en jours/fréquence de relecture. La valeur varie en fonction du package Customer Journey Analytics (voir Description du produit). |
+
+
+## Combinaison de personnes B2B et de comptes
+
+| Nom | Valeur | Type de limite | Description |
+|---|--:|---|---|
+| Fenêtre de relecture à court terme/fréquence de relecture | 7/7 | Mécanisme de sécurisation mis en œuvre par le système | Intervalle de recherche en amont en jours/fréquence de relecture en jours. Chaque semaine, l’assemblage de [personnes B2B avec le compte](../stitching/b2b/b2b-person-to-account-stitching.md#data-update-schedule) met à jour les données des 7 derniers jours. |
+| Fenêtre de relecture à long terme/fréquence de relecture | 3 - 6 mois / mensuel | Mécanisme de sécurisation mis en œuvre par le système | Chaque mois, l’assemblage des personnes B2B avec les comptes met à jour les données des 3 derniers mois (Prime) ou des 6 derniers mois (Ultimate). |
+
+{style="table-layout:auto"}
 
 
 ## Segments et mesures calculées
@@ -295,8 +301,7 @@ Consultez également la section Mécanismes de sécurisation de l’exportation 
 | Nom | Valeur | Type de limite | Description |
 |---|--:|---|---|
 | Lignes à déclarer du profil professionnel (BPP) | 1 million | Mécanisme de sécurisation des performances | Nombre moyen de lignes à déclarer pour 1 000 profils professionnels à déclarer |
-
-
+| Lignes à déclarer par compte | 1 million - 3 millions | Mécanisme de sécurisation des performances | Nombre maximal de lignes à déclarer par compte au cours d’un mois donné (limite conditionnelle). |
 
 
 ## Latences

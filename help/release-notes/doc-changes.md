@@ -55,10 +55,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
 workflow-type: tm+mt
-source-wordcount: '7541'
-ht-degree: 91%
+source-wordcount: '7581'
+ht-degree: 90%
 ---
 
 # Customer Journey Analytics - Mises à jour de la documentation
@@ -70,6 +70,7 @@ Les mises à jour suivantes ont été apportées à la documentation de Customer
 | Fonctionnalité | Description |
 |---|---|
 | **Décembre 2026** | |
+| Mécanismes de sécurisation pour l’assemblage des comptes des personnes B2B | Ajout de [mécanismes de sécurisation](/help/technotes/guardrails.md) pour les lignes à signaler par compte et pour la personne B2B qui regroupe les intervalles de recherche en amont et la fréquence de relecture. Suppression également des lignes en double et clarification des noms des mécanismes de sécurisation des vues de données. |
 | Mécanismes de sécurisation pour les lignes par connexion et par an | Mise à jour du mécanisme de sécurisation [pour les lignes par connexion et par an](/help/technotes/guardrails.md#data-transfer-limits) avec des limites plus élevées pour certains centres de données. |
 | **Novembre 2026** | |
 | Utiliser un collègue lors de la mise à niveau vers Customer Journey Analytics | Mise à jour de [Mise à niveau d’Adobe Analytics vers Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md) avec des liens vers de nouvelles fonctionnalités d’Adobe CX Enterprise Coworker, telles que la génération d’étapes de mise à niveau et la validation de vos données. |
