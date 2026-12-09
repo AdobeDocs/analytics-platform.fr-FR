@@ -41,13 +41,11 @@ topic_v2:
     internal-label: Machine learning
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e3936b74ba4b4cf23e1b7235e545091a8cb546ed
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 1019
+source-wordcount: '1020'
 ht-degree: 43%
-
 ---
-
 
 # Vue d’ensemble de Content Analytics
 
@@ -63,7 +61,7 @@ Content Analytics apporte une valeur ajoutée réelle à un niveau croissant :
 
 1. **Utilisation** de contenu : avec Content Analytics, vous obtenez des informations sur les ressources qui reçoivent des impressions et sur l’emplacement où elles les reçoivent. Ces informations vous aident à déterminer si les ressources sont sous-utilisées ou surutilisées sur vos propriétés web et mobiles.
 1. **Engagements** de contenu : Content Analytics peut fournir des informations d’engagement, telles que le taux moyen de clics publicitaires pour les ressources présentant certains attributs. Ces informations vous aident à déterminer si des types d’expériences spécifiques sont toujours efficaces.
-1. **parcours de contenu** : en outre, lorsque vous les combinez à toutes les autres données disponibles dans Experience Platform, vous pouvez obtenir des informations supplémentaires sur vos parcours de contenu ; par exemple, si un contenu spécifique entraîne des conversions, en plus de l’engagement. Par exemple, si un contenu spécifique entraîne des conversions, en plus de l’engagement. Grâce à ces connaissances, vous pouvez déterminer le retour sur investissement des types de contenu.
+1. **parcours de contenu** : de plus, lorsqu’ils sont combinés à toutes les autres données disponibles dans Experience Platform, vous pouvez obtenir des informations supplémentaires sur vos parcours de contenu ; par exemple, si un contenu spécifique entraîne des conversions, en plus de l’engagement. Par exemple, si un contenu spécifique entraîne des conversions, en plus de l’engagement. Grâce à ces connaissances, vous pouvez déterminer le retour sur investissement des types de contenu.
 1. **Personnalisation** de contenu : en définitive, Content Analytics vous permet d’agir sur vos informations et d’utiliser ces informations pour déterminer comment dépenser l’argent sur le contenu. Par exemple, dois-je envoyer des types spécifiques de contenu à des audiences spécifiques ? Quel contenu m’offre d’importantes possibilités de personnalisation ?
 
 ## Terminologie
@@ -78,7 +76,7 @@ Content Analytics utilise les termes clés suivants :
 
 ## Fonctionnement
 
-Content Analytics utilise des données d’affichage d’images web et mobiles ainsi que des données de médias achetés à partir de jeux de données d’événement Experience Platform pour [collecter des données d’événement de contenu](config/datacollection.md). Ces événements d’expérience de contenu nécessitent que les données soient collectées avec Experience Platform Edge Network (Web SDK, Mobile SDK, API du serveur) ou par l’intermédiaire des connecteurs source Experience Platform.
+Content Analytics utilise les données d’affichage d’images web et mobiles et les données de médias achetés des jeux de données d’événement Experience Platform pour [collecter des données d’événement de contenu](config/datacollection.md). Ces événements d’expérience de contenu nécessitent que les données soient collectées avec Experience Platform Edge Network (Web SDK, Mobile SDK, API du serveur) ou par l’intermédiaire des connecteurs source Experience Platform.
 
 * Les données comportementales peuvent être collectées avec Web SDK, Mobile SDK ou le connecteur Source Analytics.
 * Pour les médias achetés, les données d’expérience sont reconstruites à partir des sources de données d’événement de médias achetés collectées dans Experience Platform par le biais des connecteurs de sources de médias achetés disponibles.
@@ -86,14 +84,14 @@ Content Analytics utilise des données d’affichage d’images web et mobiles a
 ![Content Analytics - Fonctionnement](assets/aca-overview-new-paid-media.gif)
 
 
-1. Lorsqu’un utilisateur visite un site ou une application, [configurée pour Content Analytics](config/configuration.md), le SDK web ou mobile d’Experience Platform enregistre les impressions et les interactions avec le contenu.
-Les données de médias payants sont collectées quotidiennement dans des jeux de données à partir des connecteurs sources (vers Google et Meta, par exemple). Content Analytics surveille les [&#x200B; jeux de données de médias achetés configurés &#x200B;](config/configuration.md) à la recherche de nouvelles ressources et expériences non proposées et utilise les métadonnées des jeux de données publicitaires pour composer l’expérience HTML. Cette expérience HTML est combinée avec les détails de la ressource en tant qu’expérience de média payant.
+1. Lorsqu’un utilisateur visite un site ou une application, [configuré pour Content Analytics](config/configuration.md), Experience Platform Web ou Mobile SDK enregistre les impressions et les interactions avec le contenu.
+Les données de médias payants sont collectées quotidiennement dans des jeux de données à partir des connecteurs sources (vers Google et Meta, par exemple). Content Analytics surveille les [jeux de données de médias achetés configurés](config/configuration.md) à la recherche de nouvelles ressources et expériences non proposées et utilise les métadonnées des jeux de données publicitaires pour composer l’expérience HTML. Cette expérience HTML est combinée avec les détails de la ressource en tant qu’expérience de média payant.
 
 1. Le service d’identité et de fonctionnalité traite ces interactions (à partir du web et des appareils mobiles) et ces expériences (à partir des médias achetés). Ce processus consiste en un service de récupération qui revisite les versions publiques des URL configurées qui définissent les interactions et l’HTML qui définit l’expérience. Pour toutes ces URL récupérées et HTML, le service d’identités identifie de manière unique les expériences et les ressources. Le service de fonctionnalité applique des services d’IA/ML pour découvrir les métadonnées et attributs d’expérience et de ressource.
 
-1. Les résultats des services d’identité et de fonctionnalité ([composants, attributs et identités](/help/content-analytics/report/components.md)) sont utilisés pour mettre à jour les jeux de données Content Analytics spécifiques pertinents dans Experience Platform.
+1. Les résultats des services d’identité et de fonctionnalité ([composants, attributs et identités](/help/content-analytics/report/components.md)) sont utilisés pour mettre à jour les jeux de données Content Analytics spécifiques appropriés dans Experience Platform.
 
-1. Vous pouvez utiliser les données Content Analytics, ainsi que les données comportementales et d’autres données de recherche, dans une configuration Customer Journey Analytics ([Connexion](/help/connections/overview.md), [Vue de données](/help/data-views/data-views.md) et [Workspace](/help/analysis-workspace/home.md)). Cette configuration fournit la base des informations uniques au niveau de la macro sur votre contenu. <br/>Vous pouvez rapidement commencer vos rapports et analyses Content Analytics à l’aide du modèle [Content Analytics](/help/content-analytics/report/report.md#template).
+1. Vous pouvez utiliser les données Content Analytics, ainsi que les données comportementales et d’autres données de recherche, dans une configuration Customer Journey Analytics ([Connexion](/help/connections/overview.md), [Vue de données](/help/data-views/data-views.md) et [Workspace](/help/analysis-workspace/home.md)). Cette configuration fournit la base des informations uniques au niveau de la macro sur votre contenu. <br/>Vous pouvez rapidement commencer vos rapports et analyses Content Analytics à l&#39;aide du [modèle Content Analytics](/help/content-analytics/report/report.md#template).
 
 
 >[!NOTE]
@@ -105,7 +103,7 @@ Les données de médias payants sont collectées quotidiennement dans des jeux d
 
 >[!NOTE]
 >
->Si vous disposez d’une licence pour le module complémentaire Privacy and Security Shield, sachez que l’étiquetage DULE ou les clés gérées par le client ne couvrent pas les expériences et les ressources soumises à Content Analytics. En outre, Content Analytics n’est pas un service conforme à la loi HIPAA.
+>Si vous disposez d’une licence pour le module complémentaire Privacy and Security Shield, sachez que les libellés d’utilisation des données ou les clés gérées par le client ne couvrent pas les expériences et les ressources soumises à Content Analytics. En outre, Content Analytics n’est pas un service conforme à la loi HIPAA.
 >
 
 >[!IMPORTANT]
@@ -118,6 +116,6 @@ Les données de médias payants sont collectées quotidiennement dans des jeux d
 >
 >Création de rapports [Content Analytics](report/report.md)
 >[Configurer Content Analytics](config/configuration.md)
->[Calcul des rebonds et du taux de rebond dans Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?profile.language=fr&lang=fr)
+>[Calcul des rebonds et du taux de rebond dans Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722)
 >
 

@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Governance
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 0b6dc1d738b5f1a8aa430c990f8eb24df5d95653
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 770
-ht-degree: 65%
-
+source-wordcount: '780'
+ht-degree: 64%
 ---
-
 # Libellés, politiques et actions marketing
 
 Lorsque vous créez un jeu de données dans Experience Platform, vous pouvez créer des [libellés d’utilisation des données](https://experienceleague.adobe.com/fr/docs/experience-platform/data-governance/labels/reference) pour certains éléments du jeu de données ou pour l’ensemble de ceux-ci. Vous pouvez afficher ces libellés et politiques dans Customer Journey Analytics.
@@ -50,11 +48,11 @@ Les libellés et actions marketing suivants présentent un intérêt particulier
 
 | Étiquette | Action marketing | Définition |
 |---------|----------|---------|
-| `C2` | [!UICONTROL Exporter vers des tiers] | Le libellé et l’action marketing associée signifient que les données ne peuvent pas être exportées vers un tiers, si la politique DULE correspondante est activée. |
-| `C3` | [!UICONTROL Combinaison avec des données directement identifiables] | Le libellé et l’action marketing associée signifient que les données ne peuvent pas être combinées ou autrement utilisées avec des informations directement identifiables, si la politique DULE correspondante est activée. |
-| `C8` | [!UICONTROL Analytics] | Le libellé et l’action marketing associée signifient que les données ne peuvent pas être utilisées à des fins d’analyse sur les sites web ou les applications de votre organisation, si la politique DULE correspondante est activée. |
-| `C9` | [!UICONTROL Science des données] | Le libellé et l’action marketing associée signifient que les données ne peuvent pas être utilisées dans les workflows de science des données, si la politique DULE correspondante est activée. |
-| `C12` | [!UICONTROL Exportation de données] | Le libellé et l’action marketing associée signifient que les champs de schéma libellés de cette manière ne peuvent pas être exportés ou téléchargés à partir de Customer Journey Analytics (via la création de rapports, l’exportation, l’API, etc.), si la politique DULE correspondante est activée. |
+| `C2` | [!UICONTROL Exporter vers des tiers] | Le libellé et l’action marketing associée signifient que les données ne peuvent pas être exportées vers un tiers, si la politique des libellés d’utilisation des données correspondante est activée. |
+| `C3` | [!UICONTROL Combinaison avec des données directement identifiables] | Le libellé et l’action marketing associée signifient que les données ne peuvent pas être combinées ou autrement utilisées avec des informations directement identifiables, si la politique des libellés d’utilisation des données correspondante est activée. |
+| `C8` | [!UICONTROL Analytics] | Le libellé et l’action marketing associée signifient que les données ne peuvent pas être utilisées à des fins d’analyse sur les sites web ou les applications de votre organisation si la politique des libellés d’utilisation des données correspondante est activée. |
+| `C9` | [!UICONTROL Science Des Données] | Le libellé et l’action marketing associée signifient que les données ne peuvent pas être utilisées dans les workflows de science des données, si la politique de libellés d’utilisation des données correspondante est activée. |
+| `C12` | [!UICONTROL Exportation De Données] | Le libellé et l’action marketing associée signifient que les champs de schéma libellés de cette manière ne peuvent pas être exportés ou téléchargés à partir de Customer Journey Analytics (via la création de rapports, l’exportation, l’API, etc.), si la politique des libellés d’utilisation des données correspondante est activée. |
 
 >[!NOTE]
 >
@@ -67,11 +65,11 @@ Cinq politiques définies par Adobe sont disponibles dans Experience Platform et
 
 | Stratégie | Étiquette |
 |---------|----------|
-| [!UICONTROL Limiter l’exportation de données tierces] | `C2` |
+| [!UICONTROL Limiter l&#39;exportation de données tierces] | `C2` |
 | [!UICONTROL Limiter la combinaison de données directement identifiables] | `C3` |
 | [!UICONTROL Limiter l’analyse de l’utilisation et la mesure basée sur l’utilisateur] | `C8` |
-| [!UICONTROL Limiter la science des données] | `C9` |
-| [!UICONTROL Limiter l’exportation des données] | `C12` |
+| [!UICONTROL Restreindre la science des données] | `C9` |
+| [!UICONTROL Limiter l&#39;exportation des données] | `C12` |
 
 
 ## Afficher les libellés de données dans les vues de données de Customer Journey Analytics
@@ -108,7 +106,7 @@ Cliquez sur **[!UICONTROL Appliquer]** pour voir les politiques activées.
 
 Si une ou plusieurs politiques sont activées avec C3 ou C8, les composants de schéma auxquels certains libellés de données sont appliqués ne peuvent pas être ajoutés aux vues de données.
 
-Si une ou plusieurs politiques sont activées avec C9, tous les composants de schéma étiquetés C9 ne seront pas disponibles pour une utilisation avec les [serveurs MCP Analytics](https://developer.adobe.com/analytics-mcp/docs/).
+Si une ou plusieurs politiques sont activées avec C9, tous les composants de schéma étiquetés avec C9 ne seront pas disponibles pour être utilisés avec les [serveurs MCP Analytics](https://developer.adobe.com/analytics-mcp/docs/).
 
 Ces composants sont grisés dans la liste du rail de gauche [!UICONTROL Champs de schéma] :
 
