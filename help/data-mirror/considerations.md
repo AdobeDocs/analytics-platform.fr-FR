@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Customer journeys
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 1%
@@ -88,7 +88,7 @@ Par conséquent, les demandes d’accès à des informations personnelles ne doi
 
 ## Comportement en matière d&#39;hygiène
 
-Le service d’hygiène fonctionne sur des *identités principales*, mais les tables de la base de données externe mises en miroir ont des *clés principales* et non des identités principales.
+Le service d’hygiène fonctionne sur *identités principales*, mais les tables de la base de données externe mises en miroir possèdent *clés primaires*, et non les identités principales.
 
 La différence entre les identités principales et les clés primaires a pour conséquence que les suppressions d’hygiène ne peuvent pas être exécutées directement sur ces tables relationnelles. Par conséquent, vous devez :
 
@@ -102,9 +102,9 @@ La différence entre l’identité principale et la clé principale introduit un
 
 ## Différences de gouvernance
 
-Dans XDM [schémas](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/schema/composition) et les concepts sous-jacents tels que [groupes de champs](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/schema/composition#field-group), un [champ](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/schema/composition#field) défini au sein d’un groupe de champs propage ses libellés dans tous les jeux de données où le groupe de champs est utilisé. Par exemple, un champ d’e-mail `emailID` dans un `identities` de groupe de champs est libellé de la même manière dans tous les jeux de données où le `identities` de groupe de champs est utilisé.
+Dans les [schémas](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/schema/composition) XDM et les concepts sous-jacents tels que les [groupes de champs](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/schema/composition#field-group), un [champ](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/schema/composition#field) défini au sein d’un groupe de champs propage ses libellés dans tous les jeux de données où le groupe de champs est utilisé. Par exemple, un champ d’e-mail `emailID` dans un groupe de champs `identities` est étiqueté de la même manière dans tous les jeux de données où le groupe de champs `identities` est utilisé.
 
-Dans un schéma relationnel, le nom d’une colonne est indépendant. Une colonne nommée `email` dans le tableau `customers` est indépendante et distincte d&#39;une colonne nommée `email` dans un tableau `prospects`. Ce comportement implique que les libellés (tels que les libellés d’utilisation DULE et les politiques) doivent être appliqués individuellement aux champs des jeux de données mis en miroir. En fonction de l’exemple ci-dessus, vous devez appliquer des libellés à la fois au champ `email` du jeu de données `customers` et au champ `email` du jeu de données `prospects`.
+Dans un schéma relationnel, le nom d’une colonne est indépendant. Une colonne nommée `email` dans la table `customers` est indépendante et distincte d&#39;une colonne nommée `email` dans une table `prospects`. Ce comportement implique que les libellés (tels que les libellés d’utilisation des données et les politiques) doivent être appliqués individuellement aux champs des jeux de données mis en miroir. En fonction de l’exemple ci-dessus, vous devez appliquer des libellés à la fois au champ `email` du jeu de données `customers` et au champ `email` du jeu de données `prospects`.
 
 La différence de gouvernance a l’impact suivant :
 
@@ -128,4 +128,4 @@ Les considérations suivantes s’appliquent aux clés et champs système :
 
 ## Taille de lot des données en miroir
 
-Pour tout jeu de données en miroir configuré dans le cadre d’une connexion, vous devez vous assurer que chacun des lots à ingérer pour ingérer des données pour le jeu de données en miroir ne dépasse pas 100GB. Pour plus d’informations, consultez la section [&#x200B; Mécanismes de sécurisation pour l’ingestion par lots &#x200B;](https://experienceleague.adobe.com/fr/docs/experience-platform/ingestion/guardrails#guardrails-for-batch-ingestion){target="_blank"}.
+Pour tout jeu de données en miroir configuré dans le cadre d’une connexion, vous devez vous assurer que chacun des lots à ingérer pour ingérer des données pour le jeu de données en miroir ne dépasse pas 100GB. Pour plus d’informations, consultez la section [Mécanismes de sécurisation pour l’ingestion par lots](https://experienceleague.adobe.com/fr/docs/experience-platform/ingestion/guardrails#guardrails-for-batch-ingestion){target="_blank"}.
