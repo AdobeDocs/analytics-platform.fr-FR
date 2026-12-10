@@ -343,7 +343,7 @@ Pour définir un élément de données de nom de page :
 
      ![Créer un élément de données à l’aide des informations sur la page](./assets/create-dataelement-1.png)
 
-     Si votre site utilise la [couche de données client Adobe](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview), vous auriez pu utiliser une valeur de la couche de données à la place. Installez l’extension Adobe Client Data Layer, puis utilisez son type d’élément de données [État calculé de la couche de données](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) avec un chemin d’accès tel que `page.name`.
+     Si votre site utilise la [couche de données client Adobe](https://experienceleague.adobe.com/fr/docs/experience-platform/collection/acdl/overview), vous auriez pu utiliser une valeur de la couche de données à la place. Installez l’extension Adobe Client Data Layer, puis utilisez son type d’élément de données [État calculé de la couche de données](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) avec un chemin d’accès tel que `page.name`.
 
    - Sélectionnez **[!UICONTROL Enregistrer]**.
 

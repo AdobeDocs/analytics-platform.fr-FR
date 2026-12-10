@@ -96,7 +96,7 @@ Les étapes de base pour envoyer l’intégralité de la couche de données à C
 
 1. Configurez votre mise en œuvre pour envoyer des données à Adobe au moment souhaité et configurez la payload JSON de sorte qu’elle corresponde à votre couche de données dans son intégralité.
 
-   Si votre site utilise la couche de données client Adobe, envoyez son état calculé dans l’objet `data`. Voir [Envoyer la couche de données pour le mappage dans le flux de données](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/web-sdk#data).
+   Si votre site utilise la couche de données client Adobe, envoyez son état calculé dans l’objet `data`. Voir [Envoyer la couche de données pour le mappage dans le flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/collection/acdl/web-sdk#data).
 
 1. Mappez chaque élément de couche de données au champ XDM souhaité.
 
