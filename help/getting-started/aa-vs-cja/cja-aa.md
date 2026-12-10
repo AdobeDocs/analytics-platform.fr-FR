@@ -81,10 +81,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3089'
-ht-degree: 97%
+source-wordcount: '3125'
+ht-degree: 96%
 ---
 # Prise en charge des fonctionnalités de Customer Journey Analytics
 
@@ -130,7 +130,7 @@ Le tableau suivant répertorie les fonctionnalités disponibles dans Customer Jo
 | **Détection des anomalies** | Prise en charge complète |
 | **Transfert de ressources** | Prise en charge complète |
 | **Fonctionnalités d’attribution** | Prise en charge complète |
-| **Détection de robots** | [Prise en charge complète](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection) |
+| **Détection de robots** | Prise en charge complète. [La détection des robots des flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection) ajoute un score de robots à chaque événement dans le champ `botDetection.score`, ce qui vous permet de créer des segments pour inclure ou exclure des données de robots. Vous pouvez également utiliser le modèle de champ dérivé [Simple Bot Detection](/help/data-views/derived-fields/derived-fields.md#botdetection). |
 | **Mesures calculées** | Prise en charge complète. Les mesures calculées existantes dans Analysis Workspace classique ne sont pas transférées vers Customer Journey Analytics. |
 | **Événements du calendrier** | Prise en charge complète. Les événements de calendrier ont été implémentés sous la forme d’[annotations](/help/components/annotations/overview.md) dans Workspace. |
 | **Téléchargement CSV** | Prise en charge complète |

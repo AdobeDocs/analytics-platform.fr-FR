@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '399'
 ht-degree: 43%
 ---
 
@@ -33,14 +33,14 @@ ht-degree: 43%
 
 Utilisez cette page pour comparer les outils de création de rapports et d’exportation de Customer Journey Analytics sur des attributs clés afin de vous aider à choisir l’outil approprié à vos besoins d’analyse ou d’exportation de données.
 
-| Nom du produit et lien d’aide | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [Export du tableau complet](/help/analysis-workspace/export/export-cloud.md) | [Flux de données](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/?lang=fr) | MCP | Extension BI | Collègue |
+| Nom du produit et lien d’aide | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [Export du tableau complet](/help/analysis-workspace/export/export-cloud.md) | [Flux de données](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/?lang=fr) | MCP | Extension BI | Coworker |
 |---|---|---|---|---|---|---|---|---|
 | **Méthode d’accès** | Navigateur | Microsoft Excel | Navigateur | Configuration via le navigateur | Outils d’API RESTful | Outils compatibles avec MCP | Outils de BI | Outils compatibles avec MCP |
 | **Granularité des données** | Agrégé | Agrégé | Agrégé | Événement | Agrégé | Agrégé | Agrégé | Agrégé |
 | **ECID disponible** | Non | Non | Non | Oui | Non | Non | Non | Non |
 | **Horodatage disponible** | Non | Non | Non | Oui | Non | Non | Non | Non |
 | **Niveau de traitement** | Traitement complet | Traitement complet, avec rapport en temps réel distinct | Traitement complet | Traitement complet | Traitement complet | Traitement complet | Traitement complet | Traitement complet |
-| **Où le filtrage des robots est appliqué** | Dans le [flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection) et/ou dans [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | Dans le [flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection) et/ou dans [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | Dans le [flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection) et/ou dans [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | Dans le [flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection) et/ou dans [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) |  |  | Dans le [flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection) et/ou dans [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | |
+| **Où le filtrage des robots est appliqué** <br> [En savoir plus](/help/data-views/create-dataview.md#segment-settings) | Vue de données | Vue de données | Vue de données | Vue de données | Vue de données | Vue de données | Vue de données | Vue de données |
 | **Limite des lignes visibles (avant pagination)** | 400 | 50,000 | Limite de 3 millions, 30 millions, 150 millions ou 300 millions, selon le niveau | Dépendance du niveau | 50,000 | 50,000 | 50,000 | 50,000 |
 | **Vues de données multiples** | Oui, un projet peut contenir des données provenant de plusieurs vues de données | Oui, un projet peut contenir des données provenant de plusieurs vues de données | Non, une exportation ne peut contenir que des données d’une seule vue de données | Non, une exportation ne peut contenir que des données d’une seule vue de données | Non, chaque requête ne peut référencer qu’une seule vue de données | Non, chaque requête ne peut référencer qu’une seule vue de données | Non, chaque requête ne peut référencer qu’une seule vue de données | Oui, si l’utilisateur ou l’utilisatrice le demande |
 | **Nombre de colonnes de dimension** | Jusqu’à 5 | ? | Jusqu’à 10 | Illimitées | Jusqu’à 5 | ? | ? | ? |

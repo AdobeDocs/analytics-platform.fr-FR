@@ -45,10 +45,10 @@ topic_v2:
     internal-label: Data management
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3516'
-ht-degree: 83%
+source-wordcount: '3551'
+ht-degree: 81%
 ---
 # Ingestion de données via le Web SDK
 
@@ -93,7 +93,7 @@ Configurer le schéma :
 
 1. Sélectionnez **[!UICONTROL Créer un schéma]**.
 
-1. À l’étape Sélectionner une classe de l’assistant de création de schéma :
+1. Dans Select, une étape de classe de l’assistant de création de schéma :
 
    1. Sélectionnez **[!UICONTROL Événement d’expérience]**.
 
@@ -160,7 +160,7 @@ Configurer le schéma :
 
 1. Sélectionnez le champ **[!UICONTROL e-mail]** dans l’objet d’identification que vous venez d’ajouter, puis sélectionnez **[!UICONTROL Identité]** et **[!UICONTROL E-mail]** dans la liste [!UICONTROL Espace de noms d’identité] du panneau [!UICONTROL Propriétés du champ].
 
-   ![Spécifier l’e-mail comme identité](./assets/specify-email-identity.png)
+   ![Spécifier l&#39;e-mail comme identité](./assets/specify-email-identity.png)
 
    Vous spécifiez l’adresse e-mail en tant qu’autre identité que le service d’identités Adobe Experience Platform peut utiliser pour combiner (rapprocher) le comportement des profils.
 
@@ -317,7 +317,7 @@ Créer et configurer l’extension du SDK Web Adobe Experience Platform :
 
 Consultez [Configurer l’extension du SDK Web Adobe Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration) pour plus d’informations.
 
-Web SDK obtient l’ECID d’Edge Network. Vous n’avez donc pas besoin d’ajouter l’extension de balise [!UICONTROL Service Experience Cloud ID] à votre propriété.
+Web SDK obtient l’ECID d’Edge Network. Vous n’avez donc pas besoin d’ajouter l’extension de balise [!UICONTROL Experience Cloud ID Service] à votre propriété.
 
 #### **Éléments de données**
 
@@ -343,9 +343,7 @@ Pour définir un élément de données de nom de page :
 
      ![Créer un élément de données à l’aide des informations sur la page](./assets/create-dataelement-1.png)
 
-     Vous auriez également pu utiliser la valeur d’une variable de la couche de données, par exemple `pageName` et le type d’élément de données [!UICONTROL Variable JavaScript] pour définir l’élément de données.
-
-     ![Créer un élément de données à l’aide d’une variable JavaScript](./assets/create-dataelement-2.png)
+     Si votre site utilise la [couche de données client Adobe](https://experienceleague.adobe.com/fr/docs/experience-platform/collection/acdl/overview), vous auriez pu utiliser une valeur de la couche de données à la place. Installez l’extension Adobe Client Data Layer, puis utilisez son type d’élément de données [État calculé de la couche de données](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) avec un chemin d’accès tel que `page.name`.
 
    - Sélectionnez **[!UICONTROL Enregistrer]**.
 
@@ -503,7 +501,7 @@ Une connexion vous permet d’intégrer des jeux de données d’Adobe Experienc
 
 Créer une connexion :
 
-1. Dans l’interface utilisateur de Customer Journey Analytics, sélectionnez **[!UICONTROL Connexions]**, éventuellement à partir de **[!UICONTROL Gestion des données]** dans le menu supérieur.
+1. Dans l’interface utilisateur de Customer Journey Analytics, sélectionnez **[!UICONTROL Connexions]**, éventuellement à partir de **[!UICONTROL Gestion des données]**, dans le menu supérieur.
 
 2. Sélectionnez **[!UICONTROL Créer une connexion]**.
 
@@ -549,7 +547,7 @@ Une vue de données est un conteneur spécifique à Customer Journey Analytics q
 
 Pour créer votre vue de données :
 
-1. Dans l’interface utilisateur de Customer Journey Analytics, sélectionnez **[!UICONTROL Vues de données]**, éventuellement à partir de **[!UICONTROL Gestion des données]** dans le menu supérieur.
+1. Dans l’interface utilisateur de Customer Journey Analytics, sélectionnez **[!UICONTROL Vues de données]**, éventuellement à partir de **[!UICONTROL Gestion des données]**, dans le menu supérieur.
 
 2. Sélectionnez **[!UICONTROL Créer une vue de données]**.
 
@@ -602,7 +600,7 @@ Pour créer votre projet :
 
    ![Sélectionner la vue de données Espace de travail](./assets/cja-projects-3.png).
 
-5. Pour créer votre premier rapport, commencez à faire glisser et à déposer des dimensions et des mesures sur le [!UICONTROL Tableau à structure libre] dans le [!UICONTROL Panneau]. À titre d’exemple, faites glisser `Program Points Balance` et `Page View` comme mesures et `email` comme dimension pour obtenir un aperçu rapide des profils qui ont visité le site Web et font partie du programme de fidélité collectant des points de fidélité.
+5. Pour créer votre premier rapport, commencez à faire glisser et à déposer des dimensions et des mesures sur le [!UICONTROL tableau à structure libre] du [!UICONTROL Panneau]. À titre d’exemple, faites glisser `Program Points Balance` et `Page View` comme mesures et `email` comme dimension pour obtenir un aperçu rapide des profils qui ont visité le site Web et font partie du programme de fidélité collectant des points de fidélité.
 
    ![Espace de travail - Premier rapport](./assets/cja-projects-5.png)
 

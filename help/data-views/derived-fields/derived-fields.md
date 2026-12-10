@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Implementation
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '10578'
-ht-degree: 98%
+source-wordcount: '10616'
+ht-degree: 97%
 ---
 # Champs dérivés {#derived-fields}
 
@@ -392,6 +392,8 @@ Pour utiliser le modèle, vous devez spécifier les paramètres appropriés pour
 ### Détection simple des robots {#botdetection}
 
 Ce modèle de fonction implémente l’identification simple des robots.
+
+Si vous collectez des données via Edge Network avec la [détection des robots de flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection) activée, vos événements incluent déjà un score de robots sur lequel vous pouvez segmenter directement. Voir [Paramètres (segments)](/help/data-views/create-dataview.md#segment-settings).
 
 +++ Détails
 

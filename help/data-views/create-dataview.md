@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Governance
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: bee7d50a93c222e945f8a5f9a30e50a410d3f1f2
 workflow-type: tm+mt
-source-wordcount: '3192'
-ht-degree: 76%
+source-wordcount: '3274'
+ht-degree: 74%
 ---
 # Création ou modification d’une vue de données
 
@@ -73,7 +73,7 @@ Pour configurer une vue de données nouvelle ou existante :
 
 
 1. Sélectionnez l’onglet **[!UICONTROL Configurer]**, le cas échéant.
-1. Spécifiez les détails **[!UICONTROL Paramètres]**, **[!UICONTROL Compatibilité]**, **[!UICONTROL Paramètres d’IA]** et **[!UICONTROL Calendrier]** (voir ci-dessous).
+1. Spécifiez les détails des **[!UICONTROL paramètres]**, **[!UICONTROL compatibilité]**, **[!UICONTROL paramètres d’IA]** et **[!UICONTROL calendrier]** (voir ci-dessous).
 1. Sélectionnez **[!UICONTROL Enregistrer et continuer]** pour continuer à configurer votre vue de données nouvelle ou existante. Sélectionnez **[!UICONTROL Enregistrer]** pour enregistrer la configuration de votre vue de données existante.
 
 
@@ -130,7 +130,7 @@ Cette section est visible uniquement pour les administrateurs auxquels Journey O
 
 <!-- markdownlint-enable MD034 -->
 
-Sélectionnez **[!UICONTROL Activer pour Data Insights Agent]** pour activer la vue de données pour Data Insights Agent. Le Data Insights Agent est un agent de conversation d’IA génératif qui vous permet d’analyser rapidement vos données à l’aide d’invites textuelles. L’agent crée des visualisations pertinentes dans Analysis Workspace à l’aide des composants de votre vue de données et en utilisant vos données réelles.
+Select **[!UICONTROL Activer pour Data Insights Agent]** pour activer la vue de données pour le Data Insights Agent. Le Data Insights Agent est un agent de conversation d’IA génératif qui vous permet d’analyser rapidement vos données à l’aide d’invites textuelles. L’agent crée des visualisations pertinentes dans Analysis Workspace à l’aide des composants de votre vue de données et en utilisant vos données réelles.
 
 
 ### Calendrier
@@ -143,7 +143,7 @@ Indique le format du calendrier que la vue de données doit suivre. Vous pouvez 
 | [!UICONTROL **Type de calendrier**] | Déterminez comment les semaines du mois sont regroupées.<br>**Grégorien :** Format de calendrier standard. Les trimestres sont regroupés par mois.<br>**4-5-4 Vente au détail :** Un calendrier de vente au détail 4-5-4 normalisé. Les premier et dernier mois du trimestre contiennent 4 semaines, tandis que le deuxième mois du trimestre contient 5 semaines.<br>**Personnalisé (4-5-4) :** similaire au calendrier 4-5-4, sauf que vous pouvez choisir le premier jour de l’année et l’année où la semaine « supplémentaire » se produit.<br>**Personnalisé (4-4-5) :** les premier et deuxième mois de chaque trimestre contiennent 4 semaines, tandis que le dernier mois de chaque trimestre contient 5 semaines.<br>**Personnalisé (5-4-4) :** le premier mois de chaque trimestre contient 5 semaines, tandis que le deuxième et le troisième mois de chaque trimestre contient 4 semaines. |
 | [!UICONTROL **Premier mois de l’année**] et [!UICONTROL **premier jour de la semaine**] | Visible pour le type de calendrier grégorien. Indiquez le mois où vous souhaitez que l’année civile commence et le jour où vous souhaitez que chaque semaine commence. |
 | [!UICONTROL **Premier jour de l’année en cours**] | Visible pour les types de calendrier personnalisés. Indiquez le jour de l’année où vous souhaitez que l’année en cours commence. Le calendrier formate automatiquement le premier jour de chaque semaine en fonction de cette valeur. |
-| [!UICONTROL **Année au cours de laquelle la semaine « supplémentaire » a lieu**] | Avec la plupart des calendriers de 364 jours (52 semaines de 7 jours chacune), chaque année accumule les jours restants jusqu’à ce qu’ils forment une semaine supplémentaire. Cette semaine supplémentaire est alors ajoutée au dernier mois de cette année. Indiquez à quelle année vous souhaitez ajouter la semaine supplémentaire.<br><br/>**Semaines supplémentaires et années bissextiles**<br/> Lorsque vous sélectionnez un **[!UICONTROL Type de calendrier]** personnalisé (**[!UICONTROL Personnalisé (4-5-4)]**, **[!UICONTROL Personnalisé (4-4-5)]** ou **[!UICONTROL Personnalisé (5-4-4)]**), les jours restants s’accumulent chaque année jusqu’à former une semaine supplémentaire complète (7 jours). Cette semaine supplémentaire est ajoutée à l’année que vous sélectionnez dans **[!UICONTROL Année au cours de laquelle la semaine « supplémentaire » a lieu]**.<br/><br/>Les années bissextiles ne sont délibérément pas affichées dans la section **[!UICONTROL Année au cours de laquelle la semaine « supplémentaire » a lieu]**. Cependant, une année bissextile peut toujours contenir 53 semaines. Pour forcer une année bissextile à contenir 53 semaines, sélectionnez une année non bissextile dans **[!UICONTROL Année au cours de laquelle la semaine « supplémentaire » a lieu]** afin de vous assurer que la dérive cumulée des dates contient 7 jours pour votre année bissextile cible. Par exemple : pour disposer de 53 semaines en 2024, sélectionnez **[!UICONTROL 2019]**. De 2019 à 2024, la dérive totale de la date est de 7 jours (2020 (+2), 2021 (+1), 2022 (+1), 2023 (+1) et 2024 (+2)), ce qui se traduit par une 53e semaine en 2024.<br/><br/>La sélection pour **[!UICONTROL Premier jour de l’année en cours]** a une incidence sur le lieu d’arrivée de la semaine supplémentaire. Confirmez votre configuration en utilisant l’aperçu du calendrier. |
+| [!UICONTROL **Année au cours de laquelle la semaine « supplémentaire » a lieu**] | Avec la plupart des calendriers de 364 jours (52 semaines de 7 jours chacune), chaque année accumule les jours restants jusqu’à ce qu’ils forment une semaine supplémentaire. Cette semaine supplémentaire est alors ajoutée au dernier mois de cette année. Indiquez à quelle année vous souhaitez ajouter la semaine supplémentaire.<br><br/>**Semaines supplémentaires et années bissextiles**<br/> Lorsque vous sélectionnez un **[!UICONTROL Type de calendrier]** personnalisé (**[!UICONTROL Personnalisé (4-5-4)]**, **[!UICONTROL Personnalisé (4-4-5)]** ou **[!UICONTROL Personnalisé (5-4-4)]**), les jours restants s’accumulent chaque année jusqu’à former une semaine supplémentaire complète (7 jours). Cette semaine supplémentaire est ajoutée à l’année que vous sélectionnez dans **[!UICONTROL Année au cours de laquelle la semaine « supplémentaire » a lieu]**.<br/><br/>Les années bissextiles ne sont délibérément pas affichées dans la section **[!UICONTROL Année au cours de laquelle la semaine « supplémentaire » a lieu]**. Cependant, une année bissextile peut toujours contenir 53 semaines. Pour forcer une année bissextile à contenir 53 semaines, sélectionnez une année non bissextile dans **[!UICONTROL Année au cours de laquelle la semaine « supplémentaire » a lieu]** afin de vous assurer que la dérive cumulée des dates contient 7 jours pour votre année bissextile cible. Par exemple : pour disposer de 53 semaines en 2024, sélectionnez **[!UICONTROL 2019]**. De 2019 à 2024, la dérive totale de la date est de 7 jours (2020 (+2), 2021 (+1), 2022 (+1), 2023 (+1) et 2024 (+2)), ce qui donne lieu à une 53e semaine en 2024.<br/><br/>La sélection pour **[!UICONTROL Premier jour de l’année en cours]** affecte les lieux où la semaine supplémentaire se trouve. Confirmez votre configuration en utilisant l’aperçu du calendrier. |
 
 {style="table-layout:auto"}
 
@@ -164,7 +164,7 @@ Indique le format du calendrier que la vue de données doit suivre. Vous pouvez 
 
 >[!ENDTABS]
 
-Dans l’onglet **[!UICONTROL Conteneurs]** vous pouvez renommer les conteneurs système et ajouter des conteneurs personnalisés.
+Dans l’onglet **[!UICONTROL Conteneurs]**, vous pouvez renommer les conteneurs système et ajouter des conteneurs personnalisés.
 
 ### Conteneurs système
 
@@ -172,50 +172,50 @@ Désigne le nom des conteneurs pour la vue de données. Les noms de conteneur so
 
 | Nom du conteneur | Nom d’affichage (par défaut) | Description |
 | --- | --- | --- |
-| globalAccount | [!BADGE Compte &#x200B;]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL &#x200B; Global &#x200B;]** | Le conteneur [!UICONTROL Compte global] comprend chaque session et événement pour les comptes globaux au cours de la période spécifiée. Si votre organisation utilise un autre terme, vous pouvez renommer le conteneur ici. |
+| globalAccount | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Compte Global &#x200B;]** | Le conteneur [!UICONTROL Compte global] inclut chaque session et événement pour les comptes globaux au cours de la période spécifiée. Si votre organisation utilise un autre terme, vous pouvez renommer le conteneur ici. |
 | Personne | **[!UICONTROL Personne]** | Le conteneur [!UICONTROL Personne] inclut chaque session et événement pour les personnes au cours dʼune période indiquée. Si votre organisation utilise un autre terme (par exemple, « Visiteur » ou « Utilisateur »), vous pouvez renommer le conteneur ici. |
 | séance | **[!UICONTROL Session]** | Le conteneur [!UICONTROL Session] permet dʼidentifier les interactions de pages, les campagnes ou les conversions pour une session spécifique. Vous pouvez renommer ce conteneur en « Visite » ou tout autre terme de votre choix. |
-| opportunité | {type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Opportunity &#x200B;]** | Le conteneur [!UICONTROL Opportunité] inclut toutes les sessions et événements des opportunités au cours de la période indiquée. Si votre organisation utilise un autre terme, vous pouvez renommer le conteneur ici. |
-| buyGroup | {type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Groupe d&#39;achat &#x200B;]** | Le conteneur [!UICONTROL Groupe d’achat] inclut toutes les sessions et événements des groupes d’achat au cours de la période indiquée. Si votre organisation utilise un autre terme, vous pouvez renommer le conteneur ici. |
+| opportunité | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Opportunité&#x200B;]** | Le conteneur [!UICONTROL Opportunité] inclut toutes les sessions et événements des opportunités au cours de la période indiquée. Si votre organisation utilise un autre terme, vous pouvez renommer le conteneur ici. |
+| buyGroup | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Groupe d&#39;achat &#x200B;]** | Le conteneur [!UICONTROL Groupe d’achat] inclut toutes les sessions et événements des groupes d’achat au cours de la période indiquée. Si votre organisation utilise un autre terme, vous pouvez renommer le conteneur ici. |
 | événement | **[!UICONTROL Événement]** | Le conteneur [!UICONTROL Événement] définit des événements individuels dans un jeu de données. Si votre organisation utilise un autre terme (par exemple, « Hits » ou « Pages vues »), vous pouvez renommer le conteneur ici. |
-| account | {type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Account &#x200B;]** | Le conteneur [!UICONTROL Compte] inclut toutes les sessions et événements des comptes au cours de la période indiquée. Si votre organisation utilise un autre terme, vous pouvez renommer le conteneur ici. |
+| account | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Compte &#x200B;]** | Le conteneur [!UICONTROL Compte] inclut toutes les sessions et événements des comptes au cours de la période indiquée. Si votre organisation utilise un autre terme, vous pouvez renommer le conteneur ici. |
 
 Pour renommer des conteneurs système :
 
-1. Sélectionnez ![Modifier](/help/assets/icons/Edit.svg) pour modifier le **[!UICONTROL Nom d’affichage]** du conteneur.
+1. Select ![Modifier](/help/assets/icons/Edit.svg) pour modifier le **[!UICONTROL Nom d’affichage]** du conteneur.
 1. Définissez un nouveau nom pour le conteneur.
 1. Sélectionnez **[!UICONTROL Enregistrer]**.
 
 
 ### Conteneurs personnalisés
 
-Vous ajoutez des conteneurs personnalisés à votre vue de données afin de pouvoir les utiliser pour l’analyse des [sous-événements](/help/components/segments/sub-event.md). Les conteneurs personnalisés peuvent être définis à partir des éléments suivants :
+Vous ajoutez des conteneurs personnalisés à votre vue de données afin de pouvoir les utiliser pour l’[analyse de sous-événements](/help/components/segments/sub-event.md). Les conteneurs personnalisés peuvent être définis à partir des éléments suivants :
 
 * objets ou tableaux disponibles dans les jeux de données qui font partie de la connexion. Par exemple, **[!UICONTROL productListItems]**, **[!UICONTROL content_assets]** ou **[!UICONTROL placeContext.activePOIs]**.
-* les champs dérivés qui renvoient un tableau par l’utilisation de la fonction [Split](/help/data-views/derived-fields/derived-fields.md#split).
+* champs dérivés qui renvoient un tableau par l’utilisation de la fonction [Split](/help/data-views/derived-fields/derived-fields.md#split).
 * Composants de vue de données configurés pour renvoyer un tableau à l’aide des paramètres de composant [Sous-chaîne](/help/data-views/component-settings/substring.md) avec l’option [Délimiteur](/help/data-views/component-settings/substring.md#delimiter).
 
 Pour ajouter un conteneur personnalisé :
 
-1. Sélectionnez **[!UICONTROL Ajouter un conteneur personnalisé]**.
+1. Select **[!UICONTROL Ajouter un conteneur personnalisé]**.
 1. Dans la boîte de dialogue **[!UICONTROL Ajouter un conteneur]** :
-   1. Sélectionnez un conteneur dans le menu déroulant **[!UICONTROL Conteneur]**. Par exemple : **[!UICONTROL productListItems.productCategories]**. Une fois la sélection effectuée, les valeurs mises à jour pour **[!UICONTROL Chemin du schéma]** et **[!UICONTROL Type de schéma]** s’affichent.
+   1. Select un conteneur à partir du menu déroulant **[!UICONTROL Conteneur]**. Par exemple : **[!UICONTROL productListItems.productCategories]**. Une fois la sélection effectuée, les valeurs mises à jour pour **[!UICONTROL Chemin du schéma]** et **[!UICONTROL Type de schéma]** s’affichent.
 
-   1. Saisissez un **[!UICONTROL Nom d’affichage]** pour le conteneur. Par exemple : `Product Categories`.
+   1. Saisissez un **[!UICONTROL nom d&#39;affichage]** pour le conteneur. Par exemple : `Product Categories`.
    1. Sélectionnez **[!UICONTROL Enregistrer]**.
 
 Pour modifier un conteneur personnalisé :
 
-1. Sélectionnez ![Plus](/help/assets/icons/More.svg) pour le conteneur personnalisé dans la colonne **[!UICONTROL Nom d’affichage]**.
+1. Select ![Plus](/help/assets/icons/More.svg) pour le conteneur personnalisé dans la colonne **[!UICONTROL Nom d’affichage]**.
 1. Sélectionnez ![Modifier](/help/assets/icons/Edit.svg) **[!UICONTROL Modifier]** dans le menu contextuel.
 1. Dans la boîte de dialogue **[!UICONTROL Modifier le conteneur]** :
-   1. Modifiez **[!UICONTROL Conteneur]** ou **[!UICONTROL Nom d’affichage]** ou les deux.
+   1. Modifiez le **[!UICONTROL Conteneur]** ou le **[!UICONTROL Nom d&#39;affichage]**, ou les deux.
    1. Sélectionnez **[!UICONTROL Enregistrer]**.
 
 Pour supprimer un conteneur personnalisé :
 
-1. Sélectionnez ![Plus](/help/assets/icons/More.svg) pour le conteneur personnalisé dans la colonne Nom d’affichage .
-1. Sélectionnez ![Supprimer](/help/assets/icons/Delete.svg) **[!UICONTROL Supprimer]** dans le menu contextuel.
+1. Select ![Plus](/help/assets/icons/More.svg) pour le conteneur personnalisé dans la colonne Nom d’affichage.
+1. Select ![Supprimer](/help/assets/icons/Delete.svg) **[!UICONTROL Supprimer]** du menu contextuel.
 
    >[!NOTE]
    >
@@ -224,9 +224,9 @@ Pour supprimer un conteneur personnalisé :
 
 Pour modifier la liste des conteneurs personnalisés :
 
-1. Sélectionnez ![ColumnSetting](/help/assets/icons/ColumnSetting.svg).
+1. Select ![ColumnSetting](/help/assets/icons/ColumnSetting.svg).
 1. Dans **[!UICONTROL Personnaliser le tableau]** :
-   1. Sélectionnez les colonnes à afficher.
+   1. Select les colonnes à afficher.
    1. Sélectionnez **[!UICONTROL Enregistrer]**.
 
 
@@ -242,11 +242,11 @@ Vous pouvez ensuite définir les composants d’une vue de données et créer ai
 
    ![Onglet Composants](assets/dataview-components.png)
 
-   Vous pouvez voir la [!UICONTROL connexion] en haut à gauche qui contient les jeux de données et ses [!UICONTROL champs de schéma] en dessous.  Toutes les vues de données incluent des composants standard tels que les événements, les personnes, les mesures de session et les dimensions temporelles.<ul><li>Lorsque vous définissez [conteneurs personnalisés](#containers-1), les mesures sont automatiquement ajoutées sous la forme ![ShowAllLayer](/help/assets/icons/ShowAllLayer.svg) **[!UICONTROL _nom de conteneur personnalisé&#x200B;_Occurrences]**.</li><li>Le système applique par défaut le filtre **[!UICONTROL n’est pas obsolète]** afin que seuls les champs de schéma non obsolètes apparaissent.</li></ul>
+   Vous pouvez voir la [!UICONTROL connexion] en haut à gauche qui contient les jeux de données et ses [!UICONTROL champs de schéma] en dessous.  Toutes les vues de données incluent des composants standard tels que les événements, les personnes, les mesures de session et les dimensions temporelles.<ul><li>Lorsque vous définissez [conteneurs personnalisés](#containers-1), les mesures sont automatiquement ajoutées en tant que ![AfficherTouteCouche](/help/assets/icons/ShowAllLayer.svg) **[!UICONTROL _nom du conteneur personnalisé&#x200B;_occurrences]**.</li><li>Par défaut, le système applique le filtre **[!UICONTROL n’est pas obsolète]**. Ainsi, seuls les champs de schéma non obsolètes apparaissent.</li></ul>
 
-1. Recherchez un champ de schéma à l’aide de l’![icône Rechercher](/help/assets/icons/Search.svg) **[!UICONTROL Rechercher des champs de schéma]**, ou bien recherchez un champ en accédant à l’une des collections de jeux de données, comme ![Dossier](/help/assets/icons/Folder.svg) **[!UICONTROL Jeux de données d’événement]** ou ![Dossier](/help/assets/icons/Folder.svg) **[!UICONTROL Jeux de données de recherche]**. Pour les jeux de données d’événement, des collections distinctes pour ![Dossier](/help/assets/icons/Folder.svg) **[!UICONTROL Champs XDM]** et ![Dossier](/help/assets/icons/Folder.svg) **[!UICONTROL Champs ad hoc et relationnels]** sont disponibles.<br/>Vous pouvez également créer un champ dérivé à l’aide de ![Icône de données](/help/assets/icons/Data.svg)Créer un champ dérivé&#x200B;**&#x200B;**. Voir [Champs dérivés](./derived-fields/derived-fields.md) pour plus d’informations.
+1. Recherchez un champ de schéma à l’aide de l’![icône Rechercher](/help/assets/icons/Search.svg) **[!UICONTROL Rechercher des champs de schéma]**, ou bien recherchez un champ en accédant à l’une des collections de jeux de données, comme ![Dossier](/help/assets/icons/Folder.svg) **[!UICONTROL Jeux de données d’événement]** ou ![Dossier](/help/assets/icons/Folder.svg) **[!UICONTROL Jeux de données de recherche]**. Pour les jeux de données d’événement, des collections distinctes pour les ![champs XDM du dossier](/help/assets/icons/Folder.svg) **3&rbrace; et le ![dossier](/help/assets/icons/Folder.svg)**&#x200B;[!UICONTROL &#x200B; champs ad hoc et relationnels &#x200B;]**sont disponibles.<br/>Vous pouvez également créer un champ dérivé à l’aide de l’![icône Données](/help/assets/icons/Data.svg)**&#x200B; Créer un champ dérivé&#x200B;**.** Voir [Champs dérivés](./derived-fields/derived-fields.md) pour plus d’informations.
 
-1. Une fois que vous avez trouvé votre champ de schéma spécifique ou défini votre champ dérivé, faites glisser ce champ, par exemple ![Icône de gestion](/help/assets/icons/DragHandle.svg) **[!UICONTROL Nom de page]**, du rail de gauche vers la section **[!UICONTROL Mesures]** ou **[!UICONTROL Dimensions]** sous **[!UICONTROL Composants inclus]**.
+1. Une fois que vous avez trouvé votre champ de schéma spécifique ou défini votre champ dérivé, faites glisser ce champ, tel que ![Icône de poignée](/help/assets/icons/DragHandle.svg) **[!UICONTROL Nom de page]**, du rail de gauche vers la section **[!UICONTROL Mesures]** ou **[!UICONTROL Dimensions]** sous **[!UICONTROL Composants inclus]**.
 Vous pouvez faire glisser plusieurs fois le même champ de schéma vers les sections des dimensions ou des mesures et configurer la même dimension ou mesure de différentes manières. Par exemple, dans le champ pageName , créez des dimensions `Product Pages` et `Error pages` à l’aide de différents [paramètres de composant](component-settings/overview.md) sur la droite.
 Si vous faites glisser un dossier de champ de schéma depuis le rail de gauche, les champs du dossier sont automatiquement classés dans la section appropriée. Les champs de chaîne se retrouvent dans la section [!UICONTROL Dimensions] et les types de schémas numériques se retrouvent dans la section [!UICONTROL Mesures]. Vous pouvez également cliquer sur **[!UICONTROL Ajouter tout]** et tous les champs de schéma sont ajoutés à leur section respective.
 
@@ -269,7 +269,7 @@ Si vous faites glisser un dossier de champ de schéma depuis le rail de gauche, 
 
 ### Dupliquer des mesures ou des dimensions
 
-La duplication des mesures ou des dimensions ainsi que la modification ultérieure des paramètres spécifiques est un moyen efficace de créer plusieurs mesures ou dimensions à partir d’un seul champ de schéma. Sélectionnez le paramètre [!UICONTROL Dupliquer] sous le nom de la mesure ou de la dimension en haut à droite. Ensuite, modifiez la nouvelle mesure ou dimension et enregistrez-la sous un nom plus explicite.
+La duplication des mesures ou des dimensions ainsi que la modification ultérieure des paramètres spécifiques est un moyen efficace de créer plusieurs mesures ou dimensions à partir d’un seul champ de schéma. Select du paramètre [!UICONTROL Dupliquer] sous le nom de la mesure ou de la dimension en haut à droite. Ensuite, modifiez la nouvelle mesure ou dimension et enregistrez-la sous un nom plus explicite.
 
 ### Filtrer les champs de schéma ou les jeux de données
 
@@ -279,7 +279,7 @@ Vous pouvez filtrer ![icône Filtrer](/help/assets/icons/Filter.svg) les champs 
 
 >[!TIP]
 >
->Si les composants ne se chargent pas correctement dans votre vue de données et qu’un message d’erreur s’affiche, reportez-vous à la section [Manque d’autorisations](../troubleshooting/lack-of-permissions.md) pour une résolution.
+>Si les composants ne se chargent pas correctement dans votre vue de données et qu’un message d’erreur s’affiche, reportez-vous à la section [Absence d’autorisations](../troubleshooting/lack-of-permissions.md) pour une résolution.
 
 
 ### Composants inclus {#included-components}
@@ -329,7 +329,7 @@ Vous pouvez filtrer ![icône Filtrer](/help/assets/icons/Filter.svg) les champs 
 >additional-url="https://experienceleague.adobe.com/fr/docs/experience-platform/data-governance/labels/overview" text="Vue d’ensemble des libellés d’utilisation des données"
 
 
-La section **[!UICONTROL Composants inclus]** contient la liste des **[!UICONTROL Mesures]** et **[!UICONTROL Dimensions]** que vous configurez pour la vue de données.
+La section **[!UICONTROL Composants inclus]** contient la liste des **[!UICONTROL mesures]** et **[!UICONTROL dimensions]** que vous configurez pour la vue de données.
 
 * Pour rechercher des composants, utilisez ![Rechercher](/help/assets/icons/Search.svg) **[!UICONTROL _Rechercher des composants_]**.
 * Pour filtrer les composants inclus répertoriés, sélectionnez ![Filtrer &#x200B;](/help/assets/icons/Filter.svg).
@@ -340,8 +340,8 @@ La section **[!UICONTROL Composants inclus]** contient la liste des **[!UICONTRO
 
   * **[!UICONTROL Type de données]** - Vous pouvez sélectionner un ou plusieurs des types de données suivants : [!UICONTROL Chaîne], [!UICONTROL Entier], [!UICONTROL Court], [!UICONTROL Booléen], [!UICONTROL Double], [!UICONTROL Octet], [!UICONTROL Long], [!UICONTROL Date] ou [!UICONTROL Date-heure].
   * **[!UICONTROL Jeux de données]** - Sélectionnez un ou plusieurs jeux de données.
-  * **[!UICONTROL Gouvernance des données]** : sélectionnez un ou plusieurs libellés parmi les sous-catégories [!UICONTROL Libellés personnalisés], [!UICONTROL Libellés de contrat], [!UICONTROL Libellés d’identité], [!UICONTROL Libellés de sensibilité], [!UICONTROL Écosystème de partenaires] ou [!UICONTROL Politiques].
-  * **[!UICONTROL Autre]** - Sélectionnez une ou plusieurs des options suivantes :
+  * **[!UICONTROL Gouvernance des données]** : Select un ou plusieurs libellés des [!UICONTROL libellés personnalisés], [!UICONTROL libellés de contrat], [!UICONTROL libellés d’identité], [!UICONTROL libellés de sensibilité], [!UICONTROL sous-catégories de l’écosystème partenaire] ou [!UICONTROL sous-catégories des politiques].
+  * **[!UICONTROL Autre]** - Select une ou plusieurs des options suivantes :
 
     * [!UICONTROL Contient des données]
 
@@ -351,7 +351,7 @@ La section **[!UICONTROL Composants inclus]** contient la liste des **[!UICONTRO
 
     * [!UICONTROL Description manquante]
 
-      Utilisez cette option pour afficher uniquement les composants qui n’ont pas encore de description, comme avant la génération [&#x200B; descriptions &#x200B;](/help/data-views/component-settings/overview.md) pour plusieurs composants en même temps.
+      Utilisez cette option pour afficher uniquement les composants qui n’ont pas encore de description, comme avant de [générer des descriptions](/help/data-views/component-settings/overview.md) pour plusieurs composants en même temps.
 
   Sélectionnez **[!UICONTROL Appliquer]** pour appliquer les filtres.
 
@@ -363,7 +363,7 @@ La section **[!UICONTROL Composants inclus]** contient la liste des **[!UICONTRO
 
    ![Paramètres de la vue de données](assets/dataview-settings.png)
 
-1. Configurez les segments à appliquer à l’ensemble de votre vue de données. Voir [Paramètres (segments)](#settings-filters) ci-dessous.
+1. Configurez les segments à appliquer à l’ensemble de votre vue de données. Voir [Paramètres (segments)](#segment-settings) ci-dessous.
 1. Configurez les mesures et le délai d’expiration de la session. Voir [Paramètres de session](#session-settings) ci-dessous.
 
 1. Sélectionnez **[!UICONTROL Enregistrer et continuer]** pour continuer à configurer votre vue de données nouvelle ou existante. Sélectionnez **[!UICONTROL Enregistrer]** pour enregistrer la configuration de votre vue de données existante.
@@ -371,6 +371,8 @@ La section **[!UICONTROL Composants inclus]** contient la liste des **[!UICONTRO
 ### Paramètres (segments) {#segment-settings}
 
 Vous pouvez ajouter des segments qui sʼappliquent à lʼensemble de votre vue de données. Ce segment sera appliqué à tout rapport exécuté dans Espace de travail. Faites glisser un segment des composants du rail de gauche vers le champ **[!UICONTROL Ajouter des filtres]**.
+
+Par exemple, si vous collectez des données par le biais d’Edge Network avec la [détection des robots de flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection) activée, chaque événement inclut un score de robots compris entre `0` et `1` dans le champ `botDetection.score`. Ajoutez ce champ à votre vue de données en tant que mesure, puis créez un segment qui exclut les événements où cette mesure est supérieure ou égale à un seuil que vous choisissez. Ajoutez ce segment ici pour exclure le trafic de robots de chaque rapport qui utilise cette vue de données.
 
 ### Paramètres de session
 
