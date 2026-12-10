@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '2563'
 ht-degree: 5%
@@ -51,9 +51,9 @@ Cet article décrit les étapes de mise en œuvre requises.
 
 ## Schéma et jeux de données
 
-Configurez des jeux de données pour les principaux événements de conversation : invite, réponse, retour d’informations. Les jeux de données d’invite, de réponse et de commentaires doivent étendre le schéma de base d’événement d’expérience XDM avec le [groupe de champs Événement de conversation](#conversation-event-field-group) et peuvent éventuellement inclure le [groupe de champs Informations agences](#agentic-information-field-group) et d’autres [groupes de champs supplémentaires](#additional-field-groups).
+Configurez des jeux de données pour les principaux événements de conversation : invite, réponse, retour d’informations. Les jeux de données d’invite, de réponse et de commentaires doivent étendre le schéma de base Événement d’expérience XDM avec le [groupe de champs Événement de conversation](#conversation-event-field-group) et peuvent éventuellement inclure le [groupe de champs Informations agentiques](#agentic-information-field-group) et d’autres [groupes de champs supplémentaires](#additional-field-groups).
 
-Vous pouvez définir des jeux de données distincts pour les invites, les réponses et les commentaires ou combiner les données dans des jeux de données. Par exemple, utilisez un jeu de données pour les invites et les réponses et un autre pour les commentaires. Vous pouvez également utiliser un jeu de données distinct pour chaque type d’événement de conversation, comme illustré dans la section [Fonctionnement](/help/conversation-insights/overview.md#how-it-works).
+Vous pouvez définir des jeux de données distincts pour les invites, les réponses et les commentaires ou combiner les données dans des jeux de données. Par exemple, utilisez un jeu de données pour les invites et les réponses et un autre pour les commentaires. Ou utilisez un jeu de données distinct pour chaque type d’événement de conversation, comme illustré dans la section [Fonctionnement](/help/conversation-insights/overview.md#how-it-works).
 
 À titre d’illustration, utilisez :
 
@@ -72,12 +72,12 @@ Vous pouvez définir des jeux de données distincts pour les invites, les répon
 >Utilisez le même schéma sous-jacent pour les jeux de données.
 >
 
-La disposition des jeux de données et la diffusion des événements de conversation dans ces jeux de données sont des préoccupations distinctes. Envoyez chaque événement de conversation dès que les données sont disponibles afin de garantir la stabilité des identifiants de conversation et de tournage. Des identifiants stables facilitent une corrélation appropriée par le [service Conversation Blender](#data-blending) entre les jeux de données.
+La disposition des jeux de données et la diffusion des événements de conversation dans ces jeux de données sont des préoccupations distinctes. Envoyez chaque événement de conversation dès que les données sont disponibles afin de garantir la stabilité des identifiants de conversation et de tournage. Des identifiants stables facilitent une corrélation correcte par le [service Conversation Blender](#data-blending) entre les jeux de données.
 
 
 ### Groupe de champs Événement de conversation
 
-Le groupe de champs **[!UICONTROL Événement de conversation]** est un groupe de champs obligatoire qui utilise l’objet `conversation`.
+Le groupe de champs **[!UICONTROL Événement de conversation]** est un groupe de champs obligatoire et utilise l’objet `conversation`.
 
 L’objet de conversation capture les données pour :
 
@@ -85,7 +85,7 @@ L’objet de conversation capture les données pour :
 
 Un `conversationID` unique identifie une conversation. Par exemple : `conversationID = "conv-001"`. Le `conversationID` permet de regrouper tous les événements de rotation associés dans la même expérience de conversation.
 
-Le schéma prend également en charge `conversationName`. Nom lisible par l’utilisateur qui décrit le contexte global de la conversation, tel que : `France Geography Q&A`. Le nom de la conversation est généré automatiquement, mais vous pouvez le mettre à jour. Le nom de la conversation est également renseigné pour `signals[].name`. Adobe renseigne le `conversationName` avec la même valeur que le signal `signals[].name` = « title ». Vous pouvez définir la `conversation.conversationName` sur n’importe quel jeu de données que vous renseignez et remplacer la valeur fournie par Adobe.
+Le schéma prend également en charge `conversationName`. Nom lisible par l’utilisateur qui décrit le contexte global de la conversation, tel que : `France Geography Q&A`. Le nom de la conversation est généré automatiquement, mais vous pouvez le mettre à jour. Le nom de la conversation est également renseigné sur `signals[].name`. Adobe renseigne `conversationName` avec la même valeur que le signal `signals[].name` = « title ». Vous pouvez définir `conversation.conversationName` sur n’importe quel jeu de données que vous renseignez et remplacer la valeur fournie par Adobe.
 
 #### Tourner
 
@@ -96,7 +96,7 @@ Un virage est un cycle d’interaction au sein d’une conversation.
 `conversationID = "conv-001"`
 `turnID = "turn-001"`
 
-Les mêmes `conversationID` et `turnID` sont utilisés pour corréler l’invite, la réponse et le retour d’informations associés à ce virage. Cette corrélation fonctionne entre les enregistrements diffusés séparément ou qui se retrouvent dans différents jeux de données. Un `turnId` ne doit être unique que dans la même conversation, mais peut être réutilisé dans plusieurs conversations. Par exemple, vous pouvez avoir les deux `turn-001` comme `turnID` dans les conversations avec `conversationID` `conv-001` et `conv-002`.
+Les mêmes `conversationID` et `turnID` sont utilisés pour corréler l’invite, la réponse et le retour associés à ce tour. Cette corrélation fonctionne entre les enregistrements diffusés séparément ou qui se retrouvent dans différents jeux de données. Un `turnId` ne doit être unique que dans la même conversation, mais peut être réutilisé dans plusieurs conversations. Par exemple, vous pouvez avoir `turn-001` comme `turnID` dans les conversations avec `conversationID` `conv-001` et `conv-002`.
 
 
 #### Invite
@@ -151,7 +151,7 @@ Les types de sources documentés sont les suivants :
 
 Le retour d’informations est l’évaluation ou la réaction explicite de l’utilisateur ou de l’utilisatrice à l’interaction.
 
-La structure de rétroaction comprend : `conversation.feedback`.
+La structure des commentaires comprend : `conversation.feedback`.
 
 Exemples :
 
@@ -164,12 +164,12 @@ La plage de notes documentée va de `-1.0` à `1.0`.
 
 Un événement de retour peut être représenté en tant qu’événement de retour uniquement à l’aide de : `eventType = "conversation.feedback"`.
 
-Lorsque la rétroaction s&#39;applique à un virage particulier, conservez les `conversationID` et `turnID` appropriés afin que le mélangeur de conversation puisse associer la rétroaction à l&#39;interaction pertinente.
+Lorsque le retour d’informations s’applique à un tour particulier, conservez les `conversationID` et `turnID` appropriés afin que le mélangeur de conversations puisse associer le retour d’informations à l’interaction appropriée.
 
 
 #### Signal
 
-Un signal est une observation analytique structurée du contenu de la conversation. Le [service d’extraction de signal](#signal-extraction) fournit des signaux prêts à l’emploi. Aucune action n’est requise pour fournir des signaux, mais vous pouvez ajouter des signaux dans le cadre de l’intégration.
+Un signal est une observation analytique structurée du contenu de la conversation. Le service [Extraction de signaux](#signal-extraction) fournit des signaux prêts à l&#39;emploi. Aucune action n’est requise pour fournir des signaux, mais vous pouvez ajouter des signaux dans le cadre de l’intégration.
 
 Un signal possède les champs suivants.
 
@@ -189,7 +189,7 @@ Un signal possède les champs suivants.
 
 Le service d&#39;extraction de signaux renseigne l&#39;objet `signals` pour le jeu de données de signaux.
 
-Le conteneur de `signals[].attributes.{subjects,intents,tones,sentiment}` précédent est obsolète.
+Le précédent conteneur `signals[].attributes.{subjects,intents,tones,sentiment}` est obsolète.
 
 #### Type de source
 
@@ -243,7 +243,7 @@ Consultez ci-dessous les détails complets d’un objet de conversation.
 | `feedback.raw[]` | tableau | Voir objet brut ci-dessous | Données brutes des commentaires . |
 | `feedback.raw[].text` | string | `"Great help"` | Texte du retour d’informations. |
 | `feedback.raw[].purpose` | string | `"free-form text"` | Objectif du segment de commentaires. Les autres options peuvent inclure des captures d’écran, des médias, etc. |
-| `feedback.rating.score` | number | `1` | Score numérique de `-1.0` à `1.0`. |
+| `feedback.rating.score` | number | `1` | Score d&#39;évaluation numérique de `-1.0` à `1.0`. |
 | `feedback.rating.classification` | string | `"Thumbs Up"` | Classification de l’évaluation. |
 | `feedback.rating.reasons[]` | tableau | `["Accurate", "Quick response"]` | Tableau des raisons de l’évaluation. |
 | `signals[]` | tableau | Voir l’objet de signal ci-dessous | Signaux dérivés basés sur cet événement et la conversation à ce jour. Chaque entrée est un signal nommé unique avec sa propre portée. |
@@ -259,12 +259,12 @@ Consultez ci-dessous les détails complets d’un objet de conversation.
 | `signals[].attributes.tones.values[]` | tableau | `["thrilled", "contemplative"]` | **Obsolète.** Tons dérivés de l’entrée étendue. |
 | `signals[].attributes.sentiment` | objet | Voir le sentiment ci-dessous | **Obsolète.** Conteneur de sentiment. |
 | `signals[].attributes.sentiment.value` | number | `0.71` | **Obsolète.** Score de `-1` (négatif) à `1` (positif) indiquant un sentiment. |
-| `signals[].name` | string | `"sentiment"` | **Nouveau** (remplace le conteneur `attributes` obsolète). Identifiant de ce signal, par exemple « sujets », « intentions », « tons », « sentiment » ou tout nom défini par le producteur. Les producteurs peuvent ajouter de nouveaux types de signaux sans modifier le schéma. |
+| `signals[].name` | string | `"sentiment"` | **Nouveau** (remplace le conteneur obsolète `attributes`). Identifiant de ce signal, par exemple « sujets », « intentions », « tons », « sentiment » ou tout nom défini par le producteur. Les producteurs peuvent ajouter de nouveaux types de signaux sans modifier le schéma. |
 | `signals[].type` | string | `"number"` | **Nouveau.** Type de données des valeurs de ce signal (`string`, `number` ou `boolean`). Indique aux consommateurs quel champ de valeur saisi est renseigné sur chaque entrée de `values[]`. |
 | `signals[].values[]` | tableau | Voir l’objet de valeurs ci-dessous | Une ou plusieurs valeurs pour ce signal. |
-| `signals[].values[].stringValue` | string | `"curious"` | Renseigné lorsque la `type` est une chaîne. Valeur catégorielle telle qu’une intention, un ton ou une expression/expression extraite(e) |
-| `signals[].values[].numberValue` | number | `0.71` | Renseigné lorsque le `type` est un nombre. Par exemple, un score de sentiment de `-1` à `1`, ou une intensité/ |
-| `signals[].values[].booleanValue` | booléen | `true` | Renseigné lorsque la `type` est booléenne. Un indicateur `true`/`false` |
+| `signals[].values[].stringValue` | string | `"curious"` | Renseigné lorsque `type` est une chaîne. Valeur catégorielle telle qu’une intention, un ton ou une expression/expression extraite(e) |
+| `signals[].values[].numberValue` | number | `0.71` | Renseigné lorsque `type` est un nombre. Par exemple, un score de sentiment de `-1` à `1`, ou une intensité/ |
+| `signals[].values[].booleanValue` | booléen | `true` | Renseigné lorsque `type` est booléen. Indicateur `true` / `false` |
 | `signals[].values[].confidence` | number | `0.9` | **Nouveau.** Confiance que le producteur attribue à cette valeur, de `0` à `1`. |
 | `signals[].values[].qualifiers[]` | tableau | `["important", "urgent"]` | Descripteurs supplémentaires pour cette valeur, similaires aux mots-clés, mais plus significatifs/ |
 | `signals[].values[].metadata[]` | tableau | Voir les paramètres ci-dessous | **Nouveau.** Métadonnées définies par le producteur pour cette valeur sous la forme de paires clé/valeur, par exemple contexte à propos du ML/agent qui a généré le signal/ |
@@ -275,7 +275,7 @@ Consultez ci-dessous les détails complets d’un objet de conversation.
 
 ### Groupe de champs Informations sur l’agence
 
-Le groupe de champs **[!UICONTROL Informations agentiques]** est un groupe de champs facultatif qui utilise l’objet `agenticExperience`. Utilisez ce groupe de champs si vous souhaitez effectuer le suivi des informations sur les agences.
+Le groupe de champs **[!UICONTROL Informations agentiques]** est un groupe de champs facultatif et utilise l’objet `agenticExperience`. Utilisez ce groupe de champs si vous souhaitez effectuer le suivi des informations sur les agences.
 
 +++ Détails
 
@@ -287,28 +287,28 @@ Le groupe de champs **[!UICONTROL Informations agentiques]** est un groupe de ch
 | `environment` | string | `"prod"` | Environnement d’origine de cet événement (développement, évaluation, production) |
 | `mode` | string | `"release"` | Mode dans lequel se trouve l’agent (test, aperçu, version finale) |
 | `agents[]` | tableau | Voir l’objet agent ci-dessous | Tableau des agents utilisés |
-| `agents[].agentID` | string | `"agent-001"` | **Nouveau.** Identifiant unique de l’agent, référencé par le `skills[].agentID` ci-dessous |
+| `agents[].agentID` | string | `"agent-001"` | **Nouveau.** Identifiant unique de l&#39;agent, référencé par `skills[].agentID` ci-dessous |
 | `agents[].name` | string | `"Chatbot Assistant"` | Nom de l’agent |
 | `agents[].version` | string | `"2.1.3"` | Version de l’agent |
 | `agents[].score` | number | `0.92` | Score de confiance de l’agent dans ses valeurs renvoyées |
-| `agents[].skills[]` | tableau | Voir objet de compétence ci-dessous | **Obsolète**. Utilisez plutôt le tableau de `skills[]` de niveau supérieur ci-dessous, qui possède la liste complète ordonnée des appels de compétences et lie chacun à son agent via `agentID` |
+| `agents[].skills[]` | tableau | Voir objet de compétence ci-dessous | **Obsolète**. Utilisez plutôt le tableau `skills[]` de niveau supérieur ci-dessous, qui possède la liste complète et ordonnée d’appels de compétences et lie chacun à son agent via `agentID` |
 | `agents[].skills[].name` | string | `"Intent Recognition"` | Nom de la compétence (tableau obsolète) |
 | `agents[].skills[].version` | string | `"1.0.0"` | Version de la compétence (tableau obsolète) |
 | `agents[].skills[].score` | number | `0.95` | Score de confiance des compétences (0-1) (tableau obsolète) |
 | `agents[].skills[].parameters[]` | tableau | Voir les paramètres ci-dessous | Paramètres envoyés à la compétence (paires clé-valeur) (tableau obsolète) |
 | `agents[].skills[].parameters[].key` | string | `"language"` | Clé paramètre |
 | `agents[].skills[].parameters[].value` | string | `"en-US"` | Valeur du paramètre |
-| `skills[]` | tableau | Voir l’objet d’appel de compétence ci-dessous | **Nouveau, expérimental.** Liste complète et ordonnée des appels de compétences pour cette expérience, pour tous les agents. Remplace le tableau de `agents[].skills[]` par agent obsolète |
+| `skills[]` | tableau | Voir l’objet d’appel de compétence ci-dessous | **Nouveau, expérimental.** Liste complète et ordonnée des appels de compétences pour cette expérience, pour tous les agents. Remplace le tableau par agent `agents[].skills[]` obsolète |
 | `skills[].skillID` | string | `"skill-intent-recognition"` | Identifiant de la définition de compétence appelée |
 | `skills[].skillInvocationID` | string | `"inv-9f2a-001"` | Identifiant unique de cet appel de compétence individuel, cohérent même avec les rediffusions. Clé de déduplication lors de la fusion de tableaux de compétences en aval |
 | `skills[].name` | string | `"Intent Recognition"` | Nom de la compétence appelée |
 | `skills[].version` | string | `"1.0.0"` | Version de la compétence appelée |
-| `skills[].agentID` | string | `"agent-001"` | Identifiant de l’agent qui a invoqué cette compétence, en corrélation avec `agents[].agentID`. Regroupement des consommateurs clés utilisés pour classer les compétences au sein d’un agent, puisque les sous-agents s’exécutent en parallèle |
+| `skills[].agentID` | string | `"agent-001"` | Identifiant de l&#39;agent qui a invoqué cette compétence, en corrélation avec `agents[].agentID`. Regroupement des consommateurs clés utilisés pour classer les compétences au sein d’un agent, puisque les sous-agents s’exécutent en parallèle |
 | `skills[].invocationSource` | string | `"main"` | Appelée par la boucle agentic principale (`main`) ou par un sous-agent (`subagent`) |
 | `skills[].score` | number | `0.95` | Score résultant de la mise en correspondance de la compétence |
 | `skills[].failed` | booléen | `false` | Indicateur signalant l’échec de l’exécution de la compétence |
-| `skills[].errorReason` | string | `"timeout"` | Motif de l’échec de la compétence, lorsque `failed` est vrai |
-| `skills[].sequenceNumber` | entier | `1` | Augmentation monotone de l’index de cet appel de compétence dans une seule exécution d’agent. Cet index n’est pas global car les sous-agents s’exécutent en parallèle. Les consommateurs commandent par `agentID`, puis par `sequenceNumber`, puis `timestamp` comme brise-égalité. Facultatif |
+| `skills[].errorReason` | string | `"timeout"` | Raison de l’échec de la compétence, lorsque `failed` est vrai |
+| `skills[].sequenceNumber` | entier | `1` | Augmentation monotone de l’index de cet appel de compétence dans une seule exécution d’agent. Cet index n’est pas global car les sous-agents s’exécutent en parallèle. Les clients classent par `agentID`, puis `sequenceNumber`, puis `timestamp` en tant que rupture. Facultatif |
 | `skills[].timestamp` | chaîne (date-heure) | `"2026-09-11T00:03:15Z"` | Heure à laquelle la compétence a été invoquée, ISO 8601 UTC. Clé de classement utilisée après `sequenceNumber`. Les producteurs doivent toujours remplir ce champ |
 | `skills[].skillSource` | string | `"inline"` | Comment la définition de compétence a été diffusée au moment de l’exécution : `inline` (chargée en ligne dans le contexte) ou `deferred` (chargée à la demande) |
 | `skills[].executionContext` | string | `"inline"` | Où la compétence s’exécute par rapport à l’agent appelant : `inline` ou `forked` (s’exécute dans un contexte de sous-agent dupliqué) |
@@ -324,8 +324,8 @@ Pour implémenter des événements qui propagent le groupe de champs Information
 * Configuration de l’agent
 
   * Chaque agent possède une combinaison unique d’agentID, de nom et de version.
-  * Les scores des agents sont normalisés entre `0.0` et `1.0`.
-  * Utilisez l’`agentID` pour référencer les agents par appel de compétence.
+  * Les scores de l&#39;agent sont normalisés entre `0.0` et `1.0`.
+  * Utilisez `agentID` pour référencer les agents par appel de compétence.
 
 * Appels de compétences
 
@@ -333,7 +333,7 @@ Pour implémenter des événements qui propagent le groupe de champs Information
   * Renseignez skillInvocationID afin que la fusion en aval puisse supprimer les événements rediffusés en double.
   * Commander correctement les consommateurs. Regroupez par `agentID`, puis triez par `sequenceNumber`, en revenant à `timestamp`. Un ordre est nécessaire, car les sous-agents peuvent s’exécuter en parallèle
   * Utilisez `invocationSource` et `executionContext` pour distinguer les compétences principales des compétences de sous-agent et l’exécution en ligne des exécutions dupliquées.
-  * Évitez d’utiliser le tableau de `agents[].skills[]` obsolète. Si vous avez utilisé le tableau dans le passé, traitez-le comme un objet en lecture seule.
+  * Évitez d’utiliser le tableau `agents[].skills[]` obsolète. Si vous avez utilisé le tableau dans le passé, traitez-le comme un objet en lecture seule.
 
 * Paramètres de compétence
 
@@ -443,7 +443,7 @@ Pour implémenter des événements qui propagent le groupe de champs Information
 Vous pouvez ajouter des groupes de champs facultatifs au schéma que vous utilisez pour les jeux de données d’invite, de réponse et de commentaires. Par exemple :
 
 * Groupe de champs **Détails web**. Pour capturer les détails de la page web dans laquelle la conversation a été incorporée.
-* Groupe de champs Détails du Commerce **&#x200B;**. Pour capturer les détails du produit recommandé mentionné dans le cadre de la conversation.
+* Groupe de champs **Détails Commerce**. Pour capturer les détails du produit recommandé mentionné dans le cadre de la conversation.
 
 Le client est chargé de produire les événements de conversation source. Adobe effectue l’extraction du signal et le mélange des données. Le client n’a pas besoin de mettre en œuvre les services d’extraction ou de mélange de signaux.
 
@@ -466,7 +466,7 @@ Vous trouverez ci-dessous un exemple d’utilisation du groupe de champs Événe
 
 >[!BEGINTABS]
 
->[!TAB Exemple d’événement de transformation]
+>[!TAB Exemple d&#39;événement de tour]
 
 ```json
 {
@@ -659,7 +659,7 @@ L’application ou le service de l’agent doit conserver des identifiants stabl
 
 * Le même `conversationID` doit être utilisé pour tous les événements appartenant à la même conversation.
 
-* Le même `turnID` doit être utilisé pour l&#39;invite, la réponse et tout retour associé au même tour. Plusieurs événements avec le même `turnID` peuvent exister dans les jeux de données d’invite, de réponse et de commentaires.
+* Le même `turnID` doit être utilisé pour l&#39;invite, la réponse et tout commentaire associé au même tour. Plusieurs événements avec le même `turnID` peuvent exister dans les jeux de données d’invite, de réponse et de commentaires.
 
 L’application ou le service de l’agent génère des identifiants qui restent stables lors des reprises ou de la rediffusion. Cela permet au traitement en aval d’associer correctement les événements et d’éviter les événements en double involontaires.
 
@@ -669,7 +669,7 @@ L&#39;extraction du signal a lieu après la collecte des données. Votre applica
 
 ### Nom du signal
 
-Vous devez définir une valeur pour `signals[].name`. Toute valeur de chaîne est acceptable. Cependant, Adobe renseigne les noms suivants pendant le processus d’extraction du signal. Évitez d&#39;utiliser ces valeurs pour `name` les signaux que vous envoyez, car elles risquent d&#39;être remplacées.
+Vous devez définir une valeur pour `signals[].name`. Toute valeur de chaîne est acceptable. Cependant, Adobe renseigne les noms suivants pendant le processus d’extraction du signal. Évitez d&#39;utiliser ces valeurs pour `name` pour les signaux que vous envoyez, car ces valeurs seront remplacées.
 
 * `intents`
 * `sentiment`
@@ -680,7 +680,7 @@ Vous devez définir une valeur pour `signals[].name`. Toute valeur de chaîne es
 
 ### Portée du signal
 
-Toute valeur de chaîne est acceptable. Cependant, Adobe remplit les portées suivantes pendant le processus d’extraction du signal. Évitez d&#39;utiliser ces valeurs pour `scope` les signaux que vous envoyez, car elles risquent d&#39;être remplacées.
+Toute valeur de chaîne est acceptable. Cependant, Adobe remplit les portées suivantes pendant le processus d’extraction du signal. Évitez d&#39;utiliser ces valeurs pour `scope` pour les signaux que vous envoyez, car ces valeurs seront remplacées.
 
 * `turn`
 * `feedback`
