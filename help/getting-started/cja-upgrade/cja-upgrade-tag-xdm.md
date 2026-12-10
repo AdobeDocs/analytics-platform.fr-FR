@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 95%
+source-wordcount: '1412'
+ht-degree: 90%
 ---
 # Ajouter une logique de collecte de données XDM à votre balise {#upgrade-tag-xdm}
 
@@ -94,9 +94,7 @@ Pour créer un élément de données de nom de page, procédez comme suit :
 
      ![Créer un élément de données à l’aide des informations sur la page](assets/create-dataelement-1.png)
 
-     Vous auriez également pu utiliser la valeur d’une variable de la couche de données, par exemple `pageName` et le type d’élément de données [!UICONTROL Variable JavaScript] pour définir l’élément de données.
-
-     ![Créer un élément de données à l’aide d’une variable JavaScript](assets/create-dataelement-2.png)
+     Si votre site utilise la [couche de données client Adobe](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview), vous auriez pu utiliser une valeur de la couche de données à la place. Installez l’extension Adobe Client Data Layer, puis utilisez son type d’élément de données [État calculé de la couche de données](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) avec un chemin d’accès tel que `page.name`.
 
 1. Sélectionnez **[!UICONTROL Enregistrer]**.
 
