@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '1187'
 ht-degree: 18%
@@ -66,7 +66,7 @@ Pour chaque configuration :
    | Champ | Description |
    |---------|----------|
    | **[!UICONTROL Nom]** | Attribuez un nom à la configuration. |
-   | **[!UICONTROL Sandbox]** | Sélectionnez la sandbox Experience Platform qui contient les jeux de données d’événements d’invites, de réponses et de commentaires que vous souhaitez ajouter à votre connexion. Vous recevez une notification si aucun jeu de données compatible n’est disponible pour le sandbox sélectionné. |
+   | **[!UICONTROL Sandbox]** | Select sandbox Experience Platform qui contient les jeux de données d’événements d’invites, de réponses et de commentaires que vous souhaitez ajouter à votre connexion. Vous recevez une notification si aucun jeu de données compatible n’est disponible pour le sandbox sélectionné. |
 
 1. Dans la section **[!UICONTROL Jeux de données]**, spécifiez les informations suivantes :
 
@@ -74,9 +74,9 @@ Pour chaque configuration :
 
    | Champ | Description |
    |---------|----------|
-   | **[!UICONTROL Invite le jeu de données d’événement]** | Sélectionnez le jeu de données qui contient les données d’événement d’invite. |
-   | **[!UICONTROL Jeu de données d’événement de réponses]** | Sélectionnez le jeu de données contenant les données d’événement de réponse. |
-   | **[!UICONTROL Jeu de données d’événement de retour]** | Sélectionnez le jeu de données contenant les données d’événement de retour. |
+   | **[!UICONTROL Invite le jeu de données d’événement]** | Select jeu de données contenant les données d’événement d’invite. |
+   | **[!UICONTROL Jeu de données d’événement de réponses]** | Select jeu de données contenant les données d’événement de réponse. |
+   | **[!UICONTROL Jeu de données d’événement de retour]** | Select jeu de données contenant les données d’événement de retour. |
 
    Lorsqu’un jeu de données contient à la fois des invites et des réponses, sélectionnez le même jeu de données pour **[!UICONTROL Jeu de données d’événement d’invite]** et **[!UICONTROL Jeu de données d’événement de réponse]**.
 
@@ -85,7 +85,7 @@ Pour chaque configuration :
    * Tous les jeux de données sont disponibles.
    * Vous disposez des autorisations Customer Journey Analytics [pour modifier les connexions](/help/technotes/access-control.md).
 
-1. Dans la section **[!UICONTROL Connexion]**, si aucune connexion n’est déjà configurée, utilisez **[!UICONTROL Sélectionner une connexion]** pour sélectionner une connexion.
+1. Dans la section **[!UICONTROL Connexion]**, si aucune connexion n’est déjà configurée, utilisez **[!UICONTROL Select une connexion]** pour sélectionner une connexion.
 
    ![Connexion À Conversation Insights](assets/conversation-insights-configuration-connection.png)
 
@@ -93,44 +93,44 @@ Pour chaque configuration :
 
    ![Insights De Conversation Modifiant La Connexion](assets/conversation-insights-configuration-edit-connection.png)
 
-   Dans la boîte de dialogue **[!UICONTROL Sélectionner une connexion]** :
+   Dans la boîte de dialogue **[!UICONTROL Select a connection]** :
 
-   ![Les Insights De Conversation Sélectionnent La Connexion](assets/conversation-insights-configuration-select-connection.png)
+   ![Connexion Select À Conversation Insights](assets/conversation-insights-configuration-select-connection.png)
 
-   1. Cochez la case en regard de la connexion à laquelle vous souhaitez ajouter les jeux de données d’événements d’invites, de réponses et de commentaires.
-   1. Sélectionnez **[!UICONTROL Utiliser la connexion]**.
+   1. Select la case à cocher en regard de la connexion à laquelle vous souhaitez ajouter les jeux de données d’événements d’invites, de réponses et de commentaires.
+   1. Select **[!UICONTROL Utiliser la connexion]**.
 
    * Pour rechercher dans la liste des connexions à sélectionner, utilisez le champ ![Rechercher](/help/assets/icons/Search.svg).
    * Pour configurer les colonnes à afficher dans le tableau, sélectionnez ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). Dans la boîte de dialogue **[!UICONTROL Personnaliser le tableau]**, sélectionnez les colonnes à afficher. Sélectionnez ensuite **[!UICONTROL Appliquer]**.
 
-1. Dans la section **[!UICONTROL Vues de données]**, si aucune vue de données n’est déjà configurée, sélectionnez **[!UICONTROL Sélectionner les vues de données]** pour sélectionner les vues de données.
+1. Dans la section **[!UICONTROL Vues de données]**, si aucune vue de données n’est déjà configurée, sélectionnez **[!UICONTROL Vues de données Select]** pour sélectionner les vues de données.
 
    Si les vues de données sont déjà configurées, sélectionnez ![Modifier](/help/assets/icons/Edit.svg) **[!UICONTROL Modifier la sélection des vues de données]** pour reconfigurer la sélection des vues de données.
 
-   Dans la boîte de dialogue **[!UICONTROL Sélectionner plusieurs vues de données]** :
+   Dans la boîte de dialogue **[!UICONTROL Vues de données multiples Select]** :
 
-   ![Conversation Insights Sélectionner les vues de données](assets/conversation-insights-configuration-select-data-views.png)
+   ![Vues de données Select des informations de conversation](assets/conversation-insights-configuration-select-data-views.png)
 
-   1. Sélectionnez une ou plusieurs vues de données à utiliser pour la configuration des informations sur la conversation.
+   1. Select une ou plusieurs vues de données à utiliser pour la configuration des informations sur la conversation.
 
-   1. Sélectionnez **[!UICONTROL Utiliser les vues de données]** pour utiliser les vues de données. Sélectionner Annuler pour annuler.
+   1. Select **[!UICONTROL Utilisez les vues de données]** pour utiliser les vues de données. Sélectionner Annuler pour annuler.
 
    * Pour effectuer une recherche dans la liste des vues de données à sélectionner, utilisez le champ ![Rechercher](/help/assets/icons/Search.svg).
    * Pour configurer les colonnes à afficher dans le tableau, sélectionnez ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). Dans la boîte de dialogue **[!UICONTROL Personnaliser le tableau]**, sélectionnez les colonnes à afficher. Sélectionnez ensuite **[!UICONTROL Appliquer]**.
 
 1. Pour terminer la configuration :
 
-   * Sélectionnez **[!UICONTROL Ignorer]** pour une nouvelle configuration qui n&#39;est pas créée.
+   * Select **[!UICONTROL Ignorer]** pour une nouvelle configuration qui n&#39;est pas créée.
 
-   * Sélectionnez **[!UICONTROL Enregistrer pour plus tard]** pour une nouvelle configuration que vous souhaitez enregistrer, mais pour laquelle vous ne souhaitez pas créer l’artefact (mises à jour des vues de données par exemple). Vous pouvez revoir la configuration ultérieurement et terminer la création réelle de la configuration.
+   * Select **[!UICONTROL Enregistrer pour plus tard]** pour une nouvelle configuration que vous souhaitez enregistrer, mais pour laquelle vous ne souhaitez pas créer l’artefact (mises à jour des vues de données par exemple). Vous pouvez revoir la configuration ultérieurement et terminer la création réelle de la configuration.
 
-   * Sélectionnez **[!UICONTROL Créer]** pour créer la configuration.
+   * Select **[!UICONTROL Créer]** pour créer la configuration.
 
-   * Sélectionnez **[!UICONTROL Enregistrer]** pour enregistrer la configuration modifiée.
+   * Select **[!UICONTROL Enregistrez]** pour enregistrer la configuration modifiée.
 
-   * Sélectionnez **[!UICONTROL Restaurer]** pour restaurer la configuration afin de régénérer un nouveau jeu de données mixte pour la configuration.
+   * Select **[!UICONTROL Restaurer]** pour restaurer la configuration afin de régénérer un nouveau jeu de données mixte pour la configuration.
 
-   * Sélectionnez **[!UICONTROL Quitter]** pour ignorer toute modification de la configuration.
+   * Select **[!UICONTROL Quitter]** pour ignorer toute modification de la configuration.
 
 ## Spécification de fusion
 
@@ -155,7 +155,7 @@ Par exemple : si vous souhaitez que le nom du champ **[!UICONTROL Produit par]**
 
 Pour spécifier la conversation fusionnée :
 
-1. Sélectionnez **[!UICONTROL Configurer la spécification de fusion]**.
+1. Select **[!UICONTROL Configurer la spécification de fusion]**.
 
 1. Dans la boîte de dialogue **[!UICONTROL Spécification de fusion]**, pour chaque **[!UICONTROL Nom de champ]**, passez en revue le **[!UICONTROL gagnant du jeu de données]** suggéré et sélectionnez éventuellement un autre jeu de données.
 
@@ -173,7 +173,7 @@ Pour spécifier la conversation fusionnée :
 
    * Aucune sélection de **[!UICONTROL gagnant du jeu de données]** n’est disponible pour des champs d’identité spécifiques, tels que **[!UICONTROL ID de conversation]** ou **[!UICONTROL ID de tour]**.
 
-1. Sélectionnez **[!UICONTROL Enregistrer]** pour enregistrer la spécification. Sélectionnez **[!UICONTROL Annuler]** pour annuler la spécification.
+1. Select **[!UICONTROL Enregistrer]** pour enregistrer la spécification. Select **[!UICONTROL Annuler]** pour annuler la spécification.
 
 ## Vérification de la vue de données
 
