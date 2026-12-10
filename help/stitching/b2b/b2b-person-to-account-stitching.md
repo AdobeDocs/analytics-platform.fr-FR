@@ -36,7 +36,7 @@ ht-degree: 25%
 ---
 # Combinaison de personnes B2B et de comptes
 
-L’assemblage de personnes B2B avec les comptes enrichit vos jeux de données d’événements avec des identités de compte et permet une analyse complète sur l’ensemble du parcours client dans Customer Journey Analytics. Lorsque les événements ne disposent pas d’un identifiant de compte, ce que Customer Journey Analytics B2B edition exige pour l’ingestion, l’assemblage des comptes de personne à personne dérive et ajoute automatiquement ces informations à l’aide d’un [&#x200B; jeu de données de mappage de personne à compte &#x200B;](#prerequisites) que vous fournissez.
+L’assemblage de personnes B2B avec les comptes enrichit vos jeux de données d’événements avec des identités de compte et permet une analyse complète sur l’ensemble du parcours client dans Customer Journey Analytics. Lorsque les événements ne disposent pas d’un identifiant de compte, ce qui est requis par Customer Journey Analytics B2B edition pour l’ingestion, l’assemblage des comptes de personne à personne dérive et ajoute automatiquement ces informations à l’aide d’un jeu de données de mappage de [personne à compte](#prerequisites) que vous fournissez.
 
 Sans assemblage de comptes de personne à personne, tout événement qui ne contient pas d’ID de compte est ignoré lors de l’ingestion. L’assemblage des personnes en comptes résout cette limitation en recherchant le compte associé à la personne sur chaque événement, en ajoutant l’identifiant de compte à la fois lorsque l’événement est ingéré et de manière rétroactive.
 
@@ -46,8 +46,8 @@ Sans assemblage de comptes de personne à personne, tout événement qui ne cont
 
 L’assemblage des personnes et des comptes effectue les opérations suivantes sur vos jeux de données :
 
-* **Élever l’identité de personne** : comme pour l’approche de groupement [B2C](/help/stitching/overview.md), vous configurez un champ contenant des ID de personne persistants. À l’aide du graphique d’identité, l’ID de personne persistant sur chaque événement est élevé à un ID de personne à partir de l’espace de noms d’identifiant de personne configuré.
-* **Ajouter les identités de compte manquantes** : après obtention des informations d’ID de personne pour un événement, le [mappage personne à compte](#prerequisites) est utilisé pour dériver et ajouter les informations d’identité de compte. Toute identité de compte disponible sur l’événement lui-même est utilisée comme méthode de secours.
+* **Élever l’identité de la personne** : comme pour l’[approche de groupement B2C](/help/stitching/overview.md), vous configurez un champ contenant des ID de personne persistants. À l’aide du graphique d’identité, l’ID de personne persistant sur chaque événement est élevé à un ID de personne à partir de l’espace de noms d’identifiant de personne configuré.
+* **Ajouter les identités de compte manquantes** : après obtention des informations d’ID de personne pour un événement, le [mappage de personne à compte](#prerequisites) est utilisé pour dériver et ajouter les informations d’identité de compte. Toute identité de compte disponible sur l’événement lui-même est utilisée comme méthode de secours.
 
 ## Fonctionnement de l’assemblage des personnes B2B avec les comptes
 
@@ -59,13 +59,13 @@ Dans Customer Journey Analytics B2B edition, les événements sans ID de compte 
 
 | Action | Date et heure | Identifiant persistant | ID de compte | ID de personne | Type d’événement |
 |:---:|--:|--|---|---|---|
-| ![DataAdd](/help/assets/icons/DataAdd.svg) | 1/3/25 | 1234 | Adobe | matt@adobe.com | Page view |
-| ![FilterDelete](/help/assets/icons/DeleteOutline.svg) | 1/3/25 | 5678 |  |  | |
-| ![DataAdd](/help/assets/icons/DataAdd.svg) | 3/4/25 | 9012 | Ubiquité | cory@sky.com |  |
-| ![DataAdd](/help/assets/icons/DataAdd.svg) | 3/7/25 | 4321 | Ciel | emily@sky.com | Centre d’appel |
-| ![FilterDelete](/help/assets/icons/DeleteOutline.svg) | 5/5/25 | 6106 | | carmen@adobe.com |  |
-| ![DataAdd](/help/assets/icons/DataAdd.svg) | 6/1/25 | 8989 | Ubiquité | cassidy@ubiquity.com | |
-| ![FilterDelete](/help/assets/icons/DeleteOutline.svg) | 6/2/25 | 1111 |  | | |
+| ![Ajout de données](/help/assets/icons/DataAdd.svg) | 1/3/25 | 1234 | Adobe | matt@adobe.com | Page view |
+| ![FiltrerSupprimer](/help/assets/icons/DeleteOutline.svg) | 1/3/25 | 5678 |  |  | |
+| ![Ajout de données](/help/assets/icons/DataAdd.svg) | 3/4/25 | 9012 | Ubiquité | cory@sky.com |  |
+| ![Ajout de données](/help/assets/icons/DataAdd.svg) | 3/7/25 | 4321 | Ciel | emily@sky.com | Centre d’appel |
+| ![FiltrerSupprimer](/help/assets/icons/DeleteOutline.svg) | 5/5/25 | 6106 | | carmen@adobe.com |  |
+| ![Ajout de données](/help/assets/icons/DataAdd.svg) | 6/1/25 | 8989 | Ubiquité | cassidy@ubiquity.com | |
+| ![FiltrerSupprimer](/help/assets/icons/DeleteOutline.svg) | 6/2/25 | 1111 |  | | |
 
 L’assemblage des personnes B2B avec les comptes empêche les événements d’être ignorés et de ne pas être ingérés à l’aide des opérations suivantes :
 
@@ -77,7 +77,7 @@ L’assemblage des personnes B2B avec les comptes empêche les événements d’
 
 +++ Détails
 
-Pour prendre en charge l’assemblage des comptes entre personnes B2B, lorsque vous [configurez les paramètres d’assemblage B2B](#configure-b2b-stitching-settings), vous fournissez un espace de noms d’identifiant de personne principal (par exemple, l’e-mail) et un jeu de données de mappage personne-compte.
+Pour prendre en charge l’assemblage des comptes B2B, lorsque vous [configurez les paramètres d’assemblage B2B](#configure-b2b-stitching-settings), vous fournissez un espace de noms d’identifiant de personne principal (par exemple, l’e-mail) et un jeu de données de mappage de personne à compte.
 L’espace de noms de l’ID de personne du jeu de données Personne au compte peut être identique à celui du jeu principal (E-mail) ou différent. Dans l’exemple ci-dessous, il est défini comme ID CRM (qui doit être lié à E-mail dans le graphique d’identité).
 
 | ID CRM | ID de compte |
@@ -101,12 +101,12 @@ Dans l’exemple, en utilisant des liens de graphique d’identité entre l’ID
 | b978bbw9 | cassidy@ubiquity.com | Ubiquité |
 | fs453ghi | carmen@adobe.com | Adobe |
 
-Le groupement basé sur les graphiques est également utilisé pour élever les ID de personne dans le jeu de données d’événement d’expérience. Par exemple, vous configurez le champ identifiant persistant (ECID) pour qu’il soit utilisé comme identifiant persistant de personne lorsque vous [activez le groupement sur le jeu de données](#enable-b2b-person-to-account-stitching-on-event-datasets). En supposant que `5678` (ID persistant) soit lié à `emily@adobe.com` (ID de personne) dans le graphique d’identité, `emily@adobe.com` est défini comme ID de personne élevé sur l’événement associé.
+Le groupement basé sur les graphiques est également utilisé pour élever les ID de personne dans le jeu de données d’événement d’expérience. Par exemple, vous configurez le champ ID persistant (ECID) pour qu’il soit utilisé comme ID de personne persistant lorsque vous [activez le groupement sur le jeu de données](#enable-b2b-person-to-account-stitching-on-event-datasets). En supposant que `5678` (ID persistant) soit lié à `emily@adobe.com` (ID de personne) dans le graphique d’identité, `emily@adobe.com` est défini comme ID de personne élevé sur l’événement associé.
 
 | Date et heure | Identifiant persistant | ID de compte d’origine | ID de personne d’origine | ID de personne élevé |
 |--|--|---|---|---|
 | 1/3/25 | 1234 | Adobe | matt@adobe.com | matt@adobe.com |
-| 1/3/25 | 5678 |  | | **&#x200B;**&#x200B;|
+| 1/3/25 | 5678 |  | | **emily@adobe.com** |
 | 3/4/25 | 9012 | Ubiquité | cory@sky.com | cory@sky.com |
 | 3/7/25 | 4321 | Ciel | emily@sky.com | emily@sky.com |
 | 5/5/25 | 6106 | | carmen@adobe.com | carmen@adobe.com |
@@ -120,12 +120,12 @@ Le groupement basé sur les graphiques est également utilisé pour élever les 
 
 +++ Détails
 
-Le jeu de données Personne à compte est utilisé pour élever les identifiants de compte dans le jeu de données d’événement d’expérience. Par exemple, consultez la valeur ajoutée **&#x200B;**&#x200B;pour carmen@adobe.com et emily@adobe.com. Et la valeur mise à jour **Sky** (d’Ubiquity) pour cory@sky.com.
+Le jeu de données Personne à compte est utilisé pour élever les identifiants de compte dans le jeu de données d’événement d’expérience. Par exemple, consultez la valeur ajoutée **Adobe** pour carmen@adobe.com et emily@adobe.com. Et la valeur mise à jour **Sky** (d’Ubiquity) pour cory@sky.com.
 
 | Date et heure | Identifiant persistant | ID de compte d’origine | ID de personne d’origine | ID de compte élevé | ID de personne élevé |
 |---|---|---|---|---|---|
 | 1/3/25 | 1234 | Adobe | matt@adobe.com | Adobe | matt@adobe.com |
-| 1/3/25 | 5678 | | | **Adobe** | **&#x200B;**&#x200B;|
+| 1/3/25 | 5678 | | | **Adobe** | **emily@adobe.com** |
 | 3/4/25 | 9012 | Ubiquité | cory@sky.com | **Ciel** | cory@sky.com |
 | 3/7/25 | 4321 | Ciel | emily@sky.com | Ciel | emily@sky.com |
 | 5/5/25 | 6106 | | carmen@adobe.com | **Adobe** | carmen@adobe.com |
@@ -145,7 +145,7 @@ Avant d’activer la personne B2B pour l’assemblage des comptes, préparez les
 
 | Jeu de données | Obligatoire | Description |
 |---|---|---|
-| **jeu de données personne-compte** | Obligatoire | Un jeu de données de recherche (enregistrement, série non temporelle) qui contient au minimum un ID de personne (avec espace de noms) et un ID de compte. Ces identifiants sont utilisés pour dériver le mappage de la relation personne à compte. |
+| **jeu de données personne à compte** | Obligatoire | Un jeu de données de recherche (enregistrement, série non temporelle) qui contient au minimum un ID de personne (avec espace de noms) et un ID de compte. Ces identifiants sont utilisés pour dériver le mappage de la relation personne à compte. |
 
 >[!IMPORTANT]
 >
@@ -197,40 +197,40 @@ Vous devez d’abord activer et configurer le groupement B2B au niveau de la con
 
 1. Dans Customer Journey Analytics, accédez à **[!UICONTROL Connexions]** et [créer une connexion](/help/connections/create-connection.md#create-a-connection).
 
-1. Dans **[!UICONTROL Paramètres de connexion]**, définissez l’ID de Principal **&#x200B;**&#x200B;sur ![Création](/help/assets/icons/Building.svg) **[!UICONTROL Compte]**.
+1. Dans les **[!UICONTROL paramètres de connexion]**, définissez l’**[!UICONTROL ID de Principal]** sur ![Création](/help/assets/icons/Building.svg) **[!UICONTROL Compte]**.
 
 1. Veillez à sélectionner les **[!UICONTROL conteneurs facultatifs]** que vous souhaitez utiliser dans votre connexion B2B. Vous ne pouvez pas modifier la sélection de ces conteneurs une fois que vous avez enregistré une personne B2B dans la configuration d’assemblage des comptes.
 
-1. Sélectionnez **[!UICONTROL Ouvrir la configuration de groupement B2B]**.
+1. Select **[!UICONTROL Ouvrez la configuration de groupement B2B]**.
 
-   ![Configuration de l’assemblage des comptes B2B &#x200B;](../assets/b2b-account-stitching-configuration.png)
+   ![Configuration de l’assemblage des comptes B2B](../assets/b2b-account-stitching-configuration.png)
 
    >[!NOTE]
    >
-   >Une personne B2B configurée précédemment pour la configuration de l’assemblage des comptes pour une connexion non enregistrée est indiquée par **[!UICONTROL _Modifications non enregistrées_]**. Vous ne pouvez pas modifier les **[!UICONTROL conteneurs facultatifs]** pour une personne B2B configurée précédemment en fonction de la configuration de l’assemblage des comptes.
+   >Une personne B2B précédemment configurée pour la configuration de l’assemblage des comptes pour une connexion non enregistrée est indiquée par **[!UICONTROL _Modifications non enregistrées_]**. Vous ne pouvez pas modifier **[!UICONTROL les conteneurs facultatifs]** pour une personne B2B précédemment configurée dans la configuration d’assemblage des comptes.
 
 1. Dans la boîte de dialogue **[!UICONTROL Configuration du groupement B2B]** :
 
-   ![Configuration de l’assemblage des personnes B2B avec le compte](../assets/b2b-stitching-configuration.png)
+   Configuration d’assemblage de ![personne B2B/compte](../assets/b2b-stitching-configuration.png)
 
    1. Configurez la section **[!UICONTROL Personne]** :
 
-      * Sélectionnez l’espace de noms d’identité de personne le plus pertinent pour vos rapports, tel que E-mail. Tous les jeux de données d’événement pour lesquels le groupement Personne à compte est activé comportent l’ID de personne persistant élevé à cet espace de noms d’identifiant de personne. Ce champ est requis.
+      * Select l’espace de noms d’identité de personne le plus pertinent pour vos rapports, tel que E-mail. Tous les jeux de données d’événement pour lesquels le groupement Personne à compte est activé comportent l’ID de personne persistant élevé à cet espace de noms d’identifiant de personne. Ce champ est requis.
 
-   1. Configurez la section **[!UICONTROL Compte]** sous **[!UICONTROL Personne à compte]**.
+   1. Configurez la section **[!UICONTROL Compte]** sous **[!UICONTROL Personne en compte]**.
 
       | Champ | Obligatoire | Description |
       |---|:---:|---|
-      | **[!UICONTROL Jeu de données Personne à compte]** | ![Obligatoire](/help/assets/icons/Required.svg) | Sélectionnez la recherche (jeu de données d’enregistrement ou de série non temporelle) qui mappe les personnes aux comptes. |
+      | **[!UICONTROL Jeu de données de personne à compte]** | ![Obligatoire](/help/assets/icons/Required.svg) | Select la recherche (jeu de données d’enregistrement ou de série non temporelle) qui mappe les personnes aux comptes. |
       | **[!UICONTROL ID de personne]** | ![Obligatoire](/help/assets/icons/Required.svg) | Sélectionnez le champ du jeu de données contenant l’identifiant de la personne. L’espace de noms de ce champ peut être différent ou identique à l’espace de noms de l’identifiant de personne sélectionné. S’ils sont différents, les deux espaces de noms doivent être liés dans le graphique d’identité.  Ce champ doit être marqué comme une identité et ne peut pas être identique au champ **[!UICONTROL ID de compte]** ou **[!UICONTROL Heure de création du mappage]**. Le chemin d’accès complet du champ s’affiche sous le champ . |
       | **[!UICONTROL ID de compte]** | ![Obligatoire](/help/assets/icons/Required.svg) | Sélectionnez le champ du jeu de données contenant les valeurs uniques d’identifiant de compte. Les informations sur l’ID de compte seront disponibles sur les lignes de tous les jeux de données d’événement avec l’assemblage Personne à compte activé. Ce champ ne peut pas être identique au champ **[!UICONTROL ID de personne]** ou **[!UICONTROL Heure de création du mappage]**. Le chemin d’accès complet du champ s’affiche sous le champ . |
-      | **Heure de création du mapping** | | Si vous le souhaitez, sélectionnez le champ qui représente la date et l’heure de création du mappage personne-compte. Cette option est utile dans les scénarios où une personne change plusieurs fois de comptes au fil du temps.<br/><br/>**Exemple** (lorsque le champ **update_date** est sélectionné) :<table><thead><tr><th>update_date</th><th>Personne</th><th>account</th></tr></thead><tbody><tr><td>20260401</td><td>a@b.com</td><td>Apple</td></tr><tr><td>20260501</td><td>a@b.com</td><td>Adobe</td></tr></tbody></table><ul><li>Pour tous les événements dont la date et l’heure se trouvent dans le champ **[!UICONTROL update_date]** avant le 1er mai 2026 : a@b.com est mappé à Apple.</li><li>Pour tous les événements dont la date et l’heure figurent dans le champ **[!UICONTROL update_date]** à compter du 1er mai 2026 : a@b.com est mappé à Adobe.</li></ul>Lorsqu&#39;aucune heure de mappage n&#39;est spécifiée, le premier compte lexicographique est utilisé. Ce même algorithme est également utilisé lorsque deux noms de compte différents ont exactement la même valeur **[!UICONTROL update_date]** et qu’une heure de création de mappage est spécifiée. |
+      | **Heure de création du mappage** | | Si vous le souhaitez, sélectionnez le champ qui représente la date et l’heure de création du mappage personne-compte. Cette option est utile dans les scénarios où une personne change plusieurs fois de comptes au fil du temps.<br/><br/>**Exemple** (lorsque le champ **update_date** est sélectionné) :<table><thead><tr><th>update_date</th><th>Personne</th><th>account</th></tr></thead><tbody><tr><td>20260401</td><td>a@b.com</td><td>Apple</td></tr><tr><td>20260501</td><td>a@b.com</td><td>Adobe</td></tr></tbody></table><ul><li>Pour tous les événements dont la date et l’heure se trouvent dans le champ **[!UICONTROL update_date]** avant le 1er mai 2026 : a@b.com est mappé à Apple.</li><li>Pour tous les événements dont la date et l’heure se trouvent dans le champ **[!UICONTROL update_date]** à compter du 1er mai 2026 : a@b.com est mappé à Adobe.</li></ul>Lorsqu&#39;aucune heure de mappage n&#39;est spécifiée, le premier compte lexicographique est utilisé. Le même algorithme est également utilisé lorsque deux noms de compte différents ont exactement la même valeur **[!UICONTROL update_date]** et qu&#39;une heure de création de mappage est spécifiée. |
 
       >[!NOTE]
       >
       >Si une erreur se produit lors du chargement des options du champ, les menus déroulants s’affichent vides et un indicateur d’erreur s’affiche sous chaque champ affecté. Vérifiez le schéma du jeu de données et réessayez.
 
-   1. Sélectionnez **[!UICONTROL Enregistrer]** pour fermer la boîte de dialogue **[!UICONTROL Configuration du groupement B2B]** et revenir aux paramètres de connexion.
+   1. Select **[!UICONTROL Enregistrez]** pour fermer la boîte de dialogue **[!UICONTROL Configuration du groupement B2B]** et revenir aux paramètres de connexion.
 
    1. L’indicateur **[!UICONTROL _Modifications non enregistrées_]** s’affiche en regard du bouton **Ouvrir la configuration de groupement B2B** jusqu’à ce que vous [enregistriez](#save) la connexion.
 
@@ -247,27 +247,27 @@ Après avoir configuré le groupement B2B au niveau de la connexion, vous devez 
 
 1. Dans Paramètres de connexion, sélectionnez **[!UICONTROL Ajouter des jeux de données]** ou ouvrez les paramètres d’un jeu de données d’événement existant.<br/>Voir [Ajouter des jeux de données](/help/connections/create-connection.md#add-datasets) ou [Modifier un jeu de données](/help/connections/create-connection.md#edit-a-dataset) pour plus d’informations.
 
-1. Pour le jeu de données d’événement spécifique pour lequel vous souhaitez configurer l’assemblage des comptes entre les personnes B2B, activez **[!UICONTROL Activer l’assemblage des personnes en compte]**.
+1. Pour le jeu de données d’événement spécifique pour lequel vous souhaitez configurer l’assemblage des comptes entre les personnes B2B, activez **[!UICONTROL Activer l’assemblage des comptes entre les personnes]**.
 
 >[!BEGINTABS]
 
->[!TAB Activé]
+>[!TAB Le]
 
-Lorsque l’option **[!UICONTROL Activer l’assemblage des personnes en compte]** est **activée**, vous avez configuré la personne B2B pour l’assemblage des comptes pour le jeu de données.
+Lorsque **[!UICONTROL Activer l’assemblage des comptes de personne à compte]** est **activé**, vous avez configuré l’assemblage des comptes de personne B2B pour le jeu de données.
 
-* La configuration d’un ID de personne persistant est requise. Cet ID de personne persistant est élevé à l’ID de personne à partir de l’espace de noms d’identifiant de personne configuré précédemment, puis utilisé pour rechercher l’ID de compte en fonction du [jeu de données de personne à compte](#prerequisites).
+* La configuration d’un ID de personne persistant est requise. Cet ID de personne persistant est élevé à l’ID de personne à partir de l’espace de noms d’identifiant de personne configuré précédemment, puis utilisé pour rechercher l’ID de compte en fonction du jeu de données [personne à compte](#prerequisites).
 * La configuration d’un identifiant de compte est facultative. Cette configuration est utilisée comme méthode de secours, chaque fois que les informations d’identifiant de compte associées ne sont pas disponibles dans le jeu de données Personne à compte .
 
-![Combinaison de personnes B2B avec le compte sur le jeu de données d’événement sur &#x200B;](../assets/b2b-event-dataset-stitching-on.png)
+![Combinaison de personne B2B et de compte sur le jeu de données d’événement le](../assets/b2b-event-dataset-stitching-on.png)
 
->[!TAB  Désactivé ]
+>[!TAB Désactivé]
 
-Lorsque l’option **[!UICONTROL Activer l’assemblage des comptes]** est **désactivée**, vous n’avez *pas* configuré la personne B2B pour l’assemblage des comptes pour le jeu de données.
+Lorsque **[!UICONTROL Activer l’assemblage des comptes de personne à personne]** est **désactivé**, vous avez *non* configuré la personne B2B pour l’assemblage des comptes pour le jeu de données.
 
 * La configuration d’un identifiant de compte est requise.
 * La configuration d’un ID de personne est facultative.
 
-![Combinaison de personnes B2B sur le jeu de données d’événement désactivée](../assets/b2b-event-dataset-stitching-off.png)
+![Combinaison de personne B2B et de compte sur le jeu de données d’événement désactivée](../assets/b2b-event-dataset-stitching-off.png)
 
 >[!ENDTABS]
 
@@ -278,11 +278,11 @@ Une fois que vous avez configuré la personne B2B pour l’assemblage des compte
 
 >[!IMPORTANT]
 >
->Une fois une connexion enregistrée, la configuration d’assemblage des personnes B2B avec le compte devient immuable. Pour afficher vos paramètres après l’enregistrement, sélectionnez **Ouvrir la configuration de groupement B2B**. Tous les champs sont en lecture seule. En outre, si le jeu de données [mappage personne-compte](#prerequisites) est supprimé dans Experience Platform, la configuration de groupement est supprimée et la connexion devient non valide, signalée par un avertissement.
+>Une fois une connexion enregistrée, la configuration d’assemblage des personnes B2B avec le compte devient immuable. Pour afficher vos paramètres après l’enregistrement, sélectionnez **Ouvrir la configuration de groupement B2B**. Tous les champs sont en lecture seule. En outre, si le jeu de données [mappage de la personne au compte](#prerequisites) est supprimé dans Experience Platform, la configuration de groupement est supprimée et la connexion devient non valide, signalée par un avertissement.
 
 ## Planning de mise à jour des données
 
-L’assemblage des comptes dérive quotidiennement le mappage d’identité de votre [personne au jeu de données du compte](#prerequisites) et utilise ces informations pour mettre à jour les jeux de données activés pour l’assemblage à court et à long terme selon le planning suivant :
+L’assemblage des comptes déduit quotidiennement le mappage d’identités de votre [personne au jeu de données de compte](#prerequisites) et utilise ces informations pour mettre à jour les jeux de données activés pour l’assemblage à court et à long terme selon le planning suivant :
 
 | Relecture | Fréquence | Fenêtre Données |
 |---|---|---|
@@ -297,7 +297,7 @@ Les entités B2B telles que les comptes, les identifiants de compte et les ident
 
 >[!MORELIKETHIS]
 >
->* [Présentation du groupement](../overview.md)
+>* [Présentation de l’assemblage](../overview.md)
 >* [Configurer une connexion pour B2B](/help/connections/create-connection.md)
 >* [Questions fréquentes sur le groupement](../faq.md)
 
