@@ -74,7 +74,7 @@ ht-degree: 14%
 
 >[!BEGINSHADEBOX]
 
-_Cet article documente la visualisation des cartes dans_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _**Customer Journey Analytics**._<br/>_Voir [Carte](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/visualizations/map-visualization) pour la_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _**Adobe Analytics** version de cet article._
+_Cet article documente la visualisation des cartes dans_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics**._<br/>_Voir [Carte](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/visualizations/map-visualization) pour la_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _&#x200B;**Adobe Analytics** version de cet article._
 
 >[!ENDSHADEBOX]
 
@@ -203,7 +203,7 @@ La visualisation des cartes dans Customer Journey Analytics diffère de la visua
 
    Ou
 
-   Ajoutez une visualisation de carte de l’une des manières décrites dans la section [Ajouter des visualisations à un panneau](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel) de l’aperçu des visualisations[3}.](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md)
+   Ajoutez une visualisation de carte de l’une des manières décrites dans la section [Ajouter des visualisations à un panneau](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel) de l’aperçu des visualisations[3&rbrace;.](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md)
 
    ![Configuration de la carte](assets/map-configuration.png){width="50%"}
 

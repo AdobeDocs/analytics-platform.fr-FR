@@ -54,7 +54,7 @@ Les types de panneau suivants sont disponibles dans Analysis Workspace pour [!U
 | [Expérimentation](experimentation.md) | Comparez différentes expériences utilisateur, variantes de marketing ou de messages pour déterminer le meilleur moyen d’obtenir un résultat spécifique. |
 | [Tableau à structure libre](freeform-panel.md) | Effectuez des comparaisons et des répartitions illimitées, puis ajoutez des visualisations pour raconter une histoire riche en données. |
 | [Audience moyenne par minute de média](average-minute-audience-panel.md) | Analysez l’audience moyenne par minute pour un élément spécifique de contenu ou au cours d’une période personnalisée. |
-| [Visionneuses simultanées de médias ](media-concurrent-viewers.md) | Analysez le nombre de spectateurs simultanés au fil du temps, avec des informations sur les pics de simultanéité et la possibilité de les ventiler et les comparer. |
+| [Visionneuses simultanées de médias &#x200B;](media-concurrent-viewers.md) | Analysez le nombre de spectateurs simultanés au fil du temps, avec des informations sur les pics de simultanéité et la possibilité de les ventiler et les comparer. |
 | [Temps de lecture du média](/help/analysis-workspace/c-panels/media-playback-time-spent.md) | Analysez le temps de lecture pour déterminer où se produit le pic d’accès simultanés ou où des abandons ont lieu. |
 | [Élément suivant ou précédent](next-previous.md) | Affiche les pages visitées suivantes ou précédentes. |
 | [Aperçu rapide](quickinsight.md) | Créez rapidement un tableau à structure libre et une visualisation d’accompagnement afin d’analyser et de mettre en évidence les informations plus rapidement. |
@@ -117,7 +117,7 @@ Vous pouvez gérer un panneau des façons suivantes :
 
 ## Vue de données
 
-Chaque panneau est associé à une [vue de données](/help/data-views/data-views.md). Vous pouvez identifier le ![nom des **[!UICONTROL *données](/help/assets/icons/Data.svg) de la vue de données *]**dans le menu déroulant en haut à droite du panneau.
+Chaque panneau est associé à une [vue de données](/help/data-views/data-views.md). Vous pouvez identifier le ![nom des **[[!UICONTROL *données]](/help/assets/icons/Data.svg) de la vue de données *]**&#x200B;dans le menu déroulant en haut à droite du panneau.
 
 Lorsque vous créez un projet Workspace vierge, la vue de données par défaut du panneau initial correspond à la dernière vue de données avec laquelle vous avez travaillé dans Customer Journey Analytics.
 
@@ -198,11 +198,11 @@ Pour ajouter ou remplacer des segments ou des répartitions (rapides) :
      * [Segmenter](#segment) pour tout composant de segment que vous déposez ❷.
      * [Segment rapide](#quick-segment) pour tous les composants hors segment (périodes, mesures, dimensions, éléments de dimension) que vous déposez ❸.
    * Déposez la sélection **tout en maintenant la touche** ⇧ (Maj) enfoncée pour créer les composants suivants :
-     * Menu déroulant de segment statique [](#drop-down-menu) avec des éléments sur lesquels filtrer pour les segments sélectionnés que vous déposez ❹.
-     * Menu déroulant de segment statique [](#drop-down-menu) avec des éléments à filtrer pour les périodes sélectionnées que vous déposez ❺.
-     * Menu déroulant de segment statique [](#drop-down-menu) avec des éléments sur lesquels filtrer les mesures sélectionnées que vous déposez ❻.
-     * Menu déroulant du segment statique [](#drop-down-menu) ou [menu déroulant de répartition](#drop-down-menu) avec des éléments à filtrer ou à répartir pour la dimension sélectionnée *éléments* que vous déposez ❼.
-     * Menu déroulant du segment dynamique [](#drop-down-menu) ou [menu déroulant de répartition](#drop-down-menu) avec des éléments à filtrer ou à répartir pour les dimensions sélectionnées que vous déposez ❽.
+     * Menu déroulant de segment statique [&#128279;](#drop-down-menu) avec des éléments sur lesquels filtrer pour les segments sélectionnés que vous déposez ❹.
+     * Menu déroulant de segment statique [&#128279;](#drop-down-menu) avec des éléments à filtrer pour les périodes sélectionnées que vous déposez ❺.
+     * Menu déroulant de segment statique [&#128279;](#drop-down-menu) avec des éléments sur lesquels filtrer les mesures sélectionnées que vous déposez ❻.
+     * Menu déroulant du segment statique [&#128279;](#drop-down-menu) ou [menu déroulant de répartition](#drop-down-menu) avec des éléments à filtrer ou à répartir pour la dimension sélectionnée *éléments* que vous déposez ❼.
+     * Menu déroulant du segment dynamique [&#128279;](#drop-down-menu) ou [menu déroulant de répartition](#drop-down-menu) avec des éléments à filtrer ou à répartir pour les dimensions sélectionnées que vous déposez ❽.
 
 
 ### Segment
