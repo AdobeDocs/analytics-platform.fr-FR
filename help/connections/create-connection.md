@@ -5,6 +5,7 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -33,10 +34,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: cc31e50f01da63eaf1e7b6eb8465d187485b7816
+source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
 workflow-type: tm+mt
-source-wordcount: '10677'
-ht-degree: 90%
+source-wordcount: '11011'
+ht-degree: 86%
 ---
 # Créer ou modifier une connexion {#create-or-edit-a-connection}
 
@@ -194,12 +195,12 @@ ht-degree: 90%
 <!-- End of contextual help entries for CJA connection dialogs -->
 
 
-L’expérience de workflow de création et de modification de connexion apporte tous les paramètres de configuration de jeu de données et de connexion au centre de l’écran avec le workflow d’assistance. Elle fournit une expérience détaillée de sélection, de configuration et de révision de jeux de données. Elle vous permet également de spécifier des informations essentielles telles que le [type](#dataset-types), la taille, le schéma, l’identifiant du jeu de données, le statut du lot, le statut de renvoi, les identités, etc., afin de réduire le risque d’une mauvaise configuration de connexion. Voici une vue d’ensemble des nouvelles fonctionnalités :
+L’expérience de workflow de création et de modification de connexion apporte tous les paramètres de configuration de jeu de données et de connexion au centre de l’écran avec le workflow d’assistance. Le workflow fournit une expérience détaillée de sélection, de configuration et de révision de jeux de données. Le workflow vous permet de spécifier des informations essentielles telles que le [type de jeu de données](#dataset-types), la taille, le schéma, l’identifiant, le statut et les identités afin de réduire les erreurs de configuration. Voici une vue d’ensemble des nouvelles fonctionnalités :
 
 * Vous pouvez activer une période de conservation des données variable lors de la création de la connexion.
 * Vous pouvez ajouter et supprimer des jeux de données d’une connexion. (Supprimer un jeu de données le supprime de la connexion et affecte toutes les vues de données associées et les projets Analysis Workspace sous-jacents.)
 * Vous pouvez activer et demander le renvoi des données pour chaque jeu de données.
-* Vous pouvez modifier des jeux de données, par exemple pour demander un autre renvoi.
+* Pour demander un autre renvoi, vous pouvez modifier les jeux de données.
 * Vous pouvez importer des données existantes par jeu de données.
 
 
@@ -330,7 +331,7 @@ Vous [ajoutez un ou plusieurs jeux de données](#add-datasets) ou [modifiez des 
 
 >[!NOTE]
 >
->Les valeurs antérieures à l’année 1900 pour les champs Date et Date-heure d’une ligne dans n’importe quel type de jeu de données sont remplacées par la valeur `null` avant l’ingestion de la ligne.<br/>Les lignes d’un événement ou d’un jeu de données de résumé dont la valeur d’horodatage est antérieure à l’année 1900 sont supprimées de l’ingestion.
+>Les valeurs antérieures à 1900 pour les champs Date et Date et heure sont remplacées par `null` avant l’ingestion.<br/>Les lignes d’un événement ou d’un jeu de données de résumé dont la date et heure sont antérieures à 1900 sont ignorées.
 
 
 {{relational-model-based}}
@@ -689,7 +690,7 @@ Pour modifier un jeu de données déjà configuré pour une connexion, accédez 
      1. Select **[!UICONTROL Appliquer]** pour appliquer la sélection ou **[!UICONTROL Annuler]** pour annuler la sélection.
    * Pour afficher les données des colonnes qui contiennent des données de tableau ou d’objet, sélectionnez **[!UICONTROL Valeurs]**.
 
-   Le volet **[!UICONTROL Informations sur le jeu de données]** affiche des détails sur le jeu de données. Select la valeur de **[!UICONTROL Schéma]** ou **[!UICONTROL Jeu de données]** pour ouvrir l’interface appropriée dans Experience Platform dans un nouvel onglet du navigateur.
+   Le volet **[!UICONTROL Informations sur le jeu de données]** affiche des détails sur le jeu de données. Select de la valeur **[!UICONTROL Schéma]** ou **[!UICONTROL Jeu de données]** pour ouvrir l’interface dans Experience Platform dans un nouvel onglet.
 
    * Pour supprimer un jeu de données de la connexion, sélectionnez ![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**.
    * Pour revenir en arrière, sélectionnez **[!UICONTROL Retour]**.
@@ -720,7 +721,7 @@ Pour modifier un jeu de données déjà configuré pour une connexion, accédez 
 
 ### Paramètres des jeux de données
 
-Lorsque vous ajoutez des jeux de données ou modifiez un jeu de données existant, vous configurez les paramètres de chaque jeu. Les paramètres disponibles dépendent du [type de jeu de données](#dataset-types) et, pour certains types, du type de connexion (basé sur la personne ou sur le compte [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}).
+Lorsque vous ajoutez des jeux de données ou modifiez un jeu de données existant, vous configurez les paramètres de chaque jeu. Les paramètres disponibles dépendent du type [de jeu de données](#dataset-types) et du type de connexion (basé sur la personne ou sur le compte [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/fr/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}).
 
 Tous les jeux de données et types de jeux de données comportent des [paramètres généraux et détails](#general-dataset-settings-and-details), notamment l’option d’importer ou non de nouvelles données et de demander des renvois de requête.
 
@@ -733,12 +734,12 @@ Tous les jeux de données et types de jeux de données comportent des [paramètr
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter"
 >title="Activer le filtrage des lignes"
->abstract="Les filtres de ligne déterminent quels événements sont ingérés dans Customer Journey Analytics. Seuls les événements correspondant à vos règles d’inclusion sont ingérés. Tous les autres événements seront définitivement exclus et indisponibles pour la création de rapports, la segmentation ou l’analyse dans Customer Journey Analytics.<ul><li>Vous pouvez créer jusqu’à 10 filtres/</li><li> Les modifications apportées aux filtres s’appliquent uniquement aux nouvelles données ingérées après la modification et n’affectent pas rétroactivement les données précédemment ingérées ni ne déclenchent de renvoi historique.</li></ul>"
+>abstract="Les filtres de ligne déterminent quels événements sont ingérés dans Customer Journey Analytics. Seuls les événements correspondant à vos règles d’inclusion sont ingérés. Tous les autres événements sont définitivement exclus et indisponibles pour la création de rapports, la segmentation ou l’analyse dans Customer Journey Analytics.<ul><li>Vous pouvez créer jusqu’à 10 filtres/</li><li> Les modifications apportées aux filtres s’appliquent uniquement aux nouvelles données ingérées après la modification et n’affectent pas rétroactivement les données précédemment ingérées ni ne déclenchent de renvoi historique.</li></ul>"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_field"
 >title="Champ"
->abstract="Sélectionnez un champ du jeu de données d’événement à utiliser pour la condition. Vous pouvez utiliser n’importe quel champ de n’importe quel type."
+>abstract="Select un champ du jeu de données à utiliser pour la condition. Vous pouvez utiliser n’importe quel champ de n’importe quel type."
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_operator"
@@ -763,6 +764,7 @@ Pour un jeu de données d’événement dans une connexion basée sur une person
 | **[!UICONTROL ID de personne]** | Sélectionnez un ID de personne dans le menu déroulant des identités disponibles. Ces identités ont été définies dans le schéma du jeu de données dans Experience Platform. Voir [Utiliser le mappage d’identité comme ID de personne](#use-identity-map-as-a-person-id) pour plus d’informations sur cette action.<p>Si aucun ID de personne n’est disponible, cela signifie qu’aucun ID de personne n’est défini dans le schéma. Voir [Définir des champs d’identité dans l’interface utilisateur](https://experienceleague.adobe.com/fr/docs/experience-platform/xdm/ui/fields/identity) pour plus d’informations. <p>La valeur de l’ID de personne sélectionné est considérée comme sensible à la casse. Par exemple : `abc123` et `ABC123` sont deux valeurs différentes.<p>Si un enregistrement ne contient pas de valeur pour l’identité que vous avez sélectionnée en tant qu’ID de personne pour le jeu de données d’événement, l’enregistrement est ignoré. |
 | **[!UICONTROL Activer la combinaison d’identités]** | Select sur [activer l&#39;assemblage d&#39;identités](/help/stitching/overview.md) pour ce jeu de données d&#39;événement. |
 | **[!UICONTROL Date et heure]** | Ce paramètre est automatiquement défini sur le champ de date et heure par défaut à partir des schémas basés sur un événement dans Experience Platform. |
+| **[!UICONTROL Activer le filtrage des lignes]** | Select sur [activer le filtrage des lignes](#enable-row-filtering). |
 | **[!UICONTROL Type de source de données]** | Sélectionnez un type de source de données. Les types de sources de données incluent les éléments suivants : <ul><li>[!UICONTROL Données web]</li><li>[!UICONTROL Données d’application mobile]</li><li>[!UICONTROL Données de point de vente]</li><li>[!UICONTROL Données CRM]</li><li>[!UICONTROL Données de l’enquête]</li><li>[!UICONTROL Données du centre d’appels]</li><li>[!UICONTROL Données du produit]</li><li> [!UICONTROL Données des comptes]</li><li> [!UICONTROL Données de transaction]</li><li>[!UICONTROL Données de commentaires client]</li><li> [!UICONTROL Autre]</li></ul>Ce champ est utilisé pour interroger les types de sources de données en cours d’utilisation. |
 | **[!UICONTROL Description de la source de données]** | Description de la source de données lorsque vous avez sélectionné Autre comme type de source de données. |
 
@@ -785,10 +787,51 @@ Pour un jeu de données d’événement dans une connexion basée sur un compte,
 | **[!UICONTROL Date et heure]** | Ce paramètre est automatiquement défini sur le champ de date et heure par défaut à partir des schémas basés sur un événement dans Experience Platform. |
 | **[!UICONTROL Type de source de données]** | Sélectionnez un type de source de données. Les types de sources de données incluent les éléments suivants : <ul><li>[!UICONTROL Données web]</li><li>[!UICONTROL Données d’application mobile]</li><li>[!UICONTROL Données de point de vente]</li><li>[!UICONTROL Données CRM]</li><li>[!UICONTROL Données de l’enquête]</li><li>[!UICONTROL Données du centre d’appels]</li><li>[!UICONTROL Données du produit]</li><li> [!UICONTROL Données des comptes]</li><li> [!UICONTROL Données de transaction]</li><li>[!UICONTROL Données de commentaires client]</li><li> [!UICONTROL Autre]</li></ul>Ce champ est utilisé pour interroger les types de sources de données en cours d’utilisation. |
 | **[!UICONTROL Description de la source de données]** | Description de la source de données lorsque vous avez sélectionné Autre comme type de source de données. |
+| **[!UICONTROL Activer le filtrage des lignes]** | Select sur [activer le filtrage des lignes](#enable-row-filtering). |
+
+
+##### Activer le filtrage des lignes
+
+Pour déterminer les événements ingérés dans Customer Journey Analytics, activez le filtrage de lignes. Seuls les événements correspondant à vos conditions sont ingérés. Tous les autres événements sont définitivement exclus et indisponibles pour la création de rapports, la segmentation ou l’analyse dans Customer Journey Analytics.
+
+* Vous pouvez créer jusqu’à 10 conditions.
+* Les modifications apportées aux conditions dans le filtrage de lignes s’appliquent uniquement aux nouvelles données ingérées après la modification et n’affectent pas rétroactivement les données précédemment ingérées ni ne déclenchent de renvoi historique.
+
+>[!CAUTION]
+>
+>Utilisez le filtrage des lignes avec précaution. Les lignes exclues lors de l’ingestion ne peuvent pas être récupérées en supprimant le filtre. La récupération des données historiques exclues nécessite un renvoi complet.
+>
+
+Une fois que vous avez enregistré votre connexion, le filtrage de lignes activé pour n’importe quel jeu de données d’événement est appliqué aux nouvelles lignes ingérées à partir de ce moment. Les lignes ingérées actuelles déjà présentes dans Customer Journey Analytics ne sont pas mises à jour.
+
+Les données historiques ingérées existantes ne sont pas automatiquement retraitées. Si les conditions de filtrage des lignes doivent être appliquées aux données historiques, un renvoi du jeu de données est requis. Pour l’instant, les renvois historiques nécessitent l’assistance de l’ingénierie, et les clients ne peuvent pas lancer directement les renvois historiques.
+
+
+![Activer le filtrage des lignes](./assets/enable-row-filtering.png)
+Pour ajouter une condition :
+
+1. Sélectionnez ![Ajouter un cercle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Ajouter une condition]**.
+1. Fournissez des détails sur la condition.
+   1. Pour sélectionner un champ à partir des données d’événement, utilisez le menu déroulant **[!UICONTROL Champ]**. Tous les champs définis dans le schéma associé au jeu de données d’événement peuvent être sélectionnés.
+   1. Pour sélectionner un opérateur ou une opératrice, utilisez le menu déroulant **[!UICONTROL Opérateur]**. Vous pouvez choisir entre :
+      * **[!UICONTROL Est Égal À]**. Inclure les lignes où le champ sélectionné est égal à la valeur spécifiée.
+      * **[!UICONTROL Est égal à l’un des]**. Inclure les lignes où le champ sélectionné est égal à l’une des valeurs spécifiées.
+      * **[!UICONTROL Est différent de]**. Inclure les lignes où le champ sélectionné n’est pas égal à la valeur spécifiée.
+      * **[!UICONTROL N&#39;est égal à aucun(e)]**. Inclure les lignes où le champ sélectionné n’est égal à aucune des valeurs spécifiées.
+   1. Saisissez une ou plusieurs valeurs. Les valeurs de chaîne exactes sont utilisées. Utilisez une virgule (`,`) pour séparer les valeurs. Chaque valeur séparée par des virgules est considérée comme distincte et est incluse dans la condition. Une ![coche verte](/help/assets/icons/Checkmark.svg) indique une entrée valide.
+
+Pour supprimer une condition :
+
+* Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dans la condition.
+
+Pour combiner des conditions :
+
+* Chaque condition supplémentaire est jointe à la condition précédente avec un opérateur : **[!UICONTROL <span style="color: white; background-color: #1473e6;">ET</span>]** ou **[!UICONTROL <span style="color: white; background-color: #d83790;">OU</span>]**. Select l’opérateur avec lequel basculer entre les valeurs.
 
 #### Jeu de données de profil
 
 Les paramètres spécifiques d’un jeu de données de profil dépendent du type de connexion.
+
 
 ##### Connexion basée sur une personne
 
@@ -868,7 +911,7 @@ Les paramètres spécifiques d’un jeu de données de résumé sont les suivant
 
 >[!NOTE]
 >
->Bien que sa configuration et sa sélection soient possibles, vous devez éviter, pour des raisons de performances, d’utiliser un jeu de données ad hoc pour les données de série temporelle (événement, résumé). Les jeux de données XDM relationnels ou génériques sont bien plus adaptés aux données de série temporelle que les jeux de données ad hoc.
+>Bien que sa configuration et sa sélection soient possibles, évitez, pour des raisons de performances, d’utiliser un jeu de données ad hoc pour les données de série temporelle (événement, résumé). Les jeux de données XDM relationnels ou génériques sont bien plus adaptés aux données de série temporelle que les jeux de données ad hoc.
 
 Les paramètres spécifiques à un jeu de données ad hoc sont les suivants :
 
@@ -904,7 +947,7 @@ Les paramètres spécifiques à un jeu de données relationnel sont les suivants
 
 #### Paramètres généraux et détails du jeu de données
 
-Chacun (des types de jeux de données) possède les paramètres communs suivants :
+Chaque jeu de données (type de jeu) possède les paramètres communs suivants :
 
 {{common-dataset-settings}}
 
@@ -959,7 +1002,7 @@ Cette carte vous permet de mieux comprendre comment vous avez défini votre conn
 
 ## Utilisez des champs numériques comme clés et valeurs de recherche {#numeric}
 
-Cette fonctionnalité de recherche est utile si vous souhaitez ajouter un champ numérique, comme un coût ou une marge, à un champ clé reposant sur une chaîne. Les valeurs numériques feront ainsi partie des recherches sous forme de clés ou de valeurs. Dans votre schéma de recherche, il se peut que des valeurs numériques soient associées, par exemple, aux noms de vos produits, au COGS, aux coûts marketing des campagnes ou aux marges. Voici un exemple de schéma de recherche dans Adobe Experience Platform :
+Cette fonctionnalité de recherche est utile si vous souhaitez ajouter un champ numérique, comme un coût ou une marge, à un champ clé reposant sur une chaîne. Les valeurs numériques feront ainsi partie des recherches sous forme de clés ou de valeurs. Dans votre schéma de recherche, il se peut que des valeurs numériques soient liées à vos noms de produit, au COGS, à vos coûts de marketing ou à vos marges. Voici un exemple de schéma de recherche dans Adobe Experience Platform :
 
 ![Schéma de recherche](assets/schema.png)
 
@@ -1003,7 +1046,7 @@ Ce calcul est effectué pour chaque jeu de données de la connexion.
 
 1. Accédez aux [services de requête Adobe Experience Platform](https://experienceleague.adobe.com/fr/docs/experience-platform/query/home) et créez une requête.
 
-   La requête ressemblerait à ceci :
+   La requête ressemble à ceci :
 
    ```
    Select AVG(A.total_events) from (Select DISTINCT COUNT (*) as total_events, date(TIMESTAMP) from analytics_demo_data GROUP BY 2 Having total_events>0) A;

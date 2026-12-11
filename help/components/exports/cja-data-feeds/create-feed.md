@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
+source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
 workflow-type: tm+mt
-source-wordcount: '4292'
+source-wordcount: '4344'
 ht-degree: 14%
 ---
 # Créer un flux de données
@@ -44,6 +44,8 @@ Lors de la création d’un flux de données, vous fournissez à Adobe les élé
 * Fréquence d’envoi des données (y compris le délai de traitement pour la capture des événements d’arrivée tardive)
 
 Avant de créer un flux de données, il est important de comprendre les bases des flux de données et de vous assurer que vous remplissez toutes les conditions préalables. Consultez la [vue d’ensemble des flux de données](data-feed-overview.md) pour en savoir plus.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
 
 ## Créer et configurer un flux de données {#create-and-configure-data-feed}
 
@@ -199,7 +201,7 @@ Avant de créer un flux de données, il est important de comprendre les bases de
    | [!UICONTROL **Date d’expiration**] <br/>Disponible uniquement pour les flux en direct | Date à laquelle le flux de données expire et ne s’exécute plus. La date est basée sur le fuseau horaire de la vue de données. |
    | [!UICONTROL **Date de fin**]<br/> Disponible uniquement pour les flux de renvoi | Date de fin du flux de données. La date de fin ne peut pas être dans le futur. La date est basée sur le fuseau horaire de la vue de données. |
    | [!UICONTROL **Fréquence**]<br/> Disponible uniquement pour les flux en direct | Select fréquence d’envoi du flux de données. Les événements dont la date et l’heure se trouvent dans la fenêtre de fréquence sont inclus dans la diffusion du flux de données. <p>Select pour inclure l’équivalent d’une heure de données ou d’une journée de données.</p><ul><li>**Quotidien** : les flux contiennent l’équivalent d’une journée complète de données, de minuit à minuit dans le fuseau horaire de la vue de données.</li><li>**Par heure** : les flux contiennent l’équivalent d’une heure de données.</li></ul> <p>Chaque diffusion utilise également une fenêtre de traitement progressive de 30 jours, précédant la fenêtre de fréquence incluse, pour qualifier les segments, calculer les sessions et conserver les valeurs de dimension. La fenêtre de traitement et le paramètre [!UICONTROL **Délai de traitement**] peuvent tous deux affecter les événements inclus. Pour plus d’informations, voir [Comprendre la fenêtre de traitement](#data-feed-processing-window) et [Comprendre le délai de traitement](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Délai de traitement**] | Temps d’attente de Customer Journey Analytics avant de traiter un fichier de flux de données. Tous les événements tardifs qui arrivent pendant le délai de traitement sont inclus dans le flux de données. <p>Choisissez un délai suffisant pour que les données les plus lentes de votre connexion terminent le traitement. Si le délai est trop court, les données en cours de traitement ne sont pas incluses dans le fichier de flux de données.</p><p>Le délai de traitement minimal est de 2 heures. La valeur par défaut est basée sur les jeux de données de votre connexion. Par exemple, si le groupement est activé, la valeur par défaut est de 6 heures. Certains types de données nécessitent un délai plus long. Le délai que vous choisissez dépend des types de données de votre connexion, telles que les données de diffusion en continu, par lots, groupées, de recherche ou de profil.</p><p>Avant de configurer cette option, consultez les détails et les exemples décrits dans la section ci-dessous, [Comprenez le délai de traitement](#data-feed-processing-delay).</p> |
+   | [!UICONTROL **Délai de traitement**] | Temps d’attente de Customer Journey Analytics avant de traiter un fichier de flux de données. Tous les événements tardifs qui arrivent pendant le délai de traitement sont inclus dans le flux de données. <p>Choisissez un délai suffisant pour que les données les plus lentes de votre connexion terminent le traitement. Si le délai est trop court, les données en cours de traitement ne sont pas incluses dans le fichier de flux de données.</p><p>Le délai de traitement minimal est de 2 heures. La valeur par défaut dépend si votre connexion inclut des jeux de données du connecteur source Analytics et si le groupement est activé. Certains types de données nécessitent un délai plus long. Le délai que vous choisissez dépend des types de données de votre connexion, telles que les données de diffusion en continu, par lots, groupées, de recherche ou de profil.</p><p>Avant de configurer cette option, consultez les détails et les exemples décrits dans la section ci-dessous, [Comprenez le délai de traitement](#data-feed-processing-delay).</p> |
    | [!UICONTROL **Format de compression**] | Select format de compression des fichiers de sortie Parquet diffusés vers votre destination cloud. Choisissez l’un des formats suivants :<ul><li>[!UICONTROL **Snappy**] : compression et décompression rapides avec des tailles de fichier modérées. Largement pris en charge par les plateformes de données modernes telles que BigQuery, Snowflake et Apache Spark.</li><li>[!UICONTROL **GZip**] : largement compatible, y compris avec les outils qui ne prennent pas en charge Snappy en mode natif. Recommandé si votre pipeline en aval nécessite une norme de compression largement reconnue.</li><li>[!UICONTROL **Z Standard (Zstd)**] : Efficacité de compression élevée avec décompression rapide. Convient si la réduction de la taille du fichier est une priorité et que vos outils prennent en charge Zstd.</li></ul><p>Tous les formats compressent les données à l’intérieur de chaque fichier Parquet, une colonne à la fois, de sorte que votre entrepôt de données peut toujours lire uniquement les colonnes dont une requête a besoin.</p><p>Pour plus d&#39;informations sur les avantages de Parquet et sur la manière d&#39;interroger ou de charger les fichiers après leur diffusion, consultez [Utilisation des fichiers Parquet dans les flux de données](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
 
 1. Dans l’onglet [!UICONTROL **Diffusion**], dans la section [!UICONTROL **Destination**], configurez la destination vers laquelle vous souhaitez envoyer les données.
@@ -346,7 +348,16 @@ La disponibilité de différents types de données varie en fonction du temps n�
 
 Choisissez un délai de traitement suffisamment long pour que les données les plus lentes de votre connexion puissent terminer les deux phases. Si le délai est trop court, les données en cours de traitement ne sont pas incluses dans le fichier de flux de données.
 
-Lorsque vous créez un flux de données, le délai de traitement correspond par défaut à une valeur recommandée en fonction des jeux de données de votre connexion. Par exemple, si le groupement est activé pour la connexion, la valeur par défaut est de 6 heures. Vous pouvez choisir un délai plus court, jusqu’à un minimum de 2 heures, mais un avertissement s’affiche, car certaines données peuvent ne pas être incluses dans le flux de données.
+Lorsque vous créez un flux de données, le délai de traitement correspond par défaut à une valeur recommandée en fonction des jeux de données de votre connexion. Le délai de base est de 2 heures. L’inclusion d’un jeu de données de connecteur source Analytics ajoute 2 heures et l’activation du groupement pour n’importe quel jeu de données ajoute 4 heures :
+
+| Jeux de données dans votre connexion | Délai de traitement par défaut |
+|---|---|
+| Au moins un jeu de données de connecteur source Analytics et au moins un jeu de données groupé | 8 heures |
+| Au moins un jeu de données de connecteur source Analytics et aucun jeu de données groupé | 4 heures |
+| Au moins un jeu de données groupé et aucun jeu de données du connecteur source Analytics | 6 heures |
+| Aucun jeu de données groupé et aucun jeu de données du connecteur source Analytics | 2 heures |
+
+Vous pouvez choisir un délai plus court, jusqu’à un minimum de 2 heures, mais un avertissement s’affiche, car certaines données peuvent ne pas être incluses dans le flux de données.
 
 #### Phase 1 : les données arrivent dans le lac de données Experience Platform
 
@@ -355,8 +366,6 @@ Les heures d’arrivée varient en fonction du type de données que vous collect
 * **Jeux de données d’événements de l’ingestion Edge Network ou en flux continu** : les données arrivent généralement dans le lac de données dans les 60 minutes (voir [Latences](/help/technotes/guardrails.md#latencies)).
 
 * **Jeux de données du connecteur source Analytics** : les données arrivent généralement dans le lac de données dans les 2,25 heures (voir [Latences](/help/technotes/guardrails.md#latencies)).
-
-  <!--Default delay for Analytics source connector datasets is TBD (Oct 19 decision); add when confirmed.-->
 
 * **Jeux de données provenant d’autres connecteurs source** : la latence varie en fonction du connecteur source et du moment d’envoi des lots. Le traitement en amont dans Experience Platform, tel que la préparation des données, peut ajouter du temps.
 
@@ -378,7 +387,7 @@ Les délais d’ingestion des données varient selon que le groupement est activ
 
 * **Jeux de données non groupés** : cette opération peut prendre jusqu’à 90 minutes (voir [Latences](/help/technotes/guardrails.md#latencies)).
 
-* **Jeux de données groupés** : le groupement peut ajouter jusqu’à 4 heures en plus des 90 minutes nécessaires pour les jeux de données non groupés (voir [Latences](/help/technotes/guardrails.md#latencies)). Si le groupement est activé pour la connexion, le délai par défaut est de 6 heures. Les données mises à jour par une relecture d’assemblage ne sont généralement pas incluses dans les fichiers de flux de données déjà traités.
+* **Jeux de données groupés** : le groupement peut ajouter jusqu’à 4 heures en plus des 90 minutes nécessaires pour les jeux de données non groupés (voir [Latences](/help/technotes/guardrails.md#latencies)). Les données mises à jour par une relecture d’assemblage ne sont généralement pas incluses dans les fichiers de flux de données déjà traités.
 
 >[!BEGINSHADEBOX]
 
