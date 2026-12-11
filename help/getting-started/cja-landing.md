@@ -63,7 +63,7 @@ Vous pouvez désormais répartir un panneau dans Analysis Workspace. Il existe d
 
 [![Image](assets/learn-more-button.svg)](/help/analysis-workspace/c-panels/panels.md#break-down-a-panel)
 
->[!TAB Plusieurs colonnes de dimension]
+>[!TAB Colonnes à dimensions multiples]
 
 Vous pouvez inclure jusqu’à 5 colonnes de dimension dans un tableau à structure libre, ce qui vous permet d’afficher plusieurs éléments de dimension côte à côte. Chaque ligne d’éléments de dimension se comporte comme un seul élément de dimension concaténé.
 
@@ -78,7 +78,7 @@ Vous pouvez désormais configurer et activer le groupement sur les jeux de donn�
 *Vous devez disposer au moins du package Select pour activer le groupement.*
 
 
->[!TAB Analyse de l’audience]
+>[!TAB Analyse De L’Audience]
 
 L’analyse de l’audience vous permet d’ingérer des données d’appartenance à une audience à partir de jeux de données Profil Experience Platform dans une connexion Customer Journey Analytics.
 
@@ -135,7 +135,7 @@ Commencez par lire le contenu des liens ci-dessous pour vous familiariser avec l
     </td>
     <td>
     <a href="/help/content-analytics/content-analytics.md"><img src="./assets/content-analytics.png"></a>
-    <div><strong></strong><br/>Comprenez comment le contenu, en regard du comportement, affecte les indicateurs de performances clés. Obtenez des informations plus précises sur les données de parcours des clients.</div>
+    <div><strong>Content Analytics</strong><br/>Comprenez comment le contenu, en regard du comportement, affecte les indicateurs clés de performance. Obtenez des informations plus précises sur les données de parcours des clients.</div>
     </td>
   </tr>
   <tr style="border: 0;">
@@ -156,7 +156,7 @@ Comprenez les différences entre Customer Journey Analytics et Adobe Analytic
   <tr style="border: 0;">
     <td>
       <img src="./assets/analytics.svg" width="35px"><br/>
-      <strong>Comparer à Adobe Analytics</strong><br/><a href="/help/getting-started/aa-vs-cja/overview.md">Aperçu</a> - <a href="/help/getting-started/aa-to-cja.md">Évolution</a> - <a href="/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md">Mise à niveau</a> - <a href="/help/getting-started/aa-vs-cja/aa-data-in-cja.md">Utilisation des données Adobe Analytics</a> - <a href="/help/getting-started/aa-vs-cja/cja-aa.md">Prise en charge des fonctionnalités</a> - <a href="/help/getting-started/aa-vs-cja/terminology.md">Terminologie</a> - <a href="/help/getting-started/aa-vs-cja/data-processing-comparisons.md">Traitement des données</a>
+      <strong>Comparer à Adobe Analytics</strong><br/><a href="/help/getting-started/aa-vs-cja/overview.md">Aperçu</a> - <a href="/help/getting-started/aa-to-cja.md">Évolution</a> - <a href="/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md">Mise à niveau</a> - <a href="/help/getting-started/aa-vs-cja/aa-data-in-cja.md">Utiliser des données Adobe Analytics</a> - <a href="/help/getting-started/aa-vs-cja/cja-aa.md">Prise en charge des fonctionnalités</a> - <a href="/help/getting-started/aa-vs-cja/terminology.md">Terminologie</a> - <a href="/help/getting-started/aa-vs-cja/data-processing-comparisons.md">Traitement des données</a>
     </td>
     <td>
       <img src="./assets/connections.svg" width="35px"><br/>
@@ -179,7 +179,7 @@ Comprenez les différences entre Customer Journey Analytics et Adobe Analytic
     </td>
     <td>
       <img src="./assets/guided-analysis.svg" width="35px"><br/>
-      <strong>Et plus encore...</strong><br/><a href="/help/guided-analysis/overview.md">Analyse guidée</a> - <a href="/help/content-analytics/content-analytics.md">Content Analytics</a> - <a href="/help/getting-started/cja-b2b-edition.md">B2B edition</a> 
+      <strong>Et plus...</strong><br/><a href="/help/guided-analysis/overview.md">Analyse Guidée</a> - <a href="/help/content-analytics/content-analytics.md">Content Analytics</a> - <a href="/help/getting-started/cja-b2b-edition.md">B2B edition</a> 
     </td>
   </tr>
 </table>
@@ -197,4 +197,4 @@ Comprenez les différences entre Customer Journey Analytics et Adobe Analytic
 
 
 <table style="table-layout:auto" class="tablelayout-is-fixed"><tbody><tr style="border: 0;"><td><img src="./assets/newsletter.png"></td><td>
-<b>Restez informé, contribuez à la communauté et améliorez votre expérience Customer Journey Analytics !</b><br>Consultez la communauté Adobe Analytics pour discuter des fonctionnalités avec d’autres utilisateurs et utilisatrices. <a href="https://experienceleaguecommunities.adobe.com/t5/adobe-analytics/ct-p/adobe-analytics-community?profile.language=fr">Rejoignez la communauté aujourd’hui !</a></td></tr></tbody></table>
+<b>Restez informé, contribuez à la communauté et améliorez votre expérience Customer Journey Analytics !</b><br>Visitez la communauté Adobe Analytics pour discuter des fonctionnalités avec d’autres utilisateurs et utilisatrices. <a href="https://experienceleaguecommunities.adobe.com/t5/adobe-analytics/ct-p/adobe-analytics-community?profile.language=fr">Rejoignez la communauté aujourd’hui !</a></td></tr></tbody></table>

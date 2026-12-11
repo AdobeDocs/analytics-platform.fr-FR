@@ -38,7 +38,7 @@ Les paramètres des lignes varient selon le composant déposé dans le tableau. 
 
 | Paramètre | Description |
 | --- | --- |
-| **[!UICONTROL Répartition par position]** | Par défaut, ce paramètre est désactivé et les répartitions sont associées à des éléments de lignes statiques. Par exemple, imaginons que vous répartissiez les 3 premiers éléments de la dimension Page (Page d’accueil, Résultats de recherche, Passage en caisse) par canal marketing. Ensuite, vous quittez le projet et revenez deux semaines plus tard. Lors de la réouverture du projet, les 3 premières pages ont changé. Désormais, la page d’accueil, les résultats de recherche et le passage en caisse correspondent aux pages 4 à 6. Par défaut, vos répartitions de canal marketing apparaissent toujours sous Page d’accueil, Résultats de la recherche et Passage en caisse, même si elles se trouvent désormais dans les lignes 4 à 6. <br> En revanche, la **Répartition par position** répartit toujours les 3 premiers éléments, quelle que soit leur nature. Pour revenir à l’exemple, lorsque vous rouvrez votre projet, les répartitions des canaux marketing sont liées aux 3 premières pages du tableau. Elles ne sont pas liées à Page d’accueil, Résultats de recherche et Passage en caisse, qui se trouvent désormais dans les lignes 4 à 6. |
+| **[!UICONTROL Répartition par position]** | Par défaut, ce paramètre est désactivé et les répartitions sont associées à des éléments de lignes statiques. Par exemple, imaginons que vous répartissiez les 3 premiers éléments de la dimension Page (Page d’accueil, Résultats de recherche, Passage en caisse) par canal marketing. Ensuite, vous quittez le projet et revenez deux semaines plus tard. Lors de la réouverture du projet, les 3 premières pages ont changé. Désormais, la page d’accueil, les résultats de recherche et le passage en caisse correspondent aux pages 4 à 6. Par défaut, vos répartitions de canal marketing apparaissent toujours sous Page d’accueil, Résultats de la recherche et Passage en caisse, même si elles se trouvent désormais dans les lignes 4 à 6. <br> En revanche, la répartition **par position** répartit toujours les 3 premiers éléments, quelle que soit leur nature. Pour revenir à l’exemple, lorsque vous rouvrez votre projet, les répartitions des canaux marketing sont liées aux 3 premières pages du tableau. Elles ne sont pas liées à Page d’accueil, Résultats de recherche et Passage en caisse, qui se trouvent désormais dans les lignes 4 à 6. |
 | **[!UICONTROL Pourcentages]** | **Calculer les pourcentages par colonne** (par défaut) : les pourcentages visibles dans une colonne sont calculés en fonction du total de la colonne. <br>**Calcul des pourcentages par ligne** : les pourcentages des cellules sont calculés par ligne, et non pas par colonne, avec le total général comme dénominateur. Ce calcul s’avère utile pour l’analyse des tendances en pourcentage. |
 | **[!UICONTROL Totaux des colonnes]** | Ces paramètres sont uniquement disponibles pour les [lignes statiques](/help/analysis-workspace/visualizations/freeform-table/column-row-settings/manual-vs-dynamic-rows.md). <br> L’option **Afficher comme somme des lignes actuelles** affiche la somme des lignes du tableau côté client, ce qui signifie que le total *ne dédupliquera pas* de mesures telles que les visites ou les personnes. <br> L’option **Afficher le total général** indique une somme côté serveur, ce qui signifie que le total dédupliquera les mesures. |
 
@@ -90,15 +90,15 @@ Les options de menu contextuel supplémentaires suivantes sont disponibles lors 
 | **[!UICONTROL Supprimer le lien hypertexte]** | Supprimez un lien hypertexte pour l’élément. Voir [Liens hypertexte pour les dimensions dans un tableau à structure libre](../freeform-table-hyperlinks.md) |
 | **[!UICONTROL Télécharger la sélection au format CSV]** | Téléchargez immédiatement les éléments de dimension de la visualisation sur votre appareil local. |
 | **[!UICONTROL Supprimer la sélection]** | Supprimer les lignes sélectionnées. |
-| **[!UICONTROL Créer une alerte à partir de la sélection]** | Ouvrez le [créateur d’alertes](/help/components/c-intelligent-alerts/alert-builder.md) pour créer une alerte à partir de la sélection. |
-| **[!UICONTROL Répartition]** | Ventilez l’élément de dimension. Faites votre choix dans la liste **[!UICONTROL Dimensions]**, **[!UICONTROL Mesures]**, **[!UICONTROL Segments]** ou **[!UICONTROL Périodes]**. Autre recherche d’un composant à l’aide de *Recherche*. |
+| **[!UICONTROL Créer une alerte à partir de la sélection]** | Ouvrez le [Créateur d’alertes](/help/components/c-intelligent-alerts/alert-builder.md) pour créer une alerte à partir de la sélection. |
+| **[!UICONTROL Répartition]** | Ventilez l’élément de dimension. Select à partir de la liste des **[!UICONTROL dimensions]**, **[!UICONTROL mesures]**, **[!UICONTROL segments]** ou **[!UICONTROL périodes]**. Autre recherche d’un composant à l’aide de *Recherche*. |
 | **[!UICONTROL Visualisation]** | Visualisez la sélection à l’aide de l’une des visualisations disponibles. |
 | **[!UICONTROL Sélection de tendances]** | Créez une visualisation sous forme de graphique linéaire de tendance pour la sélection. |
 | **[!UICONTROL Afficher uniquement les lignes sélectionnées]** | Affichez uniquement les lignes sélectionnées dans la visualisation. |
 | **[!UICONTROL Afficher toutes les lignes]** | Affichez toutes les lignes dans la visualisation. |
-| **[!UICONTROL Renommer la ligne sélectionnée]** | Renommez la ligne sélectionnée. Saisissez un **[!UICONTROL Nom]** dans la boîte de dialogue **[!UICONTROL Renommer la ligne sélectionnée]**. Sélectionnez **[!UICONTROL OK]** pour confirmer ou **[!UICONTROL Annuler]** pour annuler. Une fois qu’une ligne d’un tableau à structure libre est renommée, le nom de la dimension dans la colonne d’en-tête est ajouté avec la mention **[!UICONTROL (modifié)]** et une icône ![Engrenage](/help/assets/icons/Gear.svg) est disponible pour réinitialiser les lignes modifiées dans la colonne d’en-tête de dimension. Voir [Classifications intégrées](#inline-classifications-example). |
-| **[!UICONTROL Combiner les lignes sélectionnées]** | Combiner les lignes sélectionnées. Saisissez un **[!UICONTROL Nom]** dans la boîte de dialogue **[!UICONTROL Combiner les lignes sélectionnées]**. Sélectionnez **[!UICONTROL OK]** pour confirmer ou **[!UICONTROL Annuler]** pour annuler. Une fois les lignes d’un tableau à structure libre combinées, le nom de la dimension dans la colonne d’en-tête est ajouté avec **[!UICONTROL (modifié)]** et une icône ![Engrenage](/help/assets/icons/Gear.svg) est disponible pour réinitialiser les lignes modifiées dans la colonne d’en-tête de dimension. Voir [Classifications intégrées](#inline-classifications-example). |
-| **[!UICONTROL Créer des lignes modifiées comme champ dérivé]** | *Vous devez être un administrateur produit Customer Journey Analytics pour voir cette option de menu contextuel.*<br/> Disponible sur n’importe quelle ligne sélectionnée d’un tableau à structure libre qui est modifiée suite au changement de nom ou à la combinaison de lignes. Lorsque cette option est sélectionnée, l’[interface des champs dérivés](/help/data-views/derived-fields/derived-fields.md#create-a-derived-field) s’ouvre avec les modifications que vous avez apportées au tableau à structure libre déjà prérempli. Voir [Classifications intégrées](#inline-classifications-example). |
+| **[!UICONTROL Renommer la ligne sélectionnée]** | Renommez la ligne sélectionnée. Saisissez un **[!UICONTROL Nom]** dans la boîte de dialogue **[!UICONTROL Renommer la ligne sélectionnée]**. Select **[!UICONTROL OK]** pour confirmer ou **[!UICONTROL Annuler]** pour annuler. Une fois qu’une ligne d’un tableau à structure libre est renommée, le nom de la dimension dans la colonne d’en-tête est ajouté avec **[!UICONTROL (modifié)]** et une icône ![Engrenage](/help/assets/icons/Gear.svg) est disponible pour réinitialiser les lignes modifiées dans la colonne d’en-tête de dimension. Voir [Classifications intégrées](#inline-classifications-example). |
+| **[!UICONTROL Combiner les lignes sélectionnées]** | Combiner les lignes sélectionnées. Saisissez un **[!UICONTROL Nom]** dans la boîte de dialogue **[!UICONTROL Combiner les lignes sélectionnées]**. Select **[!UICONTROL OK]** pour confirmer ou **[!UICONTROL Annuler]** pour annuler. Une fois les lignes d’un tableau à structure libre combinées, le nom de la dimension dans la colonne d’en-tête est ajouté avec **[!UICONTROL (modifié)]** et une icône ![Engrenage](/help/assets/icons/Gear.svg) est disponible pour réinitialiser les lignes modifiées dans la colonne d’en-tête de dimension. Voir [Classifications intégrées](#inline-classifications-example). |
+| **[!UICONTROL Créer des lignes modifiées comme champ dérivé]** | *Vous devez être un administrateur de produit Customer Journey Analytics pour voir cette option de menu contextuel.*<br/> Disponible sur n&#39;importe quelle ligne sélectionnée d&#39;un tableau à structure libre qui est modifiée suite au changement de nom ou à la combinaison de lignes. Lorsque cette option est sélectionnée, l’interface [Champ dérivé](/help/data-views/derived-fields/derived-fields.md#create-a-derived-field) s’ouvre avec les modifications que vous avez apportées au tableau à structure libre déjà prérempli. Voir [Classifications intégrées](#inline-classifications-example). |
 | **[!UICONTROL Créer une annotation à partir d’une sélection]** | Ouvrez le [créateur d’annotations](/help/components/annotations/create-annotations.md#annotation-builder) pour créer une annotation pour la sélection. |
 | **[!UICONTROL Créer un segment à partir de la sélection]** | Ouvrez le [Créateur de segments](/help/components/segments/seg-builder.md) pour créer un segment à partir de la sélection. |
 | **[!UICONTROL Créer une audience à partir de la sélection]** | Ouvrez le [Créateur d’audiences](/help/components/audiences/publish.md#audience-builder) pour créer une audience à partir de la sélection. |
@@ -129,32 +129,32 @@ Les classifications intégrées vous permettent de renommer ou de combiner des l
 
 L’exemple ci-dessous illustre comment utiliser les options de menu contextuel **[!UICONTROL Renommer la ligne sélectionnée]**, **[!UICONTROL Combiner les lignes sélectionnées]** et **[!UICONTROL Créer des lignes modifiées en tant que champ dérivé]**. Et comment réinitialiser le tableau à structure libre modifié.
 
-* Renommez **[!UICONTROL Aucune valeur]** la ligne en **[!UICONTROL Autre]**.
+* Renommez **[!UICONTROL Aucune valeur]** en **[!UICONTROL Autre]**.
 
-  1. Sélectionnez **[!UICONTROL Renommer la ligne sélectionnée]** dans le menu contextuel de la ligne sélectionnée **[!UICONTROL Aucune valeur]**.
+  1. Select **[!UICONTROL Renommer la ligne sélectionnée]** à partir du menu contextuel dans la ligne **[!UICONTROL Aucune valeur]** sélectionnée.
 
-     ![Sélectionnez l’option Renommer la ligne sélectionnée du menu contextuel](assets/context-rename.png)
+     ![Select Renommer l&#39;option de menu contextuel de ligne sélectionnée](assets/context-rename.png)
 
   1. Dans la boîte de dialogue **[!UICONTROL Renommer la ligne sélectionnée]** :
 
      ![Boîte de dialogue Renommer la ligne sélectionnée](assets/dialog-rename.png)
 
-     1. Enter <code>Other</code> pour **[!UICONTROL Nom]**.
-     1. Sélectionnez **[!UICONTROL OK]**.
+     1. Entrer <code>Autre</code> pour **[!UICONTROL Name]**.
+     1. Select **[!UICONTROL OK]**.
 
-* Combinez les lignes **[!UICONTROL Hommes]** et **[!UICONTROL Femmes]** dans une ligne **[!UICONTROL Adultes]**.
+* Combinez **[!UICONTROL Hommes]** et **[!UICONTROL Femmes]** lignes dans une **[!UICONTROL Adultes]** ligne.
 
-  1. Sélectionnez les lignes **[!UICONTROL Hommes]** et **[!UICONTROL Femmes]**.
-  1. Sélectionnez **[!UICONTROL Combiner les lignes sélectionnées]** dans le menu contextuel de n’importe quelle ligne sélectionnée.
+  1. Select **[!UICONTROL Hommes]** et **[!UICONTROL Femmes]** lignes.
+  1. Select **[!UICONTROL Combinez les lignes sélectionnées]** à partir du menu contextuel de l&#39;une des lignes sélectionnées.
 
-     ![Sélectionnez l’option de menu Combiner les lignes sélectionnées](assets/context-combine.png)
+     ![Option du menu Combiner les lignes sélectionnées de Select](assets/context-combine.png)
 
   1. Dans la boîte de dialogue **[!UICONTROL Combiner les lignes sélectionnées]** :
 
      ![Boîte de dialogue Combiner les lignes sélectionnées](assets/dialog-combine.png)
 
-     1. Enter <code>Adults</code> pour **[!UICONTROL Nom]**.
-     1. Sélectionnez **[!UICONTROL OK]**.
+     1. Entrer <code>Adultes</code> pour **[!UICONTROL Name]**.
+     1. Select **[!UICONTROL OK]**.
 
 * Créez un champ dérivé à partir des modifications apportées au tableau à structure libre.
 
@@ -163,17 +163,17 @@ L’exemple ci-dessous illustre comment utiliser les options de menu contextuel 
   >  Vous ne pouvez créer un champ dérivé qu’à partir de modifications dans le tableau à structure libre lorsque vous êtes administrateur de produit Customer Journey Analytics.
 
 
-  1. Sélectionnez **[!UICONTROL Créer des lignes modifiées comme champ dérivé]** dans le menu contextuel pour toute ligne sélectionnée dans le tableau modifié.
+  1. Select **[!UICONTROL Créez des lignes modifiées en tant que champ dérivé]** à partir du menu contextuel pour toute ligne sélectionnée dans le tableau modifié.
 
-     ![Sélectionnez l’option de menu Créer des lignes modifiées en tant que champ dérivé &#x200B;](assets/context-derived.png)
+     ![Select Option de menu Créer des lignes modifiées en tant que champ dérivé](assets/context-derived.png)
 
   1. Inspectez, éventuellement modifiez et enregistrez la définition du champ dérivé en fonction de toutes les modifications apportées dans le tableau.
 
-     ![&#x200B; Boîte de dialogue Créer un champ dérivé &#x200B;](assets/dialog-derived.png)
+     ![Boîte de dialogue Créer un champ dérivé](assets/dialog-derived.png)
 
 * Réinitialiser le tableau à structure libre à l’état avant les modifications.
 
-  1. Sélectionnez ![Engrenage](/help/assets/icons/Gear.svg) en regard de **[!UICONTROL _nom de la dimension _(modifié)]**.
-  1. Sélectionnez **[!UICONTROL Réinitialiser les lignes modifiées]** dans la fenêtre contextuelle **[!UICONTROL Lignes modifiées]**.
+  1. Select ![Engrenage](/help/assets/icons/Gear.svg) à côté de **[!UICONTROL _nom de dimension _(modifié)]**.
+  1. Select **[!UICONTROL Réinitialiser les lignes modifiées]** à partir de la fenêtre contextuelle **[!UICONTROL Lignes modifiées]**.
 
      ![Réinitialiser le tableau à structure libre](assets/popup-reset.png)

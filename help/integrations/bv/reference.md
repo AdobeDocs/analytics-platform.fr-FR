@@ -23,13 +23,13 @@ ht-degree: 2%
 
 # Référence du jeu de données
 
-[&#128279;](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/home){target="_blank"} est une application IA générative pour l&#39;optimisation du moteur de génération, conçue pour aider les marques à améliorer leur visibilité, leur précision et leur influence dans les environnements de recherche pilotés par l&#39;IA. Brand Visibility fournit des informations sur la présence des marques dans les réponses générées par l’IA, propose des recommandations de contenu prescriptives et automatise les correctifs d’optimisation.
+[Adobe Brand Visibility](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/home){target="_blank"} est une application IA générative pour l’optimisation du moteur de génération, conçue pour aider les marques à améliorer leur visibilité, leur précision et leur influence dans les environnements de recherche pilotés par l’IA. Brand Visibility fournit des informations sur la présence des marques dans les réponses générées par l’IA, propose des recommandations de contenu prescriptives et automatise les correctifs d’optimisation.
 
 L’IA est devenue un canal de découverte essentiel. Les agents de grands modèles linguistiques (LLM), tels que ChatGPT, Claude, Copilot et Perplexity, explorent le contenu de la marque.
 
 >[!PREREQUISITES]
 >
->Vous devez avoir une offre payante de Visibilité des marques. Vous pouvez ensuite [configurer et activer](./configure.md) la source Adobe Brand Visibility dans votre sandbox Experience Platform.
+>Vous devez avoir une offre payante de Visibilité des marques. Vous devez ensuite [configurer et activer](./configure.md) la source Adobe Brand Visibility dans votre sandbox Experience Platform.
 >
 
 
@@ -40,17 +40,17 @@ L’IA est devenue un canal de découverte essentiel. Les agents de grands modè
 
 ## À propos du jeu de données
 
-Consultez [Présentation](./bv.md) pour plus d’informations sur les cas d’utilisation de l’intégration entrante et sortante de Brand Visibility avec Customer Journey Analytics.
+Consultez [Aperçu](./bv.md) pour plus d’informations sur les cas d’utilisation de l’intégration entrante et sortante de Brand Visibility avec Customer Journey Analytics.
 
 Brand Visibility lit les journaux d’accès au réseau CDN côté serveur et extrait les enregistrements où la partie demandeuse est un robot ou un agent automatisé. Comme les données proviennent de la couche CDN, Brand Visibility capture les requêtes des robots qui ne déclenchent aucune balise JavaScript. Les outils d’analyse web standard manquent entièrement ce trafic.
 
-Le jeu de données utilise le groupe de champs **Résumé des requêtes CDN**. Chaque champ se trouve sous un objet `cdn`. Par conséquent, les noms de champ dans les tableaux ci-dessous se présentent sous la forme <code>cdn._name_</code>, par exemple `cdn.url` et `cdn.botType`.
+Le jeu de données utilise le groupe de champs **Résumé des requêtes CDN**. Chaque champ se trouve sous un objet `cdn`. Les noms de champ dans les tableaux ci-dessous prennent donc la forme <code>cdn._name_</code>, par exemple `cdn.url` et `cdn.botType`.
 
 Chaque enregistrement décrit une combinaison d’hôte, de chemin d’URL, de type de robot, de fournisseur de réseau CDN, de code d’état, de référent, d’hôte transféré et de temps du premier octet pendant une heure. Lorsque la même combinaison apparaît plusieurs fois par heure, Customer Journey Analytics combine ces enregistrements en une seule ligne et augmente le nombre de requêtes. Utilisez la mesure **Nombre de requêtes CDN** pour mesurer le volume. N’utilisez pas le nombre de lignes.
 
 ## Dimensions
 
-Les dimensions suivantes peuvent être utilisées comme composants dans une vue de données une fois que vous avez configuré une connexion qui inclut un jeu de données Brand Visibility. La colonne **Champ** affiche le champ source dans le groupe de champs Résumé des requêtes du réseau CDN.
+Les dimensions suivantes peuvent être utilisées comme composants dans une vue de données une fois que vous avez configuré une connexion qui inclut un jeu de données Brand Visibility. La colonne **Champ** affiche le champ source dans le groupe de champs Résumé des requêtes CDN.
 
 | Dimension | Champ | Description |
 |-----------|-------|-------------|
@@ -59,7 +59,7 @@ Les dimensions suivantes peuvent être utilisées comme composants dans une vue 
 | Hôte CDN | `cdn.host` | Le nom d’hôte qui a reçu la demande, par exemple www.example.com. Cet hôte fait également partie de la clé de jointure de l’URL du réseau CDN. Un jeu de données peut contenir plusieurs hôtes lorsqu’une organisation possède plusieurs sous-domaines sur le même compte CDN. |
 | Type de robot CDN | `cdn.botType` | classification de l&#39;agent demandeur par la visibilité des marques. Les valeurs couvrent les robots d&#39;exploration de recherche classiques, les robots d&#39;exploration d’index d’IA et les agents d’extraction en direct d’IA. Consultez les [catégories d’agents robots](#bot-agent-categories) ci-dessous pour obtenir la taxonomie complète. |
 | Agent utilisateur du réseau CDN | `cdn.userAgent` | Chaîne user-agent brute du journal CDN. Utile pour distinguer des sous-types au sein d’une classification de robots ou pour valider la classification attribuée par Brand Visibility. |
-| Statut HTTP du réseau CDN | `cdn.status` | Code de statut de la réponse HTTP. Indique si le robot a reçu le contenu qu’il demandait. Consultez le [Codes d’état](#status-codes) ci-dessous pour obtenir des conseils d’interprétation spécifiques au trafic IA. |
+| Statut HTTP du réseau CDN | `cdn.status` | Code de statut de la réponse HTTP. Indique si le robot a reçu le contenu qu’il demandait. Consultez les [Codes d’état](#status-codes) ci-dessous pour obtenir des conseils d’interprétation spécifiques au trafic IA. |
 | Fournisseur de réseau CDN | `cdn.cdnProvider` | Le réseau de diffusion de contenu qui a géré la requête. Les valeurs sont `akamai`, `byocdn-akamai`, `byocdn-fastly` et `byocdn-cloudfront`. Le préfixe `byocdn-` indique le chemin d’accès de la collecte de journaux, et non un fournisseur de réseau CDN différent. Un jeu de données peut contenir plusieurs valeurs lorsqu’une organisation dispose d’hôtes derrière différentes configurations de réseau CDN. |
 | Référent CDN | `cdn.referer` | Valeur de l’en-tête du référent HTTP du journal du réseau CDN. Souvent vide pour le trafic de robots. Si présent, il peut indiquer quel produit ou domaine d’IA a déclenché la récupération. Par exemple, chat.openai.com. |
 | Hôte transféré CDN | `cdn.xForwardedHost` | Valeur de l’en-tête X-Forwarded-Host, le cas échéant. Pertinent lorsque la requête a transité par une couche de proxy inverse ou de blindage de réseau CDN avant d’atteindre l’origine. |
@@ -70,14 +70,14 @@ Les dimensions suivantes peuvent être utilisées comme composants dans une vue 
 
 La dimension **Type de robot CDN** organise les agents en trois catégories. Chaque catégorie répond à une question analytique différente.
 
-robots d&#39;exploration de recherche classiques **indexez le contenu pour les moteurs de recherche traditionnels.** Utilisez cette catégorie pour mesurer la visibilité de votre contenu sur les moteurs de recherche traditionnels.
+**Contenu de l’index des robots d&#39;exploration de recherche classiques** pour les moteurs de recherche traditionnels. Utilisez cette catégorie pour mesurer la visibilité de votre contenu sur les moteurs de recherche traditionnels.
 
 | Valeur du type de robot | Fournisseur | Description |
 |---|---|---|
 | `GoogleBot` | Google | robot d&#39;exploration d’index de recherche principal de Google. Elle diffuse également Google Discover et Google News. |
 | `BingBot` | Microsoft | Robot d&#39;exploration d’index de recherche de Bing. Alimente également l&#39;index de mise à la terre Web de Microsoft Copilot. |
 
-robots d&#39;exploration d’index AI **explorez au contenu pour créer ou mettre à jour le corpus de formation ou l’index de recherche d’un produit IA.** Ces robots d&#39;exploration préparent la base de connaissances d’un modèle et ne répondent pas à la demande d’un utilisateur en direct. Lorsqu’une URL présente un volume de robot d&#39;exploration élevé, les fournisseurs d’IA estiment que le contenu mérite d’être indexé. Lorsqu’une URL présente un faible volume de robot d&#39;exploration mais un volume de récupération en direct élevé, le modèle puise dans les connaissances mises en cache plutôt que de récupérer du contenu frais.
+**Les robots d&#39;exploration d’index d’IA** explorent au contenu pour créer ou mettre à jour le corpus de formation ou l’index de recherche d’un produit d’IA. Ces robots d&#39;exploration préparent la base de connaissances d’un modèle et ne répondent pas à la demande d’un utilisateur en direct. Lorsqu’une URL présente un volume de robot d&#39;exploration élevé, les fournisseurs d’IA estiment que le contenu mérite d’être indexé. Lorsqu’une URL présente un faible volume de robot d&#39;exploration mais un volume de récupération en direct élevé, le modèle puise dans les connaissances mises en cache plutôt que de récupérer du contenu frais.
 
 | Valeur du type de robot | Fournisseur | Description |
 |---|---|---|
@@ -87,7 +87,7 @@ robots d&#39;exploration d’index AI **explorez au contenu pour créer ou mettr
 | `Claude-SearchBot` | Anthropique | Robot d&#39;exploration d&#39;Anthropic pour l&#39;index de recherche et de récupération de Claude. Distinct de ClaudeBot. |
 | `PerplexityBot` | Perplexité | Le robot d&#39;exploration d&#39;index de la perplexité. La perplexité utilise cet agent pour construire le corpus pour sa génération de réponses. |
 
-**Récupérations dynamiques de l’IA** se produisent lorsqu’un utilisateur réel envoie une invite à un assistant d’IA et que l’assistant récupère la page en direct avant de répondre. Utilisez cette catégorie pour mesurer la demande directe des utilisateurs et utilisatrices provenant des assistants d’IA.
+**Les récupérations dynamiques de l’IA** se produisent lorsqu’un utilisateur réel envoie une invite à un assistant d’IA et que l’assistant récupère la page en direct avant de répondre. Utilisez cette catégorie pour mesurer la demande directe des utilisateurs et utilisatrices provenant des assistants d’IA.
 
 | Valeur du type de robot | Fournisseur | Description |
 |---|---|---|
@@ -102,7 +102,7 @@ robots d&#39;exploration d’index AI **explorez au contenu pour créer ou mettr
 | `Amzn-User` | Amazon | Un agent Amazon Alexa ou Amazon AI a récupéré cette URL en direct. Apparaît généralement sur le contenu de référence et de documentation. |
 | `MistralAI-User` | Mistral | Récupération en direct d’un produit ou d’un consommateur d’API optimisé par Mistral. |
 
-Lorsque Brand Visibility ne peut pas faire correspondre un user-agent à un modèle reconnu, il affecte la valeur `Unknown`. Vous pouvez utiliser la dimension **Agent utilisateur du réseau CDN** pour identifier l’agent qui a effectué ces requêtes.
+Lorsque Brand Visibility ne peut pas faire correspondre un user-agent à un modèle reconnu, il attribue la valeur `Unknown`. Vous pouvez utiliser la dimension **Agent utilisateur du réseau CDN** pour identifier l’agent qui a effectué ces requêtes.
 
 ### Codes d’état
 
@@ -114,14 +114,14 @@ Les codes d’état HTTP de ce jeu de données indiquent si l’agent AI a reçu
 | 304 | Non modifié | Le robot a confirmé que le contenu n’a pas été modifié et a utilisé sa version mise en cache. Le contenu était disponible. |
 | 301 | Déplacé définitivement | Le robot a été redirigé vers une nouvelle URL. Chaque redirection ajoute un aller-retour supplémentaire. Un volume 301 élevé sur les URL fréquemment explorées signifie que la redirection doit être résolue au niveau du réseau CDN. |
 | 302 | Trouvé (Redirection temporaire) | Même pénalité de latence que 301. Contrairement à 301, il n’indique pas de déplacement permanent, de sorte que les robots continuent à atteindre l’URL d’origine. |
-| 403 | Interdit | Le réseau de diffusion de contenu ou l’origine a bloqué le robot. Cela peut être intentionnel, par exemple par le biais de règles robots.txt ou d’une politique WAF, ou non intentionnel, par exemple par le biais de limites de taux trop larges. Lorsque les récupérations d’IA sont bloquées, ce contenu ne peut pas apparaître dans les réponses d’IA. |
+| 403 | Interdit | Le réseau de diffusion de contenu ou l’origine a bloqué le robot. Cela peut être intentionnel, par exemple par le biais des règles robots.txt ou de la politique WAF, ou involontaire, par exemple par le biais de limites de taux trop larges. Lorsque les récupérations d’IA sont bloquées, ce contenu ne peut pas apparaître dans les réponses d’IA. |
 | 404 | Introuvable | L’URL n’existe pas. Un volume 404 élevé sur les types d’agents AI indique que l’index de l’IA contient des URL obsolètes. Utilisez le statut 410 pour indiquer aux robots d&#39;exploration de supprimer définitivement une URL de leur index. |
 | 429 | Trop De Requêtes | Le réseau de diffusion de contenu a limité le robot. Des erreurs 429 persistantes sur les types d’agents de récupération en direct signifient que les utilisateurs qui posent des questions aux assistants d’IA sur votre contenu recevront des réponses incomplètes ou manquantes. |
 | 504 | Délai d’expiration de la passerelle | Le réseau CDN a cessé d’attendre que l’origine réponde. Le contenu n’a pas atteint l’IA. Lorsqu’une page expire, l’IA ne peut pas accéder à son contenu et ne peut pas l’inclure dans une réponse. Un volume 504 élevé sur les types d’agents de récupération en direct est un risque de visibilité directe de l’IA. |
 
 ## Mesures
 
-Les mesures suivantes peuvent être utilisées comme composants dans une vue de données une fois que vous avez configuré une connexion qui inclut un jeu de données Brand Visibility. La colonne **Champ** affiche le champ source dans le groupe de champs Résumé des requêtes du réseau CDN.
+Les mesures suivantes peuvent être utilisées comme composants dans une vue de données une fois que vous avez configuré une connexion qui inclut un jeu de données Brand Visibility. La colonne **Champ** affiche le champ source dans le groupe de champs Résumé des requêtes CDN.
 
 | Mesure | Champ | Description |
 |--------|-------|-------------|
@@ -134,8 +134,8 @@ Les mesures suivantes peuvent être utilisées comme composants dans une vue de 
 
 Ce jeu de données capture uniquement le trafic des robots provenant des journaux d’accès CDN. Il ne contient pas les éléments suivants :
 
-* **Sessions utilisateur, conversions ou données d’engagement.** Un utilisateur qui clique sur une réponse d’IA exécute le JavaScript sur votre page. Cette visite figure donc dans vos données web existantes, et non dans ce jeu de données. Vous pouvez importer les deux jeux de données dans Customer Journey Analytics et les comparer pour la même URL et le même hôte.
-* **Identifiant de personne tel qu’ECID.** Vous ne pouvez pas effectuer de jointure au niveau de la personne à partir de ce jeu de données. La jointure fonctionne au niveau de l’URL et de l’hôte.
+* **Sessions d’utilisateurs, conversions ou données d’engagement.** Un utilisateur qui clique sur une réponse d’IA exécute le JavaScript sur votre page. Cette visite figure donc dans vos données web existantes, et non dans ce jeu de données. Vous pouvez importer les deux jeux de données dans Customer Journey Analytics et les comparer pour la même URL et le même hôte.
+* **Identifiant de personne quelconque, tel que ECID.** Vous ne pouvez pas effectuer de jointure au niveau de la personne à partir de ce jeu de données. La jointure fonctionne au niveau de l’URL et de l’hôte.
 * **Granularité temporelle inférieure à la seconde.** La date et l’heure sont toutes les heures. Vous ne pouvez pas répartir le trafic au cours d’une heure en minutes ou secondes.
 * **Contenu de la page ou rendu d’HTML.** Ce jeu de données enregistre le fait de la récupération et son résultat, et non pas ce que l’IA lit de la page.
 * **Données de conversion.** Ce jeu de données ne vous indique pas si une réponse de l’IA a conduit une personne à visiter votre site ou à effectuer une conversion. Il contient des données de résumé CDN agrégées, et non des données d’événement basées sur une personne. Il ne lie donc aucune requête à une personne ou session individuelle.

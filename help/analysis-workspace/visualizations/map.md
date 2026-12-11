@@ -74,15 +74,15 @@ ht-degree: 14%
 
 >[!BEGINSHADEBOX]
 
-_Cet article présente la visualisation des cartes dans_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics**._<br/>_Voir [Map](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/visualizations/map-visualization) pour la version_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _&#x200B;**Adobe Analytics** de cet article._
+_Cet article documente la visualisation des cartes dans_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics**._<br/>_Voir [Carte](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/visualizations/map-visualization) pour la_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _&#x200B;**Adobe Analytics** version de cet article._
 
 >[!ENDSHADEBOX]
 
-La visualisation ![Globe](/help/assets/icons/Globe.svg) **[!UICONTROL Map]** d’Analysis Workspace vous permet de créer une carte visuelle de n’importe quelle mesure (y compris les mesures calculées). Elle s’avère utile pour identifier et comparer les données de mesure de différentes régions géographiques.
+La visualisation ![Globe](/help/assets/icons/Globe.svg) **[!UICONTROL Carte]** dans Analysis Workspace vous permet de créer une carte visuelle de n’importe quelle mesure (y compris les mesures calculées). Elle s’avère utile pour identifier et comparer les données de mesure de différentes régions géographiques.
 
 >[!BEGINSHADEBOX]
 
-Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Visualisation des cartes](https://experienceleague.adobe.com/fr/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/visualizations/configure-and-use-the-map-visualization){target="_blank"} pour une vidéo de démonstration.
+Consultez ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Visualisation des cartes](https://experienceleague.adobe.com/fr/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/visualizations/configure-and-use-the-map-visualization){target="_blank"} pour une vidéo de démonstration.
 
 >[!ENDSHADEBOX]
 
@@ -90,14 +90,14 @@ Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Visualisation d
 
 ### Ajouter des libellés de contexte dans les vues de données
 
-Dans les paramètres des vues de données Customer Journey Analytics, les administrateurs peuvent ajouter des [libellés de contexte](/help/data-views/component-settings/overview.md) à une dimension ou à une mesure, et les services Customer Journey Analytics tels que la visualisation [!UICONTROL carte] peuvent utiliser ces libellés à leurs fins.
+Dans les paramètres des vues de données Customer Journey Analytics, les administrateurs peuvent ajouter [des libellés de contexte](/help/data-views/component-settings/overview.md) à une dimension ou à une mesure et les services Customer Journey Analytics tels que la visualisation [!UICONTROL carte] peuvent utiliser ces libellés à leurs fins.
 
 #### Libellés de contexte requis pour la latitude et la longitude dans la visualisation de carte
 
 Les libellés de contexte sont requis pour que la visualisation des cartes fonctionne. Sans les libellés de contexte suivants, la visualisation de carte ne fonctionne pas, car il n’y a aucune donnée de latitude et de longitude à utiliser.
 
-* [!UICONTROL Géographique : Latitude]
-* [!UICONTROL Géo : Longitude]
+* [!UICONTROL Géolocalisation : Latitude]
+* [!UICONTROL Géographique : Longitude]
 
 Pour ajouter ces libellés de contexte :
 
@@ -109,7 +109,7 @@ Pour ajouter ces libellés de contexte :
 
 1. (Conditionnel) Si vous utilisez le SDK Web et que vous avez configuré la latitude et la longitude pour les renseigner dans votre flux de données, ou si vous utilisez le connecteur Source Analytics pour renseigner les données d’événement, les champs de latitude et de longitude doivent déjà être disponibles dans votre schéma et renseignés avec les libellés de contexte appropriés.
 
-   Recherchez ces champs de schéma **[!UICONTROL Latitude]** et **[!UICONTROL Longitude]** (dans **[!UICONTROL Jeux de données d’événement]** > **[!UICONTROL placeContext]** > **[!UICONTROL geo]** > **[!UICONTROL _schema]**) et faites-les glisser dans votre vue de données sous forme de dimensions s’ils ne sont pas déjà présents.
+   Recherchez ces champs de schéma **[!UICONTROL Latitude]** et **[!UICONTROL Longitude]** (dans **[!UICONTROL Jeux de données d’événement]** > **[!UICONTROL placeContext]** > **[!UICONTROL geo]** > **[!UICONTROL _schema]**) et faites-les glisser dans votre vue de données en tant que dimensions s’ils ne sont pas déjà présents.
 
    Lorsque ces champs de schéma existent en tant que dimensions dans votre vue de données, leurs libellés de contexte sont automatiquement appliqués et la visualisation des cartes les utilise sans configuration supplémentaire.
 
@@ -119,15 +119,15 @@ Pour ajouter ces libellés de contexte :
 
    1. Dans la section **[!UICONTROL Dimensions]**, sélectionnez la dimension contenant les données de longitude.
 
-   1. Dans la section **[!UICONTROL Paramètres des composants]** du rail de droite, dans le champ **[!UICONTROL Libellés de contexte]**, commencez à saisir du `Longitude`, puis sélectionnez-le dans le menu déroulant.
+   1. Dans la section **[!UICONTROL Paramètres des composants]** du rail de droite, dans le champ **[!UICONTROL Libellés de contexte]**, commencez à saisir `Longitude`, puis sélectionnez-le dans le menu déroulant.
 
       ![Libellés contextuels de latitude et longitude](assets/map-context-labels-lat-long.png)
 
-   1. Répétez cette procédure pour ajouter le libellé de contexte **[!UICONTROL Latitude]** à la dimension contenant les données de latitude.
+   1. Répétez ce processus pour ajouter le libellé de contexte **[!UICONTROL Latitude]** à la dimension contenant les données de latitude.
 
-   1. (Facultatif) Par défaut, ces dimensions sont précises au niveau de la ville ou du code postal dans la visualisation de carte et affichent 2 décimales dans les rapports Workspace. Vous pouvez les ajuster pour qu’elles soient précises sur un seul mètre dans la visualisation de carte et pour afficher 5 décimales dans les rapports Workspace. Pour plus d&#39;informations sur l&#39;ajustement du niveau de précision, voir [Configurer des emplacements précis pour les cotes](#configure-precise-locations-for-dimensions).
+   1. (Facultatif) Par défaut, ces dimensions sont précises au niveau de la ville ou du code postal dans la visualisation de carte et affichent 2 décimales dans les rapports Workspace. Vous pouvez les ajuster pour qu’elles soient précises sur un seul mètre dans la visualisation de carte et pour afficher 5 décimales dans les rapports Workspace. Pour plus d’informations sur l’ajustement du niveau de précision, consultez [Configurer des emplacements précis pour les dimensions](#configure-precise-locations-for-dimensions).
 
-1. Sélectionnez **[!UICONTROL Enregistrer et continuer]** > **[!UICONTROL Enregistrer et terminer]**.
+1. Select **[!UICONTROL Enregistrer et continuer]** > **[!UICONTROL Enregistrer et terminer]**.
 
 #### Libellés de contexte requis pour les modèles géographiques
 
@@ -137,10 +137,10 @@ Vous trouverez ci-dessous les modèles et le libellé de contexte requis. Sans c
 
 | Nom du modèle | Libellé de contexte obligatoire |
 |---------|----------|
-| Pays géographiques | [!UICONTROL Géo : Pays géographique] |
-| Régions géographiques | [!UICONTROL Géo : Région géographique] |
-| Villes géographiques | [!UICONTROL Géo : Ville géographique] |
-| États américains géographiques | [!UICONTROL Géo : État géographique] |
+| Pays géographiques | [!UICONTROL Géolocalisation : Pays Géolocalisé] |
+| Régions géographiques | [!UICONTROL Géo : Région Géographique] |
+| Villes géographiques | [!UICONTROL Géolocalisation : Géolocalisation] |
+| États américains géographiques | [!UICONTROL Géolocalisation : État Géolocalisé] |
 | Géosegmentation - DMA États-Unis | [!UICONTROL Géo : Dma Géographique] |
 
 Pour ajouter ces libellés de contexte :
@@ -153,7 +153,7 @@ Pour ajouter ces libellés de contexte :
 
 1. (Sous condition) Si vous utilisez le SDK Web et que vous avez configuré les champs géographiques à renseigner dans votre flux de données, ou si vous utilisez le connecteur Source Analytics pour renseigner les données d’événement, les champs géographiques doivent déjà être disponibles dans votre schéma et renseignés avec les libellés de contexte appropriés.
 
-   Recherchez les champs de schéma appropriés, tels que **[!UICONTROL Ville]**, **[!UICONTROL Code postal]**, **[!UICONTROL État ou province]** (dans **[!UICONTROL Jeux de données d’événement]** > **[!UICONTROL placeContext]** > **[!UICONTROL geo]**), puis faites-les glisser dans votre vue de données en tant que dimensions s’ils ne sont pas déjà présents.
+   Recherchez les champs de schéma appropriés, tels que **[!UICONTROL Ville]**, **[!UICONTROL Code postal]**, **[!UICONTROL État ou province]** (dans **[!UICONTROL Jeux de données d’événement]** > **[!UICONTROL placeContext]** > **[!UICONTROL géo]**), puis faites-les glisser dans votre vue de données en tant que dimensions s’ils ne sont pas déjà présents.
 
    Lorsque ces champs de schéma existent en tant que dimensions dans votre vue de données, leurs libellés de contexte sont automatiquement appliqués et les modèles géographiques les utilisent sans configuration supplémentaire.
 
@@ -161,15 +161,15 @@ Pour ajouter ces libellés de contexte :
 
 1. (Conditionnel) Si vous souhaitez utiliser des dimensions personnalisées pour les données géographiques, vous pouvez configurer les libellés de contexte sur les champs personnalisés :
 
-   1. Sélectionnez la dimension qui contient les données du pays.
+   1. Select la dimension qui contient les données du pays.
 
-   1. Dans la section **[!UICONTROL Paramètres des composants]** du rail de droite, dans le champ **[!UICONTROL Libellés de contexte]**, commencez à saisir du `Geo Country`, puis sélectionnez-le dans le menu déroulant.
+   1. Dans la section **[!UICONTROL Paramètres des composants]** du rail de droite, dans le champ **[!UICONTROL Libellés de contexte]**, commencez à saisir `Geo Country`, puis sélectionnez-le dans le menu déroulant.
 
-      ![Libellés contextuels des modèles](assets/map-context-labels-templates.png)
+      ![Libellés de contexte de modèle](assets/map-context-labels-templates.png)
 
-   1. Répétez cette procédure pour ajouter le libellé de contexte **[!UICONTROL Géo : Région géographique]**, **[!UICONTROL Géo : Ville géographique]**, **[!UICONTROL Géo : État géographique]** et **[!UICONTROL Géo : Dma]** à chaque dimension contenant les données correspondantes.
+   1. Répétez ce processus pour ajouter le libellé de contexte **[!UICONTROL Géolocalisation : Région géographique]**, **[!UICONTROL Géolocalisation : Ville géographique]**, **[!UICONTROL Géolocalisation : État géographique]** et **[!UICONTROL Géolocalisation : Dma]** à chaque dimension contenant les données correspondantes.
 
-1. Sélectionnez **[!UICONTROL Enregistrer et continuer]** > **[!UICONTROL Enregistrer et terminer]**.
+1. Select **[!UICONTROL Enregistrer et continuer]** > **[!UICONTROL Enregistrer et terminer]**.
 
 ### Les pilotes graphiques doivent prendre en charge le rendu WebGL
 
@@ -181,12 +181,12 @@ La visualisation des cartes dans Customer Journey Analytics diffère de la visua
 
 | Fonctionnalité | Customer Journey Analytics | Adobe Analytics |
 |---------|----------|---------|
-| Source de données | Utilisez n’importe quel segment disponible dans votre vue de données comme source de données. | Propose les options suivantes : <ul><li>Lat./long. mobile</li><li>Dimension géographique <br/> représente les données de segmentation géographique relatives à l’emplacement du visiteur en fonction de son adresse IP. </li></ul> |
-| Précision | Pour les jeux de données avec une précision élevée, vous pouvez configurer les dimensions dans votre vue de données pour afficher jusqu’à 5 décimales. Cela permet à la visualisation de la carte d’être précise à moins d’un mètre. <p>Pour plus d’informations, voir [Configurer des emplacements précis pour les dimensions](#configure-precise-locations-for-dimensions).</p> | Les données sont exactes au niveau [!UICONTROL Pays], [!UICONTROL Région] et [!UICONTROL Ville]. (Elle n’atteint pas le niveau de la DMA ou du code postal.) |
-| Création d’un segment à partir d’une sélection | Créez un segment en fonction d’une zone spécifique que vous sélectionnez dans la visualisation de carte. <p>Pour plus d’informations, voir [Création d’un segment à partir de la visualisation des cartes](#create-a-segment-from-the-map-visualization).</p> | Créez un segment basé sur les données rapportées dans la visualisation des cartes en général. |
-| Création d’une audience à partir d’une sélection | Créez une audience basée sur une zone spécifique que vous sélectionnez dans la visualisation de carte. <p>Pour plus d’informations, voir [Création d’une audience à partir de la visualisation de carte](#create-an-audience-from-the-map-visualization). | Impossible de créer une audience à partir de la visualisation de carte. |
+| Source de données | Utilisez n’importe quel segment disponible dans votre vue de données comme source de données. | Propose les options suivantes : <ul><li>Lat./long. mobile</li><li>Dimension géographique<br/>Représente les données de segmentation géographique relatives à l’emplacement du visiteur en fonction de son adresse IP. </li></ul> |
+| Précision | Pour les jeux de données avec une précision élevée, vous pouvez configurer les dimensions dans votre vue de données pour afficher jusqu’à 5 décimales. Cela permet à la visualisation de la carte d’être précise à moins d’un mètre. <p>Pour plus d&#39;informations, consultez [Configurer des emplacements précis pour les dimensions](#configure-precise-locations-for-dimensions).</p> | Les données sont exactes au niveau [!UICONTROL Pays], [!UICONTROL Région] et [!UICONTROL Ville]. (Elle n’atteint pas le niveau de la DMA ou du code postal.) |
+| Création d’un segment à partir d’une sélection | Créez un segment en fonction d’une zone spécifique que vous sélectionnez dans la visualisation de carte. <p>Pour plus d’informations, voir [Créer un segment à partir de la visualisation des cartes](#create-a-segment-from-the-map-visualization).</p> | Créez un segment basé sur les données rapportées dans la visualisation des cartes en général. |
+| Création d’une audience à partir d’une sélection | Créez une audience basée sur une zone spécifique que vous sélectionnez dans la visualisation de carte. <p>Pour plus d’informations, voir [Création d’une audience à partir de la visualisation des cartes](#create-an-audience-from-the-map-visualization). | Impossible de créer une audience à partir de la visualisation de carte. |
 | Création d’une tendance à partir d’une sélection | Créez une visualisation sous forme de graphique en courbes de tendance en fonction d’une zone spécifique que vous sélectionnez dans la visualisation des cartes. <p>Pour plus d’informations, voir [Création d’un graphique en courbes de tendance à partir de la visualisation des cartes](#create-a-trended-line-chart-from-the-map-visualization). <!-- is this correct? --> | Impossible de créer une tendance à partir de la visualisation des cartes. |
-| Ajouter une répartition depuis une sélection | Ventilez un élément de dimension, une mesure, un segment ou une période spécifique dans une zone spécifique que vous sélectionnez dans la visualisation de carte. <p>Pour plus d’informations, voir [Ajouter une répartition à partir de la visualisation des cartes](#add-a-breakdown-from-the-map-visualization). | Impossible d’ajouter une répartition à partir de la visualisation des cartes. |
+| Ajouter une répartition depuis une sélection | Ventilez un élément de dimension, une mesure, un segment ou une période spécifique dans une zone spécifique que vous sélectionnez dans la visualisation de carte. <p>Pour plus d’informations, voir [Ajouter une répartition de la visualisation des cartes](#add-a-breakdown-from-the-map-visualization). | Impossible d’ajouter une répartition à partir de la visualisation des cartes. |
 
 ## Créer une visualisation de carte {#begin-building-map}
 
@@ -199,11 +199,11 @@ La visualisation des cartes dans Customer Journey Analytics diffère de la visua
 
 <!-- markdownlint-enable MD034 -->
 
-1. Sélectionnez l’icône [!UICONTROL **Visualisations**] dans le rail de gauche, puis faites glisser la visualisation **[!UICONTROL Map]** ![Map](/help/assets/icons/Globe.svg) dans un panneau contenant un tableau à structure libre.
+1. Select l’icône [!UICONTROL **Visualisations**] dans le rail de gauche, puis faites glisser la visualisation **[!UICONTROL Map]** ![Map](/help/assets/icons/Globe.svg) dans un panneau contenant un tableau à structure libre.
 
    Ou
 
-   Ajoutez une visualisation de carte de l’une des manières décrites dans la section [Ajouter des visualisations à un panneau](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel) de la [Vue d’ensemble des visualisations](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md).
+   Ajoutez une visualisation de carte de l’une des manières décrites dans la section [Ajouter des visualisations à un panneau](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel) de l’aperçu des visualisations[3&rbrace;.](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md)
 
    ![Configuration de la carte](assets/map-configuration.png){width="50%"}
 
@@ -213,14 +213,14 @@ La visualisation des cartes dans Customer Journey Analytics diffère de la visua
 
      >[!IMPORTANT]
      >
-     >Si vous choisissez une mesure à laquelle une [attribution](/help/data-views/component-settings/attribution.md#attribution-models) est appliquée, la même attribution est appliquée aux paires de latitude et de longitude dans la fenêtre d’affichage actuelle de la visualisation de carte.
+     >Si vous choisissez une mesure à laquelle une [attribution est appliquée](/help/data-views/component-settings/attribution.md#attribution-models), la même attribution est appliquée aux paires de latitude et de longitude dans la fenêtre d’affichage actuelle de la visualisation de carte.
      >
 
      <!-- Only choose metrics that use Last Touch as the [attribution model](/help/data-views/component-settings/attribution.md#attribution-models) (this is the default attribution model for all metrics). Choosing a metric that has an attribution model other than Last Touch results in inaccurate map data, because attribution is applied to the latitude and longitude pairs. -->
 
    * **[!UICONTROL Ajouter un segment]** : (facultatif) dans la liste déroulante de segments, sélectionnez un segment. Vous pouvez également faire glisser un segment depuis la liste des segments.
 
-   Vous pouvez mettre à jour ces informations une fois la visualisation créée en sélectionnant l’icône Modifier ![Modifier](/help/assets/icons/Edit.svg) dans l’en-tête de la visualisation.
+   Vous pouvez mettre à jour ces informations une fois la visualisation créée en sélectionnant l’icône Modifier ![Modifier](/help/assets/icons/Edit.svg) dans l’en-tête de visualisation.
 
 1. Sélectionnez la **[!UICONTROL Version]**.
 
@@ -228,7 +228,7 @@ La visualisation des cartes dans Customer Journey Analytics diffère de la visua
 
    ![](assets/map-visualization.png)
 
-1. Continuez avec [Visualisation d’une carte](#view-a-map-visualization) et [Configuration des paramètres de visualisation](#configure-visualization-settings).
+1. Continuez avec [Afficher une visualisation de carte](#view-a-map-visualization) et [Configurer les paramètres de visualisation](#configure-visualization-settings).
 
 ## Visualisation Carte
 
@@ -236,13 +236,13 @@ La visualisation des cartes dans Customer Journey Analytics diffère de la visua
 
 1. Dans la visualisation des cartes d’Analysis Workspace, effectuez l’une des opérations suivantes :
 
-   * **Zoom avant** : Vous pouvez effectuer un zoom avant sur la carte pour agrandir certaines zones de l’une des manières suivantes :
+   * **Zoom avant** : vous pouvez effectuer un zoom avant sur la carte pour agrandir certaines zones de l’une des manières suivantes :
 
      * Double-cliquez sur la carte avec la souris.
 
      * Utilisez la roulette de défilement de la souris ou une action similaire sur le trackpad.
 
-     * Sélectionnez l’icône plus ![icône de zoom avant](assets/map-zoomin-icon.png) dans la visualisation de la carte.
+     * Select l’icône plus ![icône de zoom avant](assets/map-zoomin-icon.png) dans la visualisation carte.
 
      La carte effectue un zoom en conséquence. La dimension requise (pays > État > ville) est automatiquement mise à jour en fonction du niveau de zoom.
 
@@ -252,21 +252,21 @@ La visualisation des cartes dans Customer Journey Analytics diffère de la visua
 
      * Utilisez la roulette de défilement de la souris ou une action similaire sur le trackpad.
 
-     * Sélectionnez l’icône moins ![icône de zoom arrière](assets/map-zoomout-icon.png) dans la visualisation de la carte.
+     * Select l’icône moins ![icône de zoom arrière](assets/map-zoomout-icon.png) dans la visualisation carte.
 
      La carte effectue un zoom en conséquence. La dimension requise (pays > État > ville) est automatiquement mise à jour en fonction du niveau de zoom.
 
-   * **Rotation** : vous pouvez faire pivoter la carte en 2D ou 3D en maintenant la touche [!UICONTROL Ctrl] enfoncée et en faisant glisser la carte avec la souris.
+   * **Rotation** : vous pouvez faire pivoter la carte en 2D ou 3D en maintenant la touche [!UICONTROL Ctrl] enfoncée tout en faisant glisser la carte avec la souris.
 
-     Pour réinitialiser la carte à son alignement nord d’origine, sélectionnez l’icône compass ![icône compass](assets/map-compass-icon.png).
+     Pour réinitialiser la carte à son alignement nord d&#39;origine, sélectionnez l&#39;icône compass ![icône compass](assets/map-compass-icon.png).
 
    * **Outil de sélection** : vous pouvez sélectionner une zone de la carte pour [créer un segment](#create-a-segment-from-the-map-visualization), [créer une tendance](#create-a-trended-line-chart-from-the-map-visualization) ou [ajouter une répartition](#add-a-breakdown-from-the-map-visualization).
 
-     Cliquez sur l’outil de sélection ![icône de mappage de la sélection](assets/map-selection-icon.png), puis faites glisser la souris pour sélectionner la zone souhaitée.
+     Cliquez sur l’icône de l’outil de sélection ![mapper la sélection](assets/map-selection-icon.png), puis faites glisser votre souris pour sélectionner la zone souhaitée.
 
    * **Comparer** : vous pouvez comparer plusieurs visualisations de carte dans le même projet en les plaçant côte à côte.
 
-   * **Afficher des comparaisons période par période (par exemple, année par année)** :
+   * **Afficher les comparaisons période par période (par exemple année par année)** :
 
      * Afficher les nombres négatifs.
 
@@ -276,7 +276,7 @@ La visualisation des cartes dans Customer Journey Analytics diffère de la visua
 
      * Une palette de couleurs verte et rouge indique positif et négatif.
 
-   * **Paramètres de visualisation supplémentaires** : sélectionnez l’icône Paramètres ![Paramètre](/help/assets/icons/Setting.svg) dans l’en-tête de visualisation pour afficher les paramètres supplémentaires pour la visualisation de la carte. Pour plus d’informations, voir [Configurer les paramètres de visualisation](#configure-visualization-settings).
+   * **Paramètres de visualisation supplémentaires** : Select de l’icône Paramètres ![Paramétrage](/help/assets/icons/Setting.svg) dans l’en-tête de visualisation pour afficher les paramètres supplémentaires pour la visualisation de la carte. Pour plus d’informations, voir [Configurer les paramètres de visualisation](#configure-visualization-settings).
 
 1. **Enregistrer** le projet pour enregistrer tous les paramètres des cartes (coordonnées, zoom, rotation).
 1. (Facultatif) Le tableau à structure libre situé sous la visualisation peut être renseigné en faisant glisser les dimensions et mesures d’emplacement depuis le rail de gauche.
@@ -295,11 +295,11 @@ Pour configurer les paramètres de la visualisation des cartes :
    | --- |--- |--- |
    | **[!UICONTROL Type de carte]** | | |
    | | **[!UICONTROL Bulles]** | Représente les événements à l’aide de bulles. Un graphique en bulles est un graphique à plusieurs variables à mi-chemin entre un graphique de dispersion et un graphique à zones proportionnelles. Il s’agit de l’affichage par défaut. |
-   | | **[!UICONTROL Carte thermique]** | Représente les événements à l’aide d’une carte thermique. Une carte thermique est une représentation graphique des données où les valeurs individuelles contenues dans une matrice sont représentées sous la forme de couleurs. |
+   | | **[!UICONTROL Carte Thermique]** | Représente les événements à l’aide d’une carte thermique. Une carte thermique est une représentation graphique des données où les valeurs individuelles contenues dans une matrice sont représentées sous la forme de couleurs. |
    | **[!UICONTROL Styles]** | | |
    | | **[!UICONTROL Thème de couleur]** | Affiche le jeu de couleurs pour la carte thermique et les bulles. Vous avez le choix entre Corail, Rouges, Verts ou Bleus. La valeur par défaut est Corail. |
    | | **[!UICONTROL Style de carte]** | Vous avez le choix entre De base, Rues, Lumineux, Clair, Foncé et Satellite. |
-   | | **[!UICONTROL Rayon du cluster]** | Regroupe les points de données qui se trouvent dans le nombre spécifié de pixels. La valeur par défaut est de 50.<p>Cette option est disponible uniquement lorsque **[!UICONTROL Bulles]** est sélectionné comme **[!UICONTROL Type de carte]**.</p> |
+   | | **[!UICONTROL Rayon du cluster]** | Regroupe les points de données qui se trouvent dans le nombre spécifié de pixels. La valeur par défaut est de 50.<p>Cette option est disponible uniquement lorsque **[!UICONTROL Bulles]** est sélectionné comme **[!UICONTROL type de carte]**.</p> |
    | | **[!UICONTROL Valeur maximale personnalisée]** | Permet de modifier le seuil de la valeur maximale pour la carte. L’ajustement de cette valeur ajuste l’échelle des valeurs des bulles ou de la carte thermique (couleur et taille) par rapport à la valeur maximale personnalisée que vous avez définie. |
    | | **[!UICONTROL Afficher les annotations]** | Affiche les annotations effectuées pour cette visualisation. |
    | | **[!UICONTROL Masquer le titre]** | Masque le titre de la visualisation. |
@@ -310,35 +310,35 @@ Si vous disposez de jeux de données personnalisés avec une précision élevée
 
 1. Dans Customer Journey Analytics, sélectionnez **[!UICONTROL Gestion des données]** > **[!UICONTROL Vues de données]**.
 
-1. Sélectionnez la vue de données qui contient les dimensions que vous souhaitez configurer pour utiliser des emplacements plus précis.
+1. Select la vue de données qui contient les dimensions que vous souhaitez configurer pour utiliser des emplacements plus précis.
 
 1. Dans la vue de données, sélectionnez l’onglet **[!UICONTROL Composants]**.
 
-1. Sélectionnez les dimensions que vous utilisez pour la latitude et la longitude que vous souhaitez configurer. Pour plus d’informations sur les dimensions que vous utilisez, voir [Libellés de contexte obligatoires pour la latitude et la longitude dans la visualisation de la carte](#required-context-labels-for-latitude-and-longitude-in-the-map-visualization).
+1. Select les dimensions que vous utilisez pour la latitude et la longitude que vous souhaitez configurer. Pour plus d’informations sur les dimensions que vous utilisez, consultez [Libellés de contexte requis pour la latitude et la longitude dans la visualisation des cartes](#required-context-labels-for-latitude-and-longitude-in-the-map-visualization).
 
 1. Configurez le niveau de précision de la dimension :
 
-   1. La dimension à configurer étant toujours sélectionnée, développez la section **[!UICONTROL Format]** dans le rail de droite.
+   1. La dimension que vous souhaitez configurer étant toujours sélectionnée, développez la section **[!UICONTROL Format]** dans le rail de droite.
 
       ![élément de dimension sélectionné avec la section format développée](assets/map-dimension-format.png)
 
    1. Dans le champ **[!UICONTROL Nombre de décimales]**, modifiez le nombre de décimales pour refléter le niveau de précision souhaité :
 
-      * **0:** Précise au niveau de la grande région ou du pays dans la visualisation de la carte. Affiche 0 décimale dans les rapports Workspace.
+      * **0:** Précis au niveau de la grande région ou du pays dans la visualisation de la carte. Affiche 0 décimale dans les rapports Workspace.
 
-      * **1:** Précise au niveau de la région ou de la grande ville dans la visualisation de la carte.  Affiche une décimale dans les rapports Workspace.
+      * **1:** Précis au niveau de la région ou de la grande ville dans la visualisation de la carte.  Affiche une décimale dans les rapports Workspace.
 
-      * **2:** Précis au niveau de la ville ou du code postal dans la visualisation de la carte. Affiche 2 décimales dans les rapports Workspace.
+      * **2:** Précis au niveau de la ville ou du code postal dans la visualisation de carte. Affiche 2 décimales dans les rapports Workspace.
 
         Il s’agit de la sélection par défaut.
 
-      * **3:** Précise au niveau de la très petite ville ou du quartier dans la visualisation de la carte. Affiche 3 décimales dans les rapports Workspace.
+      * **3:** Précis au niveau de la très petite ville ou du quartier dans la visualisation de la carte. Affiche 3 décimales dans les rapports Workspace.
 
-      * **4:** Précise à une parcelle de terrain ou un niveau de bâtiment spécifique dans la visualisation de la carte. Affiche 4 décimales dans les rapports Workspace.
+      * **4:** Précis à une parcelle de terrain ou à un niveau de bâtiment spécifique dans la visualisation de la carte. Affiche 4 décimales dans les rapports Workspace.
 
-      * **5:** Précise à un seul mètre dans la visualisation de la carte. Affiche 5 décimales dans les rapports Workspace.
+      * **5:** Précis à un seul mètre dans la visualisation de carte. Affiche 5 décimales dans les rapports Workspace.
 
-1. Sélectionnez **[!UICONTROL Enregistrer et continuer]** > **[!UICONTROL Enregistrer et terminer]**.
+1. Select **[!UICONTROL Enregistrer et continuer]** > **[!UICONTROL Enregistrer et terminer]**.
 
 ## Création d’un segment à partir de la visualisation des cartes {#map-create-segment}
 
@@ -350,9 +350,9 @@ Pour créer un segment à partir de la visualisation des cartes :
 
 1. Effectuez l’une des opérations suivantes :
 
-   * **Pour créer un segment à partir de tout ce qui est actuellement affiché dans la carte :** cliquez avec le bouton droit de la souris n’importe où sur la carte, puis sélectionnez **[!UICONTROL Créer un segment à partir de la vue actuelle]**.
+   * **Pour créer un segment à partir de tout ce qui est actuellement affiché dans la carte :** Cliquez avec le bouton droit n’importe où sur la carte, puis sélectionnez **[!UICONTROL Créer un segment à partir de la vue actuelle]**.
 
-   * **Pour créer un segment pour une zone plus spécifique de la carte :** cliquez sur l’outil de sélection ![icône de sélection de carte](assets/map-selection-icon.png), faites glisser votre souris pour sélectionner la zone souhaitée, puis sélectionnez **[!UICONTROL Créer un segment à partir de la sélection]**.
+   * **Pour créer un segment pour une zone plus spécifique de la carte :** Cliquez sur l’icône de l’outil de sélection ![Sélection de carte](assets/map-selection-icon.png), faites glisser votre souris pour sélectionner la zone souhaitée, puis sélectionnez **[!UICONTROL Créer un segment à partir de la sélection]**.
 
 1. Utilisez le créateur de segments pour définir le nouveau segment. Pour plus d’informations, voir [Créateur de segments](/help/components/segments/seg-builder.md).
 
@@ -366,11 +366,11 @@ Pour créer une audience à partir de la visualisation de carte :
 
 1. Effectuez l’une des opérations suivantes :
 
-   * **Pour créer une audience à partir de tout ce qui est actuellement affiché sur la carte** cliquez avec le bouton droit n’importe où sur la carte, puis sélectionnez **[!UICONTROL Créer une audience à partir de la vue actuelle]**.
+   * **Pour créer une audience à partir de tout ce qui est actuellement affiché sur la carte :** Cliquez avec le bouton droit n&#39;importe où sur la carte, puis sélectionnez **[!UICONTROL Créer une audience à partir de la vue actuelle]**.
 
-   * **Pour créer une audience pour une zone plus spécifique de la carte :** cliquez sur l’outil de sélection ![icône de sélection de carte](assets/map-selection-icon.png), faites glisser votre souris pour sélectionner la zone souhaitée, puis sélectionnez **[!UICONTROL Créer une audience à partir de la sélection]**.
+   * **Pour créer une audience pour une zone plus spécifique de la carte :** Cliquez sur l&#39;icône de l&#39;outil de sélection ![Sélection de carte](assets/map-selection-icon.png), faites glisser votre souris pour sélectionner la zone souhaitée, puis sélectionnez **[!UICONTROL Créer une audience à partir de la sélection]**.
 
-1. Utilisez le créateur d’audiences pour définir la nouvelle audience. Pour plus d’informations, voir [Créateur d’audiences](/help/components/audiences/publish.md#audience-builder) dans [Création et publication d’audiences](/help/components/audiences/publish.md)
+1. Utilisez le créateur d’audiences pour définir la nouvelle audience. Pour plus d’informations, voir [Créateur d’audiences](/help/components/audiences/publish.md#audience-builder) dans [Créer et publier des audiences](/help/components/audiences/publish.md)
 
 ## Créer un graphique en courbes de tendance à partir de la visualisation des cartes
 
@@ -382,9 +382,9 @@ Pour créer un graphique en courbes de tendance à partir de la visualisation de
 
 1. Effectuez l’une des opérations suivantes :
 
-   * **Pour créer un graphique en courbes de tendance à partir de tout ce qui est actuellement affiché sur la carte** cliquez avec le bouton droit n’importe où sur la carte, puis sélectionnez **[!UICONTROL Tendance dans la vue actuelle]**.
+   * **Pour créer un graphique linéaire de tendance à partir de tout ce qui est actuellement affiché sur la carte :** Cliquez avec le bouton droit n&#39;importe où sur la carte, puis sélectionnez **[!UICONTROL Tendance à partir de la vue actuelle]**.
 
-   * **Pour créer un graphique en courbes de tendance pour une zone plus spécifique de la carte :** cliquez sur l’outil de sélection ![icône de sélection de carte](assets/map-selection-icon.png), faites glisser votre souris pour sélectionner la zone souhaitée, puis sélectionnez **[!UICONTROL Tendance]**.
+   * **Pour créer un graphique en courbes de tendance pour une zone plus spécifique de la carte :** Cliquez sur l&#39;icône de sélection de l&#39;outil de sélection ![carte](assets/map-selection-icon.png), faites glisser votre souris pour sélectionner la zone souhaitée, puis sélectionnez **[!UICONTROL Tendance]**.
 
    Une visualisation linéaire est créée qui comprend une ligne de tendance. Pour plus d’informations sur cette visualisation, voir [Ligne](/help/analysis-workspace/visualizations/line.md).
 

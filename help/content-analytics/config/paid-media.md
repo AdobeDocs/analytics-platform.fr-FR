@@ -34,12 +34,12 @@ Les six jeux de données de résumé sont créés par défaut. Le remplissage de
 Consultez le tableau ci-dessous pour obtenir un aperçu des jeux de données de résumé avec les informations suivantes :
 
 * Nom du jeu de données de résumé, suffixe du composant, entité (et répartitions).
-* Les jeux de données renseignés ![coche](/help/assets/icons2/Checkmark.svg) pour les réseaux suivants :
+* Les jeux de données renseignés ![Coche](/help/assets/icons2/Checkmark.svg) pour les réseaux suivants :
   * ![MetaSolid](/help/assets/icons2/MetaSolid.svg) Meta
   * ![GoogleAdsMulti](/help/assets/icons2/GoogleAdsMulti.svg) Google
   * ![PinterestMulti](/help/assets/icons2/PinterestMulti.svg) Pinterest
   * ![Snapchat](/help/assets/icons2/Snapchat.svg) Snapchat
-  * ![](/help/assets/icons2/TikTok.svg) TikTok
+  * ![TikTok](/help/assets/icons2/TikTok.svg) TikTok
 
     >[!AVAILABILITY]
     >
@@ -49,14 +49,14 @@ Consultez le tableau ci-dessous pour obtenir un aperçu des jeux de données de 
 
 * Ce que représente chaque ligne dans un jeu de données de résumé.
 
-| Résumé du jeu de données <br/>`Component suffix`<br/>*de l’entité (répartitions)* | ![MetaMulti](/help/assets/icons2/MetaSolid.svg) | ![GoogleAdsMulti](/help/assets/icons2/GoogleAdsMulti.svg) | ![PinterestMulti](/help/assets/icons2/PinterestMulti.svg) | ![Snapchat](/help/assets/icons2/Snapchat.svg) | ![](/help/assets/icons2/TikTok.svg) | Chaque ligne représente |
+| Jeu de données récapitulatif <br/>`Component suffix`<br/>*Entité (répartitions)* | ![MetaMulti](/help/assets/icons2/MetaSolid.svg) | ![GoogleAdsMulti](/help/assets/icons2/GoogleAdsMulti.svg) | ![PinterestMulti](/help/assets/icons2/PinterestMulti.svg) | ![Snapchat](/help/assets/icons2/Snapchat.svg) | ![TikTok](/help/assets/icons2/TikTok.svg) | Chaque ligne représente |
 |---|:---:|:---:|:---:|:---:|:---:|---|
-| **Résumé de l’annonce publicitaire**<br/>`\| Ad Summary`<br/>* Annonce publicitaire (aucun)* | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes d’une publicité sans répartition démographique ou géographique. |
-| **Démonstration publicitaire**<br/> `ad.demographics`<br/>`\| Ad Demo`<br/>*Publicité (âge, sexe)* | ![Coche](/help/assets/icons2/Checkmark.svg) | | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes d’une publicité<br/>ventilées par âge et par sexe. |
-| **Ad Geo**<br/>`\| Ad Geo`<br/>* Ad (pays, région)* | ![Coche](/help/assets/icons2/Checkmark.svg) | | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes d’une publicité<br/>ventilées par pays et par région. |
-| **Experience Placement**<br/>`\| Experience Placement`<br/>* Experience (plateforme, position)* | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes associées<br/>à l’expérience créative d’une publicité, <br/>ventilées par plateforme et position. |
-| **Résumé des ressources**<br/>`\| Asset Summary`</br>* Ressource (aucune)* | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | | | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes au niveau des ressources<br/>dans le contexte de l’annonce ou de la campagne<br/>sans répartition démographique ou géographique. |
-| **Assets Demo**<br/>`\| Asset Demo`<br/>* Asset (âge, sexe)* | ![Coche](/help/assets/icons2/Checkmark.svg) | | | | | Performances quotidiennes au niveau des ressources <br/> contexte de publicité/campagne<br/>ventilées par âge et par sexe. |
+| **Résumé de la publicité**<br/>`\| Ad Summary`<br/>* Publicité (aucune)* | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes d’une publicité sans répartition démographique ou géographique. |
+| **Démo Publicitaire**<br/> `ad.demographics`<br/>`\| Ad Demo`<br/>*Ad (âge, sexe)* | ![Coche](/help/assets/icons2/Checkmark.svg) | | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes d&#39;une publicité<br/>ventilées par âge et par sexe. |
+| **Zone géographique de la publicité**<br/>`\| Ad Geo`<br/>* Publicité (pays, région)* | ![Coche](/help/assets/icons2/Checkmark.svg) | | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes d&#39;une publicité<br/>ventilées par pays et par région. |
+| **Emplacement d’expérience**<br/>`\| Experience Placement`<br/>* Expérience (plateforme, position)* | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes associées<br/>à l’expérience créative d’une publicité,<br/>ventilées par plateforme et position. |
+| **Résumé des ressources**<br/>`\| Asset Summary`</br>* Ressource (aucune)* | ![Coche](/help/assets/icons2/Checkmark.svg) | ![Coche](/help/assets/icons2/Checkmark.svg) | | | ![Coche](/help/assets/icons2/Checkmark.svg) | Performances quotidiennes au niveau des ressources<br/>dans le contexte de la publicité/campagne<br/>sans répartition démographique ou géographique. |
+| **Démo Assets**<br/>`\| Asset Demo`<br/>* Ressource (âge, sexe)* | ![Coche](/help/assets/icons2/Checkmark.svg) | | | | | Performances quotidiennes au niveau des ressources<br/>dans le contexte de la publicité/campagne<br/>ventilées par âge et par sexe. |
 
 Ce tableau décrit la couverture du jeu de données, et ne garantit pas qu’un réseau particulier renseigne chaque mesure ou champ de métadonnées. Vérifiez les champs nécessaires à votre analyse. Un champ non disponible ou une répartition non prise en charge n’est pas identique à une valeur nulle mesurée pour un champ.
 
@@ -168,11 +168,11 @@ Pour configurer ces rapports, incluez les jeux de données de résumé de média
 
 | Option de tracking | Considérations |
 |---|---|
-| Meta Ads | Configurez les paramètres d’URL de destination à l’aide d’identifiants dynamiques tels que `campaign.id`, `adset.id` et `ad.id`, le cas échéant. Capturez les valeurs résolues sur votre site web. L’activation du connecteur n’ajoute pas automatiquement ces paramètres à vos URL de publicité. |
+| Meta Ads | Configurez les paramètres d’URL de destination à l’aide d’identifiants dynamiques tels que `campaign.id`, `adset.id` et `ad.id`, lorsqu’ils sont pris en charge. Capturez les valeurs résolues sur votre site web. L’activation du connecteur n’ajoute pas automatiquement ces paramètres à vos URL de publicité. |
 | Google Ads | |
 | Ressources individuelles | La création de rapports au niveau des ressources pour les résultats en aval nécessite un identifiant capturé qui mappe à la ressource spécifique associée au clic. Un paramètre d’URL personnalisé peut prendre en charge cette fonction lorsque le format d’annonce autorise le suivi spécifique aux ressources. Un identifiant d’annonce publicitaire ne peut pas distinguer plusieurs ressources dans une annonce publicitaire et un paramètre de ressource statique appliqué à une annonce publicitaire multi-ressources entière n’identifie pas la ressource associée au clic. |
 
-Dans Analysis Workspace, utilisez les mesures **[!UICONTROL Résumé de l’annonce]** pour les comparaisons de campagnes ou d’annonces et les mesures **[!UICONTROL Résumé des ressources]** pour les comparaisons de ressources prises en charge. Appliquez un modèle d’attribution et un intervalle de recherche en amont aux mesures de conversion sur site qui reflètent votre question de création de rapports.
+Dans Analysis Workspace, utilisez les mesures **[!UICONTROL Résumé des annonces]** pour les comparaisons de campagnes ou d’annonces et **[!UICONTROL Résumé des ressources]** pour les comparaisons de ressources prises en charge. Appliquez un modèle d’attribution et un intervalle de recherche en amont aux mesures de conversion sur site qui reflètent votre question de création de rapports.
 
 Tenez compte des éléments suivants :
 
@@ -193,14 +193,14 @@ Paramètre utilisé pour cette comparaison : `utm_id=120218706543980215`. Les au
 
 Si l’URL est capturée dans les données d’événement de site web et que les jeux de données d’événement de site web et de médias achetés font partie de la même connexion Customer Journey Analytics :
 
-1. Identifiez la campagne. Utilisez un champ dérivé pour lire les `utm_id` à partir de l’URL et mapper la valeur à l’identifiant de campagne correspondant dans les données de médias achetés.
-1. Regroupez les dimensions correspondantes. Dans la vue de données, ajoutez la dimension de campagne du site web à la `Summary Data Group` de la dimension de campagne payante, en conservant tous les membres existants.
-1. Comparez les dépenses et les commandes. Dans Analysis Workspace, utilisez la dimension de campagne groupée comme lignes d’un tableau à structure libre. Ajoutez `Ad Summary` dépenses et les `Orders` de site web sous forme de colonnes. Définissez le modèle d’attribution et l’intervalle de recherche en amont pour `Orders`.
+1. Identifiez la campagne. Utilisez un champ dérivé pour lire `utm_id` à partir de l’URL et mapper la valeur à l’identifiant de campagne correspondant dans les données de médias achetés.
+1. Regroupez les dimensions correspondantes. Dans la vue de données, ajoutez la dimension de campagne du site web à la dimension de campagne payante `Summary Data Group`, en conservant tous les membres existants.
+1. Comparez les dépenses et les commandes. Dans Analysis Workspace, utilisez la dimension de campagne groupée comme lignes d’un tableau à structure libre. Ajoutez `Ad Summary` dépenses et site web `Orders` en tant que colonnes. Définissez le modèle d’attribution et l’intervalle de recherche en amont pour `Orders`.
 
 
 Le tableau à structure libre affiche les dépenses liées au réseau publicitaire ainsi que les commandes de site web attribuées à chaque campagne. Deux campagnes avec des dépenses publicitaires similaires ont des nombres différents d’actions de site web attribuées en aval. Utilisez cette comparaison pour identifier les campagnes et les expériences de page de destination à des fins d’enquête ou de test plus approfondi, plutôt que d’évaluer les performances à partir des seules mesures publicitaires.
 
-L’exemple utilise un identifiant de campagne, mais la même approche peut utiliser des identifiants de groupe publicitaire, d’annonce ou de ressource lors de la capture de valeurs correspondantes. Les attributs Content Analytics, tels que **[!UICONTROL Couleurs de premier plan des ressources]**, vous permettent de comparer les caractéristiques créatives aux performances des médias achetés. Avec le suivi spécifique aux ressources et les dimensions d’attributs correspondantes configurées sur les deux sources, vous pouvez étendre cette comparaison aux commandes de sites web attribuées et utiliser les résultats pour guider les tests créatifs.
+L’exemple utilise un identifiant de campagne, mais la même approche peut utiliser des identifiants de groupe publicitaire, d’annonce ou de ressource lors de la capture de valeurs correspondantes. Les attributs Content Analytics, tels que **[!UICONTROL Couleurs de premier plan de la ressource]**, vous permettent de comparer les caractéristiques créatives aux performances des médias achetés. Avec le suivi spécifique aux ressources et les dimensions d’attributs correspondantes configurées sur les deux sources, vous pouvez étendre cette comparaison aux commandes de sites web attribuées et utiliser les résultats pour guider les tests créatifs.
 
 #### Combiner les performances des ressources avec les données web
 
@@ -208,4 +208,4 @@ Si vous souhaitez générer des rapports et des analyses sur les performances de
 
 Ce paramètre personnalisé est ajouté à l’URL de votre page de destination. Par exemple : https://www.example.com/home.html?utm_content=120241705099850539%2Caca_asset_id%3D9999999%2Caca_placement%3DFacebook_Desktop_Feed&aca_id_2=8888888&utm_medium=paid&utm_source=fb&utm_id=120241705099830539&utm_term=120241705099840539&utm_campaign=120241705099830539
 
-Vous disposez désormais d’une relation entre une ressource sur une page et vos données de médias achetés. Utilisez cette relation dans Analysis Workspace pour voir comment les métadonnées des ressources Content Analytics (par exemple, **[!UICONTROL Couleurs de premier plan des ressources]**) contribuent au succès des campagnes de médias achetés.
+Vous disposez désormais d’une relation entre une ressource sur une page et vos données de médias achetés. Utilisez cette relation dans Analysis Workspace pour voir comment les métadonnées des ressources Content Analytics (par exemple, **[!UICONTROL Couleurs de premier plan des ressources]**) contribuent au succès des campagnes de médias payants.

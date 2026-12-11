@@ -55,7 +55,7 @@ Prenons l’exemple d’un tableau à structure libre dont les colonnes de dimen
 
 Voici comment apparaît ce tableau dans Analysis Workspace :
 
-![Exemple multidimension](assets/multi-dim-example.png)
+![Exemple multidimensionnel](assets/multi-dim-example.png)
 
 ## Ajouter plusieurs colonnes de dimension
 
@@ -63,17 +63,17 @@ Vous pouvez ajouter plusieurs colonnes de dimension une par une ou en bloc.
 
 1. Dans Analysis Workspace, créez un tableau à structure libre.
 
-   Pour plus d’informations, voir [Ajouter des visualisations à un panneau](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel) dans [Présentation des visualisations](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md).
+   Pour plus d’informations, voir [Ajouter des visualisations à un panneau](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#add-visualizations-to-a-panel) dans la [Vue d’ensemble des visualisations](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md).
 
 1. Ajoutez des dimensions au tableau à structure libre. Vous pouvez ajouter des dimensions une par une ou vous pouvez ajouter plusieurs dimensions à la fois.
 
-   * Faites glisser les dimensions une par une dans le tableau à structure libre. Placez des colonnes de dimension supplémentaires à gauche ou à droite des colonnes de dimension existantes dans le tableau. Une ligne verticale bleue **[!UICONTROL Ajouter]** indique l’emplacement de création de la colonne.
+   * Faites glisser les dimensions une par une dans le tableau à structure libre. Placez des colonnes de dimension supplémentaires à gauche ou à droite des colonnes de dimension existantes dans le tableau. Une ligne verticale bleue **[!UICONTROL Ajouter]** indique l&#39;emplacement où la nouvelle colonne sera créée.
 
      ![Faire glisser des dimensions individuelles](assets/dimensions-add-individually.png)
 
-   * Sélectionnez jusqu’à 5 dimensions dans le menu des composants et faites-les glisser dans le tableau à structure libre. Les dimensions sont ajoutées au tableau de gauche à droite dans l’ordre dans lequel vous les sélectionnez.
+   * Select jusqu’à 5 dimensions dans le menu des composants et faites-les glisser dans le tableau à structure libre. Les dimensions sont ajoutées au tableau de gauche à droite dans l’ordre dans lequel vous les sélectionnez.
 
-     Pour sélectionner plusieurs dimensions, maintenez la touche ***Commande*** (sous Mac) ou la touche ***Ctrl*** enfoncée (sous Windows).
+     Pour sélectionner plusieurs dimensions, maintenez la touche ***Commande*** (sur Mac) ou la touche ***Ctrl*** (sur Windows) enfoncée.
 
      ![Faire glisser plusieurs dimensions](assets/dimensions-add-multiple.png)
 
@@ -83,7 +83,7 @@ Vous pouvez ajouter plusieurs colonnes de dimension une par une ou en bloc.
 
 Vous pouvez appliquer un filtrage et un tri aux colonnes d’un tableau à structure libre. Vous pouvez trier les données d’un tableau à structure libre selon n’importe quelle colonne, qu’il s’agisse de dimensions ou de mesures. Vous pouvez même trier par plusieurs colonnes en même temps.
 
-Pour plus d’informations, voir [Filtrer et trier les tableaux à structure libre](/help/analysis-workspace/visualizations/freeform-table/filter-and-sort.md).
+Pour plus d&#39;informations, voir [Filtrer et trier les tableaux à structure libre](/help/analysis-workspace/visualizations/freeform-table/filter-and-sort.md).
 
 ## Plusieurs colonnes et répartitions de dimension
 
@@ -103,11 +103,11 @@ Plusieurs colonnes de dimension vous permettent d’effectuer les opérations su
 
 * Incluez les éléments de dimension dans des lignes concaténées uniquement lorsque les éléments de dimension s’appliquent à chaque colonne de dimension du tableau. Pour ce faire, utilisez le filtre de colonne pour désélectionner le paramètre **[!UICONTROL Inclure « Aucune valeur »]** sur chaque colonne de dimension.
 
-  Pour plus d’informations, voir [Tri des tableaux sur plusieurs colonnes (tri avancé)](#sort-tables-by-multiple-columns-advanced-sorting).
+  Pour plus d&#39;informations, voir [Trier les tableaux en fonction de plusieurs colonnes (tri avancé)](#sort-tables-by-multiple-columns-advanced-sorting).
 
 * Triez les données en fonction de plusieurs colonnes de dimensions et de mesures pour afficher davantage de données personnalisées.
 
-  Pour plus d’informations, voir [Tri des tableaux en fonction de plusieurs colonnes (tri avancé)](#sort-tables-by-multiple-columns-advanced-sorting)
+  Pour plus d&#39;informations, voir [Trier les tableaux en fonction de plusieurs colonnes (tri avancé)](#sort-tables-by-multiple-columns-advanced-sorting)
 
 Les répartitions vous permettent de :
 
@@ -123,7 +123,7 @@ De plus, vous pouvez ajouter plusieurs colonnes de dimension dans une répartiti
 
 <!-- Add a screenshot of a breakdown with multiple cllumns, then add this sentence: "For example, you can break down the first dimension item in this table by a new concatenated dimension item that shows..." -->
 
-Pour plus d’informations sur l’ajout d’une répartition, voir [Répartition des dimensions](/help/components/dimensions/t-breakdown-fa.md).
+Pour plus d’informations sur l’ajout d’une répartition, voir [Répartir les dimensions](/help/components/dimensions/t-breakdown-fa.md).
 
 ## Créer un segment basé sur un élément de dimension qui s’étend sur plusieurs colonnes de dimension
 
@@ -135,7 +135,7 @@ Pour plus d’informations sur la création d’un segment, voir [Créer des seg
 
 Les combinaisons et fonctions de dimensions suivantes ne sont pas prises en charge lors de l’utilisation de plusieurs colonnes de dimensions. Analysis Workspace interdit leur utilisation ou affiche un message d’erreur :
 
-* Dimensions multiples provenant de champs référençant différents [tableaux d’objets](/help/use-cases/object-arrays.md) utilisés ensemble dans le même tableau à structure libre.
+* Plusieurs dimensions provenant de champs référençant différents [tableaux d’objets](/help/use-cases/object-arrays.md) utilisés ensemble dans le même tableau à structure libre.
 
   Plusieurs dimensions sont autorisées ensemble dans le même tableau à structure libre si elles référencent le même tableau d’objets.
 
