@@ -31,13 +31,13 @@ ht-degree: 44%
 # Configurer une visualisation d’abandon {#configure-fallout-visualization}
 
 
-Vous pouvez spécifier des **points de contact** pour créer une séquence d’abandons multidimensionnelle. Dans de nombreux cas, un point de contact est une page de votre site. Ils ne se limitent toutefois pas à cela. Par exemple, vous pouvez ajouter des événements, tels que les unités, ainsi que les personnes uniques et les visites renouvelées. Vous pouvez aussi ajouter des dimensions, telles qu’une catégorie, un type de navigateur ou un terme de recherche interne.
+Vous pouvez spécifier **points de contact** pour créer une séquence d’abandons multidimensionnelle. Dans de nombreux cas, un point de contact est une page de votre site. Ils ne se limitent toutefois pas à cela. Par exemple, vous pouvez ajouter des événements, tels que les unités, ainsi que les personnes uniques et les visites renouvelées. Vous pouvez aussi ajouter des dimensions, telles qu’une catégorie, un type de navigateur ou un terme de recherche interne.
 
 Vous pouvez également ajouter des segments dans un point de contact. Par exemple, vous pouvez comparer des segments, tels que les utilisateurs d’iOS et d’Android. Faites glisser les segments à comparer en haut de l’abandon pour ajouter des informations sur ces segments au rapport sur les abandons. Si vous souhaitez n’afficher que ces segments, vous pouvez supprimer la ligne de base Toutes les personnes.
 
 Les visualisations des abandons ne comportent aucune limitation quant au nombre de points de contact que vous pouvez ajouter ou au nombre de composants que vous pouvez utiliser.
 
-Vous pouvez effectuer un cheminement sur des dimensions, des mesures et des segments. Supposons, par exemple, que quelqu’un `shoes, shirt` regarde sur une page et que, sur la page suivante, il regarde `shirt, socks`. Le prochain rapport de flux de produits généré à partir des chaussures portera sur chemise et chaussettes, SAUF chemise.
+Vous pouvez effectuer un cheminement sur des dimensions, des mesures et des segments. Supposons, par exemple, que quelqu’un regarde `shoes, shirt` sur une page et que, sur la page suivante, il regarde `shirt, socks`. Le prochain rapport de flux de produits généré à partir des chaussures portera sur chemise et chaussettes, SAUF chemise.
 
 ## Utilisation
 
@@ -47,7 +47,7 @@ Vous pouvez effectuer un cheminement sur des dimensions, des mesures et des segm
 
    >[!TIP]
    >
-   >Vous pouvez ajouter une seule page au rapport sur les abandons, plutôt que la dimension entière. Cliquez sur la flèche droite ![ChevronRight](/help/assets/icons/ChevronRight.svg) sur la dimension de page pour sélectionner une page spécifique, telle que **[!UICONTROL accueil]**, à ajouter au rapport sur les abandons.
+   >Vous pouvez ajouter une seule page au rapport sur les abandons, plutôt que la dimension entière. Cliquez sur la flèche de droite ![ChevronRight](/help/assets/icons/ChevronRight.svg) sur la dimension de page pour sélectionner une page spécifique, telle que **[!UICONTROL accueil]**, à ajouter au rapport sur les abandons.
 
    ![Page d’accueil de la dimension Page d’accueil déplacée vers le champ Ajouter un point de contact.](assets/fallout-drag.png)
 
@@ -102,7 +102,7 @@ Vous pouvez accéder au menu contextuel de l’une des manières suivantes :
 
 * Pointez sur un point de contact dans la visualisation, puis sélectionnez **[!UICONTROL Cliquer pour analyser]**.
 
-  ![Accédez au menu contextuel en passant la souris](assets/fallout-tooltip-analyze.png)
+  ![Accéder au menu contextuel à partir du pointeur](assets/fallout-tooltip-analyze.png)
 
 * Cliquez avec le bouton droit sur un point de contact dans la visualisation.
 
@@ -117,8 +117,8 @@ Les options de menu contextuel suivantes sont disponibles :
 | **[!UICONTROL Tendance du point de contact]** | Affichez dans un graphique linéaire les données sur les tendances d’un point de contact, avec quelques données de détection des anomalies préconfigurées. |
 | **[!UICONTROL Tendance du point de contact (%)]** | Affiche la tendance du pourcentage total d’abandon. |
 | **[!UICONTROL Tendance de tous les points de contact (%)]** | Calcule la tendance de tous les pourcentages des points de contact de l’abandon (sauf «**[!UICONTROL Toutes les personnes]** si inclus) sur le même graphique. |
-| **[!UICONTROL Ventiler les abandons à ce point de contact]** | Affiche les actions effectuées par les personnes entre deux points de contact (ce point de contact et le suivant) si elles ont poursuivi leur parcours jusqu’au point de contact suivant. Un tableau à structure libre présentant les dimensions est ainsi créé. Vous pouvez remplacer des dimensions et d’autres éléments du tableau. Par exemple, un tableau intitulé **[!UICONTROL Abandon : toutes les personnes > Page est égal à n’importe quel emplacement de l’accueil]** et contient **[!UICONTROL Page]** comme dimension et **[!UICONTROL Personnes]** segmenté par la mesure [segment rapide de projet uniquement](/help/components/segments/seg-quick.md) **[!UICONTROL Abandon : toutes les personnes > Page est égal à n’importe quel emplacement de l’accueil]** comme mesure. Inspectez le segment pour comprendre comment le segment de secours est déterminé. |
-| **[!UICONTROL Ventiler les abandons à ce point de contact]** | Affichez ce que les personnes qui n’ont pas réussi à faire via le funnel ont fait immédiatement après l’étape sélectionnée. Un tableau à structure libre présentant les dimensions est ainsi créé. Vous pouvez remplacer des dimensions et d’autres éléments du tableau. Par exemple, un tableau intitulé **[!UICONTROL Abandon : personnes > Page est égal à n’importe quel accueil]** et contient **[!UICONTROL Page]** comme dimension et **[!UICONTROL Personnes]** segmenté par la mesure [segment rapide de projet uniquement](/help/components/segments/seg-quick.md) **[!UICONTROL Abandon : tous les visiteurs > Page est égal à n’importe quel accueil]** segment comme mesure. Examinez le segment pour comprendre comment le segment d’abandon est déterminé. |
+| **[!UICONTROL Ventiler les abandons à ce point de contact]** | Affiche les actions effectuées par les personnes entre deux points de contact (ce point de contact et le suivant) si elles ont poursuivi leur parcours jusqu’au point de contact suivant. Un tableau à structure libre présentant les dimensions est ainsi créé. Vous pouvez remplacer des dimensions et d’autres éléments du tableau. Par exemple, un tableau intitulé **[!UICONTROL Abandon : toutes les personnes > Page est égal à n’importe quel accueil]** et contient **[!UICONTROL Page]** comme dimension et **[!UICONTROL Personnes]** segmentées par le segment rapide [projet uniquement](/help/components/segments/seg-quick.md) **[!UICONTROL Abandon : toutes les personnes > Page est égal à n’importe quel accueil]** comme mesure. Inspectez le segment pour comprendre comment le segment de secours est déterminé. |
+| **[!UICONTROL Ventiler les abandons à ce point de contact]** | Affichez ce que les personnes qui n’ont pas réussi à faire via le funnel ont fait immédiatement après l’étape sélectionnée. Un tableau à structure libre présentant les dimensions est ainsi créé. Vous pouvez remplacer des dimensions et d’autres éléments du tableau. Par exemple, un tableau intitulé **[!UICONTROL Abandon : Personnes > Page est égal à n’importe quel accueil]** et contient **[!UICONTROL Page]** comme dimension et **[!UICONTROL Personnes]** segmentées par le segment rapide [projet uniquement](/help/components/segments/seg-quick.md) **[!UICONTROL Abandon : Tous les visiteurs > Page est égal à n’importe quel segment d’accueil]** comme mesure. Examinez le segment pour comprendre comment le segment d’abandon est déterminé. |
 | **[!UICONTROL Créer un segment à partir du point de contact]** | Créez un segment à partir du point de contact sélectionné. |
 
 >[!MORELIKETHIS]

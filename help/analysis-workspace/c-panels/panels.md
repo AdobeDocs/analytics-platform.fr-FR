@@ -54,7 +54,7 @@ Les types de panneau suivants sont disponibles dans Analysis Workspace pour [!U
 | [Expérimentation](experimentation.md) | Comparez différentes expériences utilisateur, variantes de marketing ou de messages pour déterminer le meilleur moyen d’obtenir un résultat spécifique. |
 | [Tableau à structure libre](freeform-panel.md) | Effectuez des comparaisons et des répartitions illimitées, puis ajoutez des visualisations pour raconter une histoire riche en données. |
 | [Audience moyenne par minute de média](average-minute-audience-panel.md) | Analysez l’audience moyenne par minute pour un élément spécifique de contenu ou au cours d’une période personnalisée. |
-| [Visionneuses simultanées de médias &#x200B;](media-concurrent-viewers.md) | Analysez le nombre de spectateurs simultanés au fil du temps, avec des informations sur les pics de simultanéité et la possibilité de les répartir et les comparer. |
+| [Visionneuses simultanées de médias ](media-concurrent-viewers.md) | Analysez le nombre de spectateurs simultanés au fil du temps, avec des informations sur les pics de simultanéité et la possibilité de les ventiler et les comparer. |
 | [Temps de lecture du média](/help/analysis-workspace/c-panels/media-playback-time-spent.md) | Analysez le temps de lecture pour déterminer où se produit le pic d’accès simultanés ou où des abandons ont lieu. |
 | [Élément suivant ou précédent](next-previous.md) | Affiche les pages visitées suivantes ou précédentes. |
 | [Aperçu rapide](quickinsight.md) | Créez rapidement un tableau à structure libre et une visualisation d’accompagnement afin d’analyser et de mettre en évidence les informations plus rapidement. |
@@ -112,12 +112,12 @@ Vous pouvez gérer un panneau des façons suivantes :
 * Pour réduire un panneau, sélectionnez ![ChevronDown](/help/assets/icons/ChevronDown.svg).
 * Pour afficher un panneau réduit, sélectionnez ![ChevronLeft](/help/assets/icons/ChevronLeft.svg).
 * Pour supprimer un panneau, sélectionnez ![CrossSize400](/help/assets/icons/CrossSize200.svg). Pour annuler, sélectionnez **[!UICONTROL Modifier]** > **[!UICONTROL Annuler]** (**[!UICONTROL *cmd+z *]**|**[!UICONTROL * ctrl+z *]**).
-* Pour déplacer un panneau, faites-le glisser et déposez-le chaque fois qu’un ![&#x200B; Déplacer &#x200B;](/help/assets/icons/Move.svg) est visible (généralement lorsque vous passez la souris sur l’en-tête).
+* Pour déplacer un panneau, faites-le glisser chaque fois qu’un élément ![Déplacer](/help/assets/icons/Move.svg) est visible (généralement lorsque vous passez la souris sur l’en-tête).
 
 
 ## Vue de données
 
-Chaque panneau est associé à une [vue de données](/help/data-views/data-views.md). Vous pouvez identifier le ![Data](/help/assets/icons/Data.svg) **[!UICONTROL *nom de la vue de données *]**&#x200B;dans le menu déroulant en haut à droite du panneau.
+Chaque panneau est associé à une [vue de données](/help/data-views/data-views.md). Vous pouvez identifier le ![nom des **[!UICONTROL *données](/help/assets/icons/Data.svg) de la vue de données *]**dans le menu déroulant en haut à droite du panneau.
 
 Lorsque vous créez un projet Workspace vierge, la vue de données par défaut du panneau initial correspond à la dernière vue de données avec laquelle vous avez travaillé dans Customer Journey Analytics.
 
@@ -157,14 +157,14 @@ Vous pouvez également sélectionner un **[!UICONTROL paramètre prédéfini]** 
 
      ![Dates mobiles](assets/calendar-rolling.png)
 
-     Vous pouvez sélectionner le texte entre crochets (par exemple, **[!UICONTROL début fixe - roulement quotidien]**) pour étendre le panneau et spécifier des détails pour **[!UICONTROL Début]** et **[!UICONTROL Fin]**.
+     Vous pouvez sélectionner le texte entre crochets (par exemple **[!UICONTROL début fixe - roulement quotidien]**) pour étendre le panneau et spécifier les détails de **[!UICONTROL Début]** et **[!UICONTROL Fin]**.
 
      1. Sélectionnez **[!UICONTROL Début de]**, **[!UICONTROL Fin de]** ou **[!UICONTROL Jour fixe]**.
      1. Lorsque vous avez sélectionné **[!UICONTROL Début de]** ou **[!UICONTROL Fin de]**, vous pouvez créer une expression complète. Par exemple : **[!UICONTROL Fin de]** **[!UICONTROL l’année en cours]** **[!UICONTROL plus]** `1` **[!UICONTROL jour]**. Sélectionnez la valeur appropriée pour chaque partie de l’expression.
         * Sélectionnez une valeur pour la période actuelle. Par exemple, **[!UICONTROL année en cours]**.
         * Sélectionnez une valeur pour le calcul supplémentaire. Par exemple, **[!UICONTROL plus]**.
         * Lorsque vous avez spécifié un calcul supplémentaire, indiquez une valeur. Par exemple : `1`.
-        * Lorsque vous avez spécifié un calcul supplémentaire, sélectionnez la période à utiliser pour le calcul. Par exemple, **[!UICONTROL day]**.
+        * Lorsque vous avez spécifié un calcul supplémentaire, sélectionnez la période à utiliser pour le calcul. Par exemple, **[!UICONTROL jour]**.
 
      Sélectionnez **[!UICONTROL Masquer les détails]** pour masquer les détails du calcul des dates glissantes.
 
@@ -182,27 +182,27 @@ Les segments peuvent également être utilisés pour consolider de nombreux proj
 
 L’illustration ci-dessous présente les différentes variantes des segments (rapides) ou des répartitions qui se produisent lorsque vous ajoutez des composants à la zone de dépôt.
 
-![Zone de dépôt d’un panneau](assets/panel-drop-zone.png)
+![Zone de dépôt pour un panneau](assets/panel-drop-zone.png)
 
 ### Ajouter ou remplacer
 
 Pour ajouter ou remplacer des segments ou des répartitions (rapides) :
 
-1. Sélectionnez un ou plusieurs composants dans le rail Composants . Utilisez ⇧+![Sélectionner](/help/assets/icons/Select.svg) ou ^+![Sélectionner](/help/assets/icons/Select.svg) pour sélectionner plusieurs composants.
-1. Faites glisser la sélection vers la zone de dépôt, intitulée **[!UICONTROL _Déposez un composant pour filtrer ou répartir les données_]** les ❶, ou sur un composant existant déjà placé à proximité de la zone de dépôt.
-1. Vous disposez de deux options lorsque vous voyez ![Ajouter](/help/assets/icons/Add.svg) **[!UICONTROL Ajouter (appuyez sur « Maj » pour créer une liste déroulante)]** ou ![Basculer](/help/assets/icons/Switch.svg) **[!UICONTROL Remplacer (appuyez sur « Maj » pour ajouter à la liste déroulante)]** :
+1. Select d’un ou plusieurs composants à partir du rail Composants . Utilisez ⇧+![Select](/help/assets/icons/Select.svg) ou ^+![Select](/help/assets/icons/Select.svg) pour sélectionner plusieurs composants.
+1. Faites glisser la sélection vers la zone de dépôt intitulée **[!UICONTROL _Déposez un composant pour filtrer ou répartir les données_]** ❶, ou sur un composant existant déjà placé à proximité de la zone de dépôt.
+1. Vous disposez de deux options lorsque vous voyez ![Ajouter](/help/assets/icons/Add.svg) **[!UICONTROL Ajouter (appuyez sur « Maj » pour créer une liste déroulante)]** ou ![Changer](/help/assets/icons/Switch.svg) **[!UICONTROL Remplacer (appuyez sur « Maj » pour ajouter à la liste déroulante)]** :
 
    ![Ajouter ou remplacer dans la zone de dépôt](assets/add-or-replace-to-drop-zone.png)
 
    * Déposez la sélection pour créer les composants suivants :
-     * [Segment](#segment) pour tous les composants de segment que vous ❷.
-     * [Segment rapide](#quick-segment) pour tous les composants hors segment (périodes, mesures, dimensions, éléments de dimension) que vous ❸.
-   * Déposez la sélection **tout en maintenant la touche enfoncée** ⇧ (maj) pour créer les composants suivants :
-     * Segment statique [menu déroulant](#drop-down-menu) avec des éléments sur lesquels filtrer pour les segments sélectionnés que vous ❹.
-     * Segment statique [menu déroulant](#drop-down-menu) avec des éléments sur lesquels filtrer pour les périodes sélectionnées que vous ❺.
-     * Segment statique [menu déroulant](#drop-down-menu) avec des éléments sur lesquels filtrer les mesures sélectionnées que vous ❻.
-     * Segment statique [menu déroulant](#drop-down-menu) ou répartition [menu déroulant](#drop-down-menu) avec des éléments sur lesquels filtrer ou répartir pour la dimension sélectionnée *éléments* que vous ❼.
-     * Segment dynamique [menu déroulant](#drop-down-menu) ou répartition [menu déroulant](#drop-down-menu) avec des éléments sur lesquels filtrer ou répartir pour les dimensions sélectionnées que vous ❽.
+     * [Segmenter](#segment) pour tout composant de segment que vous déposez ❷.
+     * [Segment rapide](#quick-segment) pour tous les composants hors segment (périodes, mesures, dimensions, éléments de dimension) que vous déposez ❸.
+   * Déposez la sélection **tout en maintenant la touche** ⇧ (Maj) enfoncée pour créer les composants suivants :
+     * Menu déroulant de segment statique [](#drop-down-menu) avec des éléments sur lesquels filtrer pour les segments sélectionnés que vous déposez ❹.
+     * Menu déroulant de segment statique [](#drop-down-menu) avec des éléments à filtrer pour les périodes sélectionnées que vous déposez ❺.
+     * Menu déroulant de segment statique [](#drop-down-menu) avec des éléments sur lesquels filtrer les mesures sélectionnées que vous déposez ❻.
+     * Menu déroulant du segment statique [](#drop-down-menu) ou [menu déroulant de répartition](#drop-down-menu) avec des éléments à filtrer ou à répartir pour la dimension sélectionnée *éléments* que vous déposez ❼.
+     * Menu déroulant du segment dynamique [](#drop-down-menu) ou [menu déroulant de répartition](#drop-down-menu) avec des éléments à filtrer ou à répartir pour les dimensions sélectionnées que vous déposez ❽.
 
 
 ### Segment
@@ -211,7 +211,7 @@ Tout composant de segment que vous déposez est utilisé pour segmenter le panne
 
 ### Segment rapide
 
-Tout composant non lié au segment (dimension, élément de dimension, mesure, période) déposé définit un [segment rapide](#quick-segment) pour segmenter le panneau. Utilisez n’importe quel composant non-segment pour créer un segment rapide sans utiliser le [créateur de segments](/help/components/segments/seg-builder.md). Un segment ainsi créé est automatiquement défini en tant que segment au niveau de l’événement et intitulé **[!UICONTROL Segment rapide]** par défaut.
+Tout composant non lié au segment (dimension, élément de dimension, mesure, période) qui est déposé définit un [segment rapide](#quick-segment) pour segmenter le panneau. Utilisez n’importe quel composant non-segment pour créer un segment rapide sans utiliser le [Créateur de segments](/help/components/segments/seg-builder.md). Un segment ainsi créé est automatiquement défini en tant que segment au niveau de l’événement et étiqueté **[!UICONTROL Segment rapide]** par défaut.
 
 Vous pouvez également utiliser ![FilterAdd](/help/assets/icons/FilterAdd.svg) pour créer un segment rapide.
 
@@ -222,13 +222,13 @@ Voir [Segments rapides](/help/components/segments/seg-quick.md) pour savoir comm
 
 Un menu déroulant créé lorsque vous maintenez la touche enfoncée ⇧ permet d’effectuer les opérations suivantes :
 
-* contiennent une liste [statique](#static) ou [dynamique](#dynamic) d’éléments.
-* vous devez [filtrer un panneau](#filter) ou [répartir un panneau](#breakdown).
+* contiennent une liste d’éléments [statique](#static) ou [dynamique](#dynamic).
+* se comporter comme suit : [filtrer un panneau](#filter) ou [répartir un panneau](#breakdown).
 
 
 #### Statique
 
-Des menus déroulants statiques sont créés pour les dimensions sélectionnées *éléments* mesures, segments et périodes). Les éléments d’un menu déroulant statique sont basés sur les composants sélectionnés que vous déposez et les éléments ne changent pas lorsque vous ajoutez ou remplacez des composants.
+Des menus déroulants statiques sont créés pour les *éléments* de dimension sélectionnés, les mesures, les segments et les périodes. Les éléments d’un menu déroulant statique sont basés sur les composants sélectionnés que vous déposez et les éléments ne changent pas lorsque vous ajoutez ou remplacez des composants.
 
 
 #### Dynamique
@@ -245,18 +245,18 @@ Par exemple, vous pouvez ajouter deux menus déroulants dynamiques à l’aide d
 
 #### Filtrer un panneau
 
-Pour tout composant de mesure, de segment ou de période que vous déposez **tout en maintenant la touche enfoncée** ⇧, un menu déroulant de segment est créé. Ce menu déroulant vous permet de filtrer le panneau en fonction des éléments disponibles pour le composant déposé.
+Pour tout composant de mesure, de segment ou de période que vous déposez **alors que vous maintenez** ⇧, un menu déroulant de segment est créé. Ce menu déroulant vous permet de filtrer le panneau en fonction des éléments disponibles pour le composant déposé.
 
-Pour tout composant *dimension* que vous déposez **tout en maintenant la touche enfoncée** ⇧, un menu déroulant de segments est créé. Ce menu déroulant vous permet de filtrer le panneau en fonction des éléments disponibles pour les éléments de dimension déposés (menu déroulant [statique](#static) segment) ou le composant de dimension (menu déroulant [dynamique](#dynamic) segment). Pour configurer explicitement le menu déroulant afin de filtrer un panneau à l’aide de segments :
+Pour tout composant *dimension* que vous déposez **tout en maintenant la touche** ⇧, un menu déroulant de segments est créé. Ce menu déroulant vous permet de filtrer le panneau en fonction des éléments disponibles pour les éléments de dimension déposés (menu déroulant de segment [statique](#static)) ou le composant de dimension (menu déroulant de segment [dynamique](#dynamic)). Pour configurer explicitement le menu déroulant afin de filtrer un panneau à l’aide de segments :
 
-* Sélectionnez ![Répartition](/help/assets/icons/Breakdown.svg) et sélectionnez ![Filtrer](/help/assets/icons/Filter.svg) **[!UICONTROL Segment]** | **[!UICONTROL Filtre les données du panneau]** dans le menu contextuel du ❾ du composant.
+* Select ![Répartition](/help/assets/icons/Breakdown.svg) et sélectionnez ![Filtrer](/help/assets/icons/Filter.svg) **[!UICONTROL Segment]** | **[!UICONTROL Filtre les données du panneau]** à partir du menu contextuel pour le composant ❾.
 
 
-#### Répartition d’un panneau
+#### Ventilation d’un panneau
 
-Pour tout composant *dimension* que vous déposez **tout en maintenant la touche enfoncée** ⇧, un menu déroulant de segment est créé. Vous pouvez configurer ce menu déroulant pour répartir le panneau en fonction des éléments disponibles pour les éléments de dimension déposés (menu déroulant [statique](#static) répartition) ou le composant de dimension (menu déroulant [dynamique](#dynamic) répartition). Pour configurer explicitement le menu déroulant afin de répartir un panneau à l’aide de répartitions :
+Pour tout composant de *dimension* que vous déposez **alors que vous maintenez la touche** ⇧, un menu déroulant de segment est créé. Vous pouvez configurer ce menu déroulant pour répartir le panneau en fonction des éléments disponibles pour les éléments de dimension déposés (menu déroulant de répartition [statique](#static)) ou le composant de dimension (menu déroulant de répartition [dynamique](#dynamic)). Pour configurer explicitement le menu déroulant afin de répartir un panneau à l’aide de répartitions :
 
-* Sélectionnez ![Filtrer](/help/assets/icons/Filter.svg) et sélectionnez ![Répartition](/help/assets/icons/Breakdown.svg) **[!UICONTROL Répartition]** | **[!UICONTROL Répartit les données dans le panneau]** dans le menu contextuel du ❾ de composant.
+* Select ![Filtrer](/help/assets/icons/Filter.svg) et sélectionner ![Répartition](/help/assets/icons/Breakdown.svg) **[!UICONTROL Répartition]** | **[!UICONTROL Répartit les données dans le panneau]** à partir du menu contextuel pour le composant ❾.
 
 >[!IMPORTANT]
 >
@@ -271,13 +271,13 @@ Pensez à ventiler un panneau au lieu de filtrer un panneau (à l’aide de segm
 
 * Si vous utilisez des mesures activées pour l’attribution dans votre panneau, les segments effacent souvent vos mesures activées pour l’attribution. Les répartitions sont appliquées à un autre point de la requête exécutée pour récupérer les données de votre panneau. Par conséquent, les répartitions n’effacent pas ces mesures activées pour les attributs.
 
-  Par exemple, consultez la différence entre la mesure basée sur les attributs **[!UICONTROL Chiffre d’affaires en ligne]** lors de l’utilisation d’un segment **[!UICONTROL Luma : Catégorie de produits]** ![Filtrer](/help/assets/icons/Filter.svg) **[!UICONTROL Femmes]** et d’un segment **[!UICONTROL Luma : Catégorie de produits]**![Breakdown](/help/assets/icons/Breakdown.svg)Women **&#x200B;**.
+  À titre d’exemple, consultez la différence entre la mesure **[!UICONTROL Chiffre d’affaires en ligne]** basée sur les attributs lors de l’utilisation d’un segment **[!UICONTROL Luma : catégorie de produits]** ![Filtre](/help/assets/icons/Filter.svg) **[!UICONTROL Femmes]** et une répartition **[!UICONTROL Luma : catégorie de produits]** ![Répartition](/help/assets/icons/Breakdown.svg) **[!UICONTROL Femmes]**.
 
   ![Mesures basées sur les attributs : filtre ou répartition](assets/attribute-filter-breakdown.png)
 
 * Si vous utilisez une dimension de niveau sous-événement dans un menu déroulant de répartition, les répartitions s’exécutent à ce niveau de sous-événement. Au lieu de cela, les segments dans un menu déroulant segments s’exécutent au niveau de l’événement.
 
-  Par exemple, consultez la différence entre la mesure **[!UICONTROL Chiffre d’affaires en ligne]** lors de l’utilisation d’un segment **[!UICONTROL Luma : Sous-catégorie de produits]** ![Filtre](/help/assets/icons/Filter.svg) **[!UICONTROL Tops]** et d’un segment **[!UICONTROL Luma : Sous-catégorie de produits]** ![Breakdown](/help/assets/icons/Breakdown.svg)Tops **&#x200B;**. La répartition exécute la requête explicitement au niveau du sous-événement, tandis que le segment exécute la requête au niveau de l’événement.
+  À titre d’exemple, consultez la différence entre la mesure **[!UICONTROL Chiffre d’affaires en ligne]** lors de l’utilisation d’un segment **[!UICONTROL Luma : sous-catégorie de produits]** ![Filtre](/help/assets/icons/Filter.svg) **[!UICONTROL Tops]** et une répartition **[!UICONTROL Luma : sous-catégorie de produits]** ![Répartition](/help/assets/icons/Breakdown.svg) **[!UICONTROL Tops]**. La répartition exécute la requête explicitement au niveau du sous-événement, tandis que le segment exécute la requête au niveau de l’événement.
 
   ![Mesures basées sur un sous-événement : filtre ou répartition](assets/sub-event-filter-breakdown.png)
 
@@ -287,24 +287,24 @@ Vous pouvez gérer les composants de la zone de dépôt comme suit :
 
 | Que faire dans la zone de dépôt du panneau... | Comment faire... |
 |---|---|
-| Pour supprimer un segment ou un segment rapide. | Sélectionnez ![CrossSize300](/help/assets/icons/CrossSize300.svg) dans le composant. |
-| Pour supprimer un élément sélectionné d&#39;un menu déroulant. | Sélectionnez ![CrossSize100](/help/assets/icons/CrossSize100.svg) dans l’élément. |
-| Pour supprimer tous les éléments sélectionnés d&#39;un menu déroulant. | Sélectionnez ![CrossSize200](/help/assets/icons/CrossSize200.svg) dans le menu déroulant. |
-| Pour modifier le libellé d’un composant. | Pointez sur le libellé du composant et sélectionnez ![&#x200B; Modifier &#x200B;](/help/assets/icons/Edit.svg). |
+| Pour supprimer un segment ou un segment rapide. | Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dans le composant. |
+| Pour supprimer un élément sélectionné d&#39;un menu déroulant. | Select ![CrossSize100](/help/assets/icons/CrossSize100.svg) dans l’élément. |
+| Pour supprimer tous les éléments sélectionnés d&#39;un menu déroulant. | Select ![CrossSize200](/help/assets/icons/CrossSize200.svg) dans le menu déroulant. |
+| Pour modifier le libellé d’un composant. | Pointez sur le libellé du composant et sélectionnez ![Modifier](/help/assets/icons/Edit.svg). |
 | Pour supprimer le libellé d’un composant. | Pointez sur le libellé du composant et sélectionnez **[!UICONTROL Supprimer le libellé]** dans le menu contextuel du composant. |
-| Pour supprimer le composant de la zone de dépôt. | Sélectionnez **[!UICONTROL Liste déroulante Supprimer]** dans le menu contextuel du composant. |
-| Pour obtenir des informations sur un segment ou un segment rapide. | Pointez sur le composant et sélectionnez ![Infos](/help/assets/icons/Info.svg) pour ouvrir le dictionnaire de données avec des informations sur le composant. |
+| Pour supprimer le composant de la zone de dépôt. | Liste déroulante **[!UICONTROL Supprimer de Select]** du menu contextuel du composant. |
+| Pour obtenir des informations sur un segment ou un segment rapide. | Passez la souris sur le composant et sélectionnez ![Info](/help/assets/icons/Info.svg) pour ouvrir le dictionnaire de données avec des informations sur le composant. |
 | Pour obtenir des informations sur le composant qui définit un menu déroulant. | Pointez dans le menu déroulant et sélectionnez ![InfoOutline](/help/assets/icons/InfoOutline.svg) pour ouvrir le dictionnaire de données avec des informations sur le composant. |
-| Pour modifier un segment rapide. | Passez la souris sur le segment rapide, puis sélectionnez ![&#x200B; Modifier &#x200B;](/help/assets/icons/Edit.svg). Voir [Segments rapides](/help/components/segments/seg-quick.md) pour plus d’informations. |
-| Pour exiger une sélection pour un menu déroulant. | Sélectionnez **[!UICONTROL Exiger une sélection]** dans le menu contextuel du composant. |
-| Pour n’autoriser aucun filtre pour un menu déroulant. | Sélectionnez **[!UICONTROL N’autoriser aucun filtre]** dans le menu contextuel du composant. |
-| Pour réinitialiser tous les composants et effacer toutes les sélections pour les menus déroulants | Sélectionnez **[!UICONTROL Réinitialiser tout]**. |
+| Pour modifier un segment rapide. | Passez la souris sur le segment rapide et sélectionnez ![Modifier](/help/assets/icons/Edit.svg). Voir [Segments rapides](/help/components/segments/seg-quick.md) pour plus d’informations. |
+| Pour exiger une sélection pour un menu déroulant. | Select **[!UICONTROL Nécessite une sélection]** dans le menu contextuel du composant. |
+| Pour n’autoriser aucun filtre pour un menu déroulant. | Select **[!UICONTROL N’autorise aucun filtre]** dans le menu contextuel du composant. |
+| Pour réinitialiser tous les composants et effacer toutes les sélections pour les menus déroulants | Select **[!UICONTROL Réinitialiser tout]**. |
 
 
 
 >[!BEGINSHADEBOX]
 
-Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Utilisation de filtres dans Analysis Workspace](https://experienceleague.adobe.com/fr/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"} pour une vidéo de démonstration.
+Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Utilisation de filtres dans Analysis Workspace](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"} pour une vidéo de démonstration.
 
 {{videoaa}}
 
@@ -312,7 +312,7 @@ Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Utilisation de 
 
 >[!BEGINSHADEBOX]
 
-Consultez ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Filtres déroulants dynamiques](https://experienceleague.adobe.com/fr/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"} pour une vidéo de démonstration.
+Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Filtres déroulants dynamiques](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"} pour une vidéo de démonstration.
 
 >[!ENDSHADEBOX]
 

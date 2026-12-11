@@ -47,7 +47,7 @@ ht-degree: 88%
 
 >[!BEGINSHADEBOX]
 
-_Cet article présente le panneau Quick Insights dans_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics**&#x200B;_.<br/>_Voir [Panneau Quick Insights](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/panels/quickinsight) pour la version_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _&#x200B;**Adobe Analytics** de cet article._
+_Cet article présente le panneau Quick Insights dans_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _**Customer Journey Analytics**_.<br/>_Voir [Panneau Quick Insights](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/panels/quickinsight) pour la version_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _**Adobe Analytics** de cet article._
 
 >[!ENDSHADEBOX]
 
@@ -83,7 +83,7 @@ Voici quelques-uns des termes de base que vous devez connaître. Chaque tableau 
 | **[!UICONTROL Élément de dimension]** | Les éléments de dimension sont des valeurs individuelles d’une dimension. Par exemple, les éléments de dimension pour la dimension Navigateur seraient *Chrome*, *Firefox*, *Edge*, etc. |
 | [!UICONTROL Mesure] | Les mesures sont des informations quantitatives sur l’activité des individus, telles que les affichages, les clics publicitaires, les actualisations, la durée moyenne de consultation, les unités, les commandes, le chiffre d’affaires, etc. |
 | **[!UICONTROL Visualisation]** | Workspace offre [une variété de visualisations](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md) pour créer des représentations visuelles de vos données. Par exemple, des graphiques en barres, des graphiques en anneau, des histogrammes, des graphiques en courbes, des cartes, des nuages de points, etc. |
-| **[!UICONTROL Répartition des dimensions]** | Une répartition de dimension est un moyen de répartir une dimension en fonction d’autres dimensions. Par exemple, vous pouvez répartir les États américains en fonction des appareils mobiles pour obtenir le nombre de visites via des appareils mobiles par État. Vous pouvez également répartir les appareils mobiles par types d’appareils mobiles, par régions, par campagnes internes, etc. |
+| **[!UICONTROL Répartition des dimensions]** | Une ventilation des dimensions est un moyen de ventiler une dimension en fonction d’autres dimensions. Par exemple, vous pouvezventiler les États américains en fonction des appareils mobiles pour obtenir le nombre de visites via des appareils mobiles par État. Vous pouvez également répartir les appareils mobiles par types d’appareils mobiles, par régions, par campagnes internes, etc. |
 | **[!UICONTROL Segment]** | Les segments vous permettent d’identifier des sous-ensembles de personnes selon des caractéristiques ou des interactions avec des sites web. Par exemple, vous pouvez créer des segments [!UICONTROL Personnes] basés sur les éléments suivants : <li>Attributs : type de navigateur, appareil, nombre de visites, pays, genre.</li><li>Interactions : campagnes, recherche par mot-clé, moteur de recherche</li><li>Sorties et entrées : personnes provenant de Facebook, d’une page de destination définie, d’un domaine référent.</li><li> Variables personnalisées : champ de formulaire, catégories définies, ID de client. |
 
 ## Utilisation
@@ -116,7 +116,7 @@ Vous pouvez spécifier les blocs de création de trois manières :
 
 * Glissez et déposez les composants à partir du panneau de gauche.
 * Commencez à saisir du texte dans l’un des champs des blocs de création. Lorsque l’entrée est trouvée, le champ de bloc de création se remplit automatiquement avec les valeurs possibles.
-* Spécifiez un menu déroulant de bloc de création (par exemple, Pays dans **[!UICONTROL Analyser]**) et **[!UICONTROL recherchez]** la liste des valeurs possibles (à l’aide de ![ChevronRight](/help/assets/icons/ChevronRight.svg)) pour la valeur que vous souhaitez utiliser (par exemple, **[!UICONTROL Code de pays]**).
+* Spécifiez un menu déroulant de bloc de création (par exemple, Pays dans **[!UICONTROL Analyser]**) et **[!UICONTROL recherchez]** la liste de valeurs possibles (à l’aide de ![ChevronRight](/help/assets/icons/ChevronRight.svg)) pour la valeur que vous souhaitez utiliser (par exemple, **[!UICONTROL Code de pays]**).
 
 Sélectionnez **[!UICONTROL Effacer]** pour effacer tous les champs de saisie.
 
