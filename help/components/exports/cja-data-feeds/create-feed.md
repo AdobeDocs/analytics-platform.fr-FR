@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
+source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
 workflow-type: tm+mt
 source-wordcount: '4344'
 ht-degree: 14%
@@ -353,8 +353,8 @@ Lorsque vous créez un flux de données, le délai de traitement correspond par 
 | Jeux de données dans votre connexion | Délai de traitement par défaut |
 |---|---|
 | Au moins un jeu de données de connecteur source Analytics et au moins un jeu de données groupé | 8 heures |
-| Au moins un jeu de données de connecteur source Analytics et aucun jeu de données groupé | 4 heures |
 | Au moins un jeu de données groupé et aucun jeu de données du connecteur source Analytics | 6 heures |
+| Au moins un jeu de données de connecteur source Analytics et aucun jeu de données groupé | 4 heures |
 | Aucun jeu de données groupé et aucun jeu de données du connecteur source Analytics | 2 heures |
 
 Vous pouvez choisir un délai plus court, jusqu’à un minimum de 2 heures, mais un avertissement s’affiche, car certaines données peuvent ne pas être incluses dans le flux de données.
