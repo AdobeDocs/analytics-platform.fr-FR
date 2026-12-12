@@ -45,7 +45,7 @@ Lors de la création d’un flux de données, vous fournissez à Adobe les élé
 
 Avant de créer un flux de données, il est important de comprendre les bases des flux de données et de vous assurer que vous remplissez toutes les conditions préalables. Consultez la [vue d’ensemble des flux de données](data-feed-overview.md) pour en savoir plus.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510454/?captions=fre_fr&quality=12&learn=on)
 
 ## Créer et configurer un flux de données {#create-and-configure-data-feed}
 
