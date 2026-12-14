@@ -22,9 +22,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '1297'
+source-wordcount: '1259'
 ht-degree: 0%
 ---
 
@@ -34,7 +34,7 @@ Il est normal que GA4 et Customer Journey Analytics signalent des nombres diffé
 
 ## Sessions engagées
 
-GA4 considère une session comme **engagée** si elle a duré 10 secondes ou plus, si elle a inclus au moins un événement clé ou si elle a eu 2 pages vues ou plus. Cette définition unique sous-tend plusieurs mesures GA4, notamment le taux d’engagement, le taux de rebond et le seuil d’engagement derrière les utilisateurs et utilisatrices actifs.
+GA4 traite une session comme **engagée** si elle a duré 10 secondes ou plus, si elle a inclus au moins un événement clé ou si elle a comporté 2 pages vues ou plus. Cette définition unique sous-tend plusieurs mesures GA4, notamment le taux d’engagement, le taux de rebond et le seuil d’engagement derrière les utilisateurs et utilisatrices actifs.
 
 Customer Journey Analytics ne comporte aucune mesure ou dimension de session engagée intégrée ; vous définissez l’engagement en fonction de votre entreprise. Adobe recommande de créer un segment qui recueille vos critères d’engagement et de réutiliser ce segment là où l’engagement compte. Votre administrateur peut également convertir cette définition en mesure dans la vue de données afin qu’elle soit disponible pour tous.
 
@@ -44,7 +44,7 @@ Lorsque vous formulez vos propres critères, choisissez les signaux qui indiquen
 * **Profondeur** : nombre minimal d’événements ou de pages vues, par exemple 2 ou plus
 * **Action** : présence d’une conversion ou d’un événement clé, tel qu’une inscription ou un achat
 
-Vous pouvez les combiner avec `OR` afin qu’une session soit considérée comme engagée si elle répond à n’importe quelle condition (comme le fait GA4) ou les combiner avec `AND` pour une exigence plus stricte. Si votre objectif est la parité avec GA4, commencez à partir de ses valeurs par défaut et effectuez les réglages à partir de là.
+Vous pouvez les combiner avec `OR` afin qu’une session soit considérée comme engagée si elle remplit une condition (comme le fait GA4) ou les combiner avec `AND` pour une exigence plus stricte. Si votre objectif est la parité avec GA4, commencez à partir de ses valeurs par défaut et effectuez les réglages à partir de là.
 
 ### Taux d’engagement
 
@@ -52,14 +52,12 @@ Une fois que vous disposez d’une définition de sessions engagées, le taux d�
 
 1. Dans Analysis Workspace, sélectionnez l’icône **[!UICONTROL +]** près de la liste des mesures pour ouvrir le créateur de mesures calculées.
 2. Nommez-le « Taux d’engagement » et définissez le format sur **[!UICONTROL Pourcentage]**.
-3. Définissez la formule comme segment des sessions engagées divisé par **[!UICONTROL Sessions]**.
+3. Définissez la formule comme segment de sessions engagées divisé par **[!UICONTROL Sessions]**.
 4. Sélectionnez **[!UICONTROL Enregistrer]**.
 
 ### Taux de rebond
 
-Dans GA4, un rebond est l’inverse d’une session engagée ; le taux de rebond de GA4 est donc égal à `1 - Engagement Rate`. Créez-le dans Customer Journey Analytics sous la forme d’une deuxième mesure calculée à l’aide de cette formule.
-
-Customer Journey Analytics fournit également une mesure intégrée **[!UICONTROL Taux de rebond]**, mais sa définition par défaut diffère : il comptabilise les sessions au cours desquelles un seul événement a été enregistré, ce qui est directionnellement opposé à la définition de GA4 pour de nombreux sites. La comparaison du taux de rebond de GA4 à la mesure par défaut [!UICONTROL Taux de rebond] plutôt qu’à votre calcul de `1 - Engagement Rate`, génère des chiffres significativement différents.
+Dans GA4, un rebond est l’inverse d’une session engagée ; le taux de rebond de GA4 est donc égal à `1 - Engagement Rate`. Customer Journey Analytics ne fournit pas de mesure de **[!UICONTROL taux de rebond]** prête à l’emploi. Vous pouvez configurer une définition de mesure de taux de rebond par vue de données similaire à la définition de GA4.
 
 >[!TIP]
 >
@@ -79,12 +77,12 @@ Comme la définition de session Customer Journey Analytics est configurable, le 
 
 ## Personnes et utilisateurs actifs
 
-La mesure principale relative aux utilisateurs de GA4, **Utilisateurs actifs**, comptabilise les utilisateurs qui ont eu au moins une session engagée dans la période. La mesure **[!UICONTROL Personnes]** dans Customer Journey Analytics comptabilise les ID de personne uniques dans la période.
+La mesure principale des utilisateurs de GA4, **Utilisateurs actifs**, comptabilise les utilisateurs qui ont eu au moins une session engagée dans la période. La mesure **[!UICONTROL Personnes]** dans Customer Journey Analytics comptabilise les ID de personne uniques dans la période.
 
 Attendez-vous à ce que ces mesures diffèrent pour plusieurs raisons :
 
 * **Seuil d’engagement** : les utilisateurs actifs GA4 excluent les visiteurs qui n’ont eu aucune [session engagée](#engaged-sessions). La mesure [!UICONTROL Personnes] dans Customer Journey Analytics inclut tout le monde, quel que soit le niveau d’engagement.
-* **[!UICONTROL Groupement]** : si le regroupement est activé, une personne ayant consulté à la fois à partir d’un appareil mobile et d’un bureau peut être comptabilisée comme une personne dans Customer Journey Analytics, mais comme deux utilisateurs dans GA4. L’assemblage rend généralement la mesure [!UICONTROL Personnes] inférieure aux utilisateurs GA4 sur les jeux de données assemblés.
+* **[!UICONTROL Groupement]** : si le groupement est activé, une personne ayant consulté à la fois un appareil mobile et un bureau peut être comptabilisée comme une personne dans Customer Journey Analytics, mais comme deux utilisateurs dans GA4. L’assemblage rend généralement la mesure [!UICONTROL Personnes] inférieure à celle des utilisateurs GA4 sur les jeux de données assemblés.
 * **Modèle d’identité** : GA4 utilise un modèle d’identité en cascade ; Customer Journey Analytics utilise l’ID de personne défini dans le jeu de données. Ces différences affectent le nombre de personnes indépendamment du groupement.
 
 ## Identité et groupement
@@ -105,7 +103,7 @@ GA4 applique un modèle d’attribution de rapports configuré au niveau de la p
 
 Customer Journey Analytics applique également l’attribution au moment du rapport, mais avec un contrôle plus granulaire. Vous pouvez le configurer à deux endroits :
 
-* **Paramètres de vue de données** : un [modèle d’attribution](/help/data-views/component-settings/attribution.md) peut être défini sur n’importe quel composant de mesure de la vue de données, établissant la valeur par défaut de cette mesure dans tous les rapports. Aucun modèle d’attribution n’est appliqué par défaut. Vous pouvez configurer une vue de données pour contenir plusieurs copies de la même mesure, chacune utilisant un modèle d’attribution par défaut différent.
+* **Paramètres de la vue de données** : un [modèle d’attribution](/help/data-views/component-settings/attribution.md) peut être défini sur n’importe quel composant de mesure de la vue de données, établissant la valeur par défaut de cette mesure dans tous les rapports. Aucun modèle d’attribution n’est appliqué par défaut. Vous pouvez configurer une vue de données pour contenir plusieurs copies de la même mesure, chacune utilisant un modèle d’attribution par défaut différent.
 * **Remplacement au niveau du composant** : après avoir fait glisser une mesure dans un [!UICONTROL tableau à structure libre], cliquez avec le bouton droit sur son en-tête de colonne et sélectionnez **[!UICONTROL Utiliser un modèle d’attribution autre que celui par défaut]** pour la remplacer pour cette instance. Vous pouvez également faire glisser plusieurs fois la même mesure dans le tableau, chacune d’elles utilisant un modèle d’attribution différent pour une comparaison directe côte à côte.
 
 GA4 étant défini par défaut sur l’attribution pilotée par les données, alors que Customer Journey Analytics n’applique aucun modèle, sauf si vous en configurez un, les mesures de conversion et de canal sont susceptibles de différer jusqu’à ce que vous les alignez. La définition de GA4 sur un modèle de dernier clic et la configuration d’un modèle de dernière touche correspondant dans Customer Journey Analytics est le moyen le plus fiable d’établir une ligne de base similaire. Toute modification du modèle dans Customer Journey Analytics s’applique rétroactivement à toutes les données historiques sans retraitement.
@@ -114,7 +112,7 @@ GA4 étant défini par défaut sur l’attribution pilotée par les données, al
 
 Lorsque les chiffres diffèrent plus que prévu, trois chemins d’audit sont disponibles :
 
-* **&#x200B;**&#x200B;: l’outil de validation intégré au produit Adobe confirme que les événements XDM se déclenchent correctement, atteignent Edge Network et sont écrits dans les jeux de données Platform. Utilisez cet outil pour vérifier votre implémentation avant de comparer les numéros de rapport.
-* **Prévisualisations des jeux de données** : dans l’interface utilisateur de Platform, vous pouvez prévisualiser les lignes brutes de n’importe quel jeu de données. Comparez-les à l’exportation DebugView ou BigQuery de GA4 pour vérifier la précision au niveau du champ.
-* **&#x200B;**&#x200B;: en cas d’incohérences persistantes et inexpliquées, votre équipe de compte Adobe peut organiser un audit formel de la mise en œuvre avec un consultant Adobe.
-* **Révision de l’ingestion** : si vous pensez que la différence provient de la manière dont les données GA ont été importées dans Platform plutôt que dans les définitions de rapports, consultez la configuration de l’ingestion dans [Migration des données depuis Google Analytics](/help/use-cases/third-party/ga/overview.md).
+* **Assurance** : l’outil de validation intégré au produit Adobe confirme que les événements XDM se déclenchent correctement, atteignent Edge Network et sont écrits dans les jeux de données Platform. Utilisez cet outil pour vérifier votre implémentation avant de comparer les numéros de rapport.
+* **Prévisualisations de jeux de données** : dans l’interface utilisateur de Platform, vous pouvez prévisualiser les lignes brutes de n’importe quel jeu de données. Comparez-les à l’exportation DebugView ou BigQuery de GA4 pour vérifier la précision au niveau du champ.
+* **Adobe Consulting** : en cas d’incohérences persistantes et inexpliquées, votre équipe de compte Adobe peut organiser un audit formel de l’implémentation avec un consultant Adobe.
+* **Révision de l’ingestion** : si vous pensez que la différence provient de la manière dont les données GA ont été importées dans Platform plutôt que dans les définitions de rapports, consultez la configuration de l’ingestion dans [Migrer les données depuis Google Analytics](/help/use-cases/third-party/ga/overview.md).
