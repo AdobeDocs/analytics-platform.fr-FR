@@ -5,7 +5,6 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
-hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -34,7 +33,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
+source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
 workflow-type: tm+mt
 source-wordcount: '11011'
 ht-degree: 86%
@@ -792,6 +791,8 @@ Pour un jeu de données d’événement dans une connexion basée sur un compte,
 
 ##### Activer le filtrage des lignes
 
+{{release-limited-testing-section}}
+
 Pour déterminer les événements ingérés dans Customer Journey Analytics, activez le filtrage de lignes. Seuls les événements correspondant à vos conditions sont ingérés. Tous les autres événements sont définitivement exclus et indisponibles pour la création de rapports, la segmentation ou l’analyse dans Customer Journey Analytics.
 
 * Vous pouvez créer jusqu’à 10 conditions.
@@ -826,7 +827,7 @@ Pour supprimer une condition :
 
 Pour combiner des conditions :
 
-* Chaque condition supplémentaire est jointe à la condition précédente avec un opérateur : **[!UICONTROL <span style="color: white; background-color: #1473e6;">ET</span>]** ou **[!UICONTROL <span style="color: white; background-color: #d83790;">OU</span>]**. Select l’opérateur avec lequel basculer entre les valeurs.
+* Chaque condition supplémentaire est jointe à la condition précédente avec un opérateur : **[!UICONTROL AND]** ou **[!UICONTROL OR]**. Select l’opérateur avec lequel basculer entre les valeurs.
 
 #### Jeu de données de profil
 
