@@ -80,7 +80,7 @@ Dans Analysis Workspace, la dimension **[!UICONTROL Canal marketing]** avec le m
 
 Les répartitions de GA4 correspondent à ces dimensions Customer Journey Analytics :
 
-* **Canal** : **[!UICONTROL Canal Marketing]**. Customer Journey Analytics ne comporte aucun regroupement de canaux intégré ; définissez-les comme un champ dérivé [](/help/data-views/derived-fields/derived-fields.md) à l’aide du modèle de fonction **[!UICONTROL Canaux marketing]** ou transférez des règles depuis Adobe Analytics lors de l’utilisation du connecteur source Analytics (voir [Utiliser des dimensions de canal marketing](/help/use-cases/aa-data/marketing-channels.md)).
+* **Canal** : **[!UICONTROL Canal Marketing]**. Customer Journey Analytics ne comporte aucun regroupement de canaux intégré ; définissez-les comme un champ dérivé [&#128279;](/help/data-views/derived-fields/derived-fields.md) à l’aide du modèle de fonction **[!UICONTROL Canaux marketing]** ou transférez des règles depuis Adobe Analytics lors de l’utilisation du connecteur source Analytics (voir [Utiliser des dimensions de canal marketing](/help/use-cases/aa-data/marketing-channels.md)).
 * **Source/medium et références** : **[!UICONTROL domaine référent]** et **[!UICONTROL type référent]**.
 * **Campaign** : les paramètres `utm_*` de GA4 ne sont pas collectés automatiquement. Chacun doit être mappé à un champ XDM lors de l’implémentation avant d’apparaître en tant que dimension. Si les valeurs de la campagne arrivent sous la forme d’un code de suivi, utilisez la dimension **[!UICONTROL Code de suivi]**.
 
