@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
+source-git-commit: 95fa3554038b5e0e9336b8685a19c8fb783a8058
 workflow-type: tm+mt
-source-wordcount: '11011'
-ht-degree: 86%
+source-wordcount: '11058'
+ht-degree: 85%
 ---
 # Créer ou modifier une connexion {#create-or-edit-a-connection}
 
@@ -728,27 +728,6 @@ Tous les jeux de données et types de jeux de données comportent des [paramètr
 
 #### Jeu de données d’événements {#event-dataset-settings}
 
-<!-- RIdM: Lengthy contextual help due to not yey allowed public facing docs. Modify when public facing docs are allowed. -->
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter"
->title="Activer le filtrage des lignes"
->abstract="Les filtres de ligne déterminent quels événements sont ingérés dans Customer Journey Analytics. Seuls les événements correspondant à vos règles d’inclusion sont ingérés. Tous les autres événements sont définitivement exclus et indisponibles pour la création de rapports, la segmentation ou l’analyse dans Customer Journey Analytics.<ul><li>Vous pouvez créer jusqu’à 10 filtres/</li><li> Les modifications apportées aux filtres s’appliquent uniquement aux nouvelles données ingérées après la modification et n’affectent pas rétroactivement les données précédemment ingérées ni ne déclenchent de renvoi historique.</li></ul>"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_field"
->title="Champ"
->abstract="Select un champ du jeu de données à utiliser pour la condition. Vous pouvez utiliser n’importe quel champ de n’importe quel type."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_operator"
->title="Condition"
->abstract="Sélectionnez un opérateur. L’opérateur est utilisé pour valider le champ sélectionné par rapport aux valeurs."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_values"
->title="Valeurs"
->abstract="Saisissez une ou plusieurs valeurs. La valeur de chaîne exacte est utilisée. Utilisez une virgule pour séparer les valeurs. Chaque valeur séparée par des virgules est considérée comme distincte et est incluse dans la condition."
 
 Les paramètres spécifiques d’un jeu de données d’événement dépendent du type de connexion.
 
@@ -791,43 +770,67 @@ Pour un jeu de données d’événement dans une connexion basée sur un compte,
 
 ##### Activer le filtrage des lignes
 
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter"
+>title="Activer le filtrage des lignes"
+>abstract="Les filtres de ligne déterminent quels événements sont ingérés dans Customer Journey Analytics. Seuls les événements correspondants sont ingérés ; tous les autres sont définitivement exclus et indisponibles pour la création de rapports, la segmentation ou l’analyse.<ul><li>Vous pouvez créer jusqu’à 10 filtres/</li><li> Les modifications apportées aux conditions s’appliquent uniquement aux nouvelles données et n’affectent pas rétroactivement les données précédemment ingérées ni ne déclenchent de renvoi historique.</li></ul>"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_field"
+>title="Champ"
+>abstract="Select un champ du jeu de données à utiliser pour la condition. Vous pouvez utiliser n’importe quel champ de n’importe quel type."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_operator"
+>title="Condition"
+>abstract="Sélectionnez un opérateur. L’opérateur est utilisé pour valider le champ sélectionné par rapport aux valeurs."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_values"
+>title="Valeurs"
+>abstract="Saisissez une ou plusieurs valeurs. La valeur de chaîne exacte est utilisée. Utilisez une virgule pour séparer les valeurs. Chaque valeur séparée par des virgules est considérée comme distincte et est incluse dans la condition."
+
+Le filtrage de lignes limite la quantité de données ingérées à partir d’un jeu de données d’événement, ce qui limite les données disponibles dans le conteneur d’événements Customer Journey Analytics pour la création de rapports et l’analyse. Envisagez le filtrage de lignes lorsque vous ne souhaitez pas que des données spécifiques d’un jeu de données d’événement soient disponibles dans Customer Journey Analytics.
+
 {{release-limited-testing-section}}
 
 Pour déterminer les événements ingérés dans Customer Journey Analytics, activez le filtrage de lignes. Seuls les événements correspondant à vos conditions sont ingérés. Tous les autres événements sont définitivement exclus et indisponibles pour la création de rapports, la segmentation ou l’analyse dans Customer Journey Analytics.
 
 * Vous pouvez créer jusqu’à 10 conditions.
-* Les modifications apportées aux conditions dans le filtrage de lignes s’appliquent uniquement aux nouvelles données ingérées après la modification et n’affectent pas rétroactivement les données précédemment ingérées ni ne déclenchent de renvoi historique.
+* Les modifications apportées aux conditions dans le filtrage de lignes s’appliquent uniquement aux nouvelles données ingérées après la modification et n’affectent pas les données précédentes ni ne déclenchent de renvoi historique.
 
 >[!CAUTION]
 >
 >Utilisez le filtrage des lignes avec précaution. Les lignes exclues lors de l’ingestion ne peuvent pas être récupérées en supprimant le filtre. La récupération des données historiques exclues nécessite un renvoi complet.
 >
 
+Pour activer le filtrage des lignes, sélectionnez **[!UICONTROL Activer le filtrage des lignes]**. Vous pouvez ensuite ajouter, modifier, combiner et supprimer des conditions.
+
+![Activer le filtrage des lignes](./assets/enable-row-filtering.png)
+
+* Pour ajouter une condition :
+
+  1. Select ![Ajouter un cercle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Ajouter une condition]**.
+  1. Fournissez des détails sur la condition.
+     1. Pour sélectionner un champ à partir des données d’événement, utilisez le menu déroulant **[!UICONTROL Champ]**. Tous les champs définis dans le schéma associé au jeu de données d’événement peuvent être sélectionnés.
+     1. Pour sélectionner un opérateur ou une opératrice, utilisez le menu déroulant **[!UICONTROL Opérateur]**. Vous pouvez choisir entre :
+        * **[!UICONTROL Est Égal À]**. Inclure les lignes où le champ sélectionné est égal à la valeur spécifiée.
+        * **[!UICONTROL Est égal à l’un des]**. Inclure les lignes où le champ sélectionné est égal à l’une des valeurs spécifiées.
+        * **[!UICONTROL Est différent de]**. Inclure les lignes où le champ sélectionné n’est pas égal à la valeur spécifiée.
+        * **[!UICONTROL N&#39;est égal à aucun(e)]**. Inclure les lignes où le champ sélectionné n’est égal à aucune des valeurs spécifiées.
+     1. Saisissez une ou plusieurs valeurs. Les valeurs de chaîne exactes sont utilisées. Utilisez une virgule (`,`) pour séparer les valeurs. Chaque valeur séparée par des virgules est considérée comme distincte et est incluse dans la condition. Une ![coche verte](/help/assets/icons/Checkmark.svg) indique une entrée valide.
+
+* Pour supprimer une condition :
+
+  * Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dans la condition.
+
+* Pour combiner des conditions :
+
+  * Chaque condition supplémentaire est jointe à la condition précédente avec un opérateur : **[!UICONTROL AND]** ou **[!UICONTROL OR]**. Select l’opérateur avec lequel basculer entre les valeurs.
+
 Une fois que vous avez enregistré votre connexion, le filtrage de lignes activé pour n’importe quel jeu de données d’événement est appliqué aux nouvelles lignes ingérées à partir de ce moment. Les lignes ingérées actuelles déjà présentes dans Customer Journey Analytics ne sont pas mises à jour.
 
 Les données historiques ingérées existantes ne sont pas automatiquement retraitées. Si les conditions de filtrage des lignes doivent être appliquées aux données historiques, un renvoi du jeu de données est requis. Pour l’instant, les renvois historiques nécessitent l’assistance de l’ingénierie, et les clients ne peuvent pas lancer directement les renvois historiques.
-
-
-![Activer le filtrage des lignes](./assets/enable-row-filtering.png)
-Pour ajouter une condition :
-
-1. Sélectionnez ![Ajouter un cercle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Ajouter une condition]**.
-1. Fournissez des détails sur la condition.
-   1. Pour sélectionner un champ à partir des données d’événement, utilisez le menu déroulant **[!UICONTROL Champ]**. Tous les champs définis dans le schéma associé au jeu de données d’événement peuvent être sélectionnés.
-   1. Pour sélectionner un opérateur ou une opératrice, utilisez le menu déroulant **[!UICONTROL Opérateur]**. Vous pouvez choisir entre :
-      * **[!UICONTROL Est Égal À]**. Inclure les lignes où le champ sélectionné est égal à la valeur spécifiée.
-      * **[!UICONTROL Est égal à l’un des]**. Inclure les lignes où le champ sélectionné est égal à l’une des valeurs spécifiées.
-      * **[!UICONTROL Est différent de]**. Inclure les lignes où le champ sélectionné n’est pas égal à la valeur spécifiée.
-      * **[!UICONTROL N&#39;est égal à aucun(e)]**. Inclure les lignes où le champ sélectionné n’est égal à aucune des valeurs spécifiées.
-   1. Saisissez une ou plusieurs valeurs. Les valeurs de chaîne exactes sont utilisées. Utilisez une virgule (`,`) pour séparer les valeurs. Chaque valeur séparée par des virgules est considérée comme distincte et est incluse dans la condition. Une ![coche verte](/help/assets/icons/Checkmark.svg) indique une entrée valide.
-
-Pour supprimer une condition :
-
-* Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dans la condition.
-
-Pour combiner des conditions :
-
-* Chaque condition supplémentaire est jointe à la condition précédente avec un opérateur : **[!UICONTROL AND]** ou **[!UICONTROL OR]**. Select l’opérateur avec lequel basculer entre les valeurs.
 
 #### Jeu de données de profil
 
@@ -998,7 +1001,7 @@ Pour afficher une carte des relations entre les jeux de données qui font partie
 
 ![Carte de la connexion](assets/connectionmap.png)
 
-Cette carte vous permet de mieux comprendre comment vous avez défini votre connexion. Ainsi que la manière dont vous avez configuré la relation entre vos jeux de données d’événement, de profil, de recherche et de résumé, à l’aide de conteneurs et d’identifiants.
+Cette carte vous aide à comprendre comment vous avez défini votre connexion. Ainsi que la manière dont vous avez configuré la relation entre vos jeux de données d’événement, de profil, de recherche et de résumé, à l’aide de conteneurs et d’identifiants.
 
 
 ## Utilisez des champs numériques comme clés et valeurs de recherche {#numeric}
