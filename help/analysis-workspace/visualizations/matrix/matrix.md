@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
+source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
-source-wordcount: '1727'
+source-wordcount: '1816'
 ht-degree: 1%
 ---
 
@@ -37,7 +37,7 @@ ht-degree: 1%
 
 La visualisation Matrice dans Analysis Workspace vous permet de visualiser la manière dont les éléments de dimension de deux dimensions se chevauchent ou se corrélent.
 
-Les éléments Dimension d’une dimension sont affichés sous forme de lignes (le long de l’axe Y), tandis que les éléments de dimension de l’autre dimension sont affichés sous forme de colonnes (le long de l’axe X). Chaque cellule qui se croise affiche les données de chevauchement ou de corrélation en fonction de la mesure choisie.
+Les éléments Dimension d’une dimension sont affichés sous forme de lignes (le long de l’axe Y), tandis que les éléments de dimension de l’autre dimension sont affichés sous forme de colonnes (le long de l’axe X). Chaque cellule qui se croise affiche des données de chevauchement ou de corrélation, en fonction de la mesure choisie.
 
 Par exemple, la visualisation de la matrice suivante montre le nombre de chevauchements d’événements pour les noms d’appareils par code de pays.
 
@@ -51,7 +51,7 @@ Par exemple, la visualisation de la matrice suivante montre le nombre de chevauc
 
 ## Principales fonctionnalités
 
-* **Comparer deux dimensions différentes** : découvrez comment les éléments d’une dimension se rapportent aux éléments d’une autre dimension.
+* **Comparer deux dimensions différentes** : découvrez comment les éléments de dimension d’une dimension se rapportent aux éléments de dimension d’une autre dimension.
 
 * **Comparer une dimension avec elle-même** : voir comment les éléments de dimension d’une même dimension sont liés les uns aux autres.
 
@@ -67,19 +67,19 @@ Par exemple, la visualisation de la matrice suivante montre le nombre de chevauc
 
 ### Chevauchement
 
-Choisissez [!UICONTROL **Nombre de chevauchements**] lorsque vous créez la visualisation de la matrice pour trouver l’endroit où les éléments de dimension se produisent ensemble.
+Choisissez [!UICONTROL **Nombre de chevauchements**] lorsque vous créez la visualisation de la matrice pour trouver l’endroit où les éléments de dimension se produisent ensemble dans le conteneur sélectionné.
 
 | Informations | Exemples | Configuration de la matrice |
 |---------|----------|---------|
-| Recherchez des motifs et des écarts dans deux dimensions. | <ul><li>Quelles campagnes ont de bons résultats dans certaines régions, mais pas dans d&#39;autres ?</li><li>Quels types de contenu sont les plus performants sur chaque type d’appareil ?</li></ul> | Par exemple, lors de la [configuration de la visualisation de la matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), vous pouvez utiliser les composants et valeurs suivants pour voir quelles campagnes fonctionnent bien dans certaines régions mais pas dans d’autres :<ul><li>[!UICONTROL **Type de matrice**] : [!UICONTROL **Nombre de chevauchements**]</li><li>[!UICONTROL **Dimension de ligne**] : _Campagne_</li><li>[!UICONTROL **Dimension de colonne**] : _Région_</li><li>[!UICONTROL **Mesure**] : _Commandes_</li><li>[!UICONTROL **Conteneur**] : [!UICONTROL **Session**]</li></ul><p>Chaque cellule affiche les commandes des sessions qui incluaient à la fois la campagne et la région. Comparez les cellules de la ligne d’une campagne pour identifier les zones où les performances de la campagne sont bonnes ou mauvaises.</p> |
 | Analysez les produits achetés ou consultés ensemble. | <ul><li>Quels produits sont achetés ensemble dans la même commande ?</li><li>Quelles paires de produits les mêmes personnes consultent-elles, ajoutent-elles à leur panier ou achètent-elles, quelle que soit la combinaison ?</li></ul> | Par exemple, lors de la [configuration de la visualisation de la matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), vous pouvez utiliser les composants et valeurs suivants pour voir quels produits sont achetés ensemble dans le même ordre :<ul><li>[!UICONTROL **Type de matrice**] : [!UICONTROL **Nombre de chevauchements**]</li><li>[!UICONTROL **Dimension de ligne**] : _Nom du produit_</li><li>[!UICONTROL **Dimension de colonne**] : _Nom du produit_</li><li>[!UICONTROL **Mesure**] : _Commandes_</li><li>[!UICONTROL **Conteneur**] : [!UICONTROL **Événement**]</li></ul><p>Chaque cellule affiche le nombre de commandes comprenant les deux produits.</p><p>Pour identifier les paires de produits avec lesquelles les mêmes personnes interagissent, utilisez _Personnes_ comme mesure et [!UICONTROL **Personne**] comme conteneur. Chaque cellule affiche le nombre de personnes qui ont eu les deux produits lors de l’un de leurs événements, par exemple en affichant un produit et en achetant l’autre.</p> |
-| Analysez le comportement cross-canal. | <ul><li>Combien de personnes sont issues de chaque combinaison de canaux marketing ?</li><li>Combien de personnes utilisent chaque combinaison d’appareils ou de sources de données, telles qu’un téléphone mobile et une tablette ?</li></ul> | Par exemple, lors de la [configuration de la visualisation de la matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), vous pouvez utiliser les composants et valeurs suivants pour voir combien de personnes sont issues de chaque combinaison de canaux marketing :<ul><li>[!UICONTROL **Type de matrice**] : [!UICONTROL **Nombre de chevauchements**]</li><li>[!UICONTROL **Dimension de ligne**] : _Canal marketing_</li><li>[!UICONTROL **Dimension de colonne**] : _Canal marketing_</li><li>[!UICONTROL **Mesure**] : _Personnes_</li><li>[!UICONTROL **Conteneur**] : [!UICONTROL **Personne**]</li></ul><p>Chaque cellule affiche le nombre de personnes issues des deux canaux marketing.</p> |
+| Analysez le comportement cross-canal. | <ul><li>Combien de personnes sont issues de chaque combinaison de canaux marketing ?</li><li>Combien de personnes utilisent chaque combinaison d’appareils ou de sources de données (téléphone mobile et tablette, par exemple) au cours d’une même session ?</li></ul> | Par exemple, lors de la [configuration de la visualisation de la matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), vous pouvez utiliser les composants et valeurs suivants pour voir combien de personnes sont issues de chaque combinaison de canaux marketing :<ul><li>[!UICONTROL **Type de matrice**] : [!UICONTROL **Nombre de chevauchements**]</li><li>[!UICONTROL **Dimension de ligne**] : _Canal marketing_</li><li>[!UICONTROL **Dimension de colonne**] : _Canal marketing_</li><li>[!UICONTROL **Mesure**] : _Personnes_</li><li>[!UICONTROL **Conteneur**] : [!UICONTROL **Personne**]</li></ul><p>Chaque cellule affiche le nombre de personnes issues des deux canaux marketing.</p><p>Vous pouvez utiliser les composants et valeurs suivants pour voir le nombre de personnes qui utilisent chaque combinaison d’appareils ou de sources de données (téléphone mobile et tablette, par exemple) au cours d’une même session :</p> <ul><li>[!UICONTROL **Type de matrice**] : [!UICONTROL **Nombre de chevauchements**]</li><li>[!UICONTROL **Dimension de ligne**] : _Appareil_</li><li>[!UICONTROL **Dimension de colonne**] : _Appareil_</li><li>[!UICONTROL **Mesure**] : _Personnes_</li><li>[!UICONTROL **Conteneur**] : [!UICONTROL **Session**]</li></ul> <p>Chaque cellule indique le nombre de personnes qui ont utilisé les deux appareils au cours de la même session.</p> |
+| Recherchez des motifs et des écarts dans deux dimensions. | <ul><li>Quelles campagnes ont de bons résultats dans certaines régions, mais pas dans d&#39;autres ?</li><li>Quels types de contenu sont les plus performants sur chaque type d’appareil ?</li></ul> | Par exemple, lors de la [configuration de la visualisation de la matrice](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), vous pouvez utiliser les composants et valeurs suivants pour voir quelles campagnes fonctionnent bien dans certaines régions mais pas dans d’autres :<ul><li>[!UICONTROL **Type de matrice**] : [!UICONTROL **Nombre de chevauchements**]</li><li>[!UICONTROL **Dimension de ligne**] : _Campagne_</li><li>[!UICONTROL **Dimension de colonne**] : _Région_</li><li>[!UICONTROL **Mesure**] : _Commandes_</li><li>[!UICONTROL **Conteneur**] : [!UICONTROL **Session**]</li></ul><p>Chaque cellule affiche les commandes des sessions qui incluaient à la fois la campagne et la région. Comparez les cellules de la ligne d’une campagne pour identifier les zones où les performances de la campagne sont bonnes ou mauvaises.</p> |
 
 {style="table-layout:auto"}
 
 ### Corrélation
 
-Choisissez [!UICONTROL **Force de corrélation**] lorsque vous créez la visualisation de la matrice pour trouver les éléments de dimension dont les tendances se déplacent ensemble ou dans des directions opposées.
+Choisissez [!UICONTROL **Force de corrélation**] lorsque vous créez la visualisation de la matrice pour trouver les éléments de dimension dont les tendances se déplacent ensemble ou dans des directions opposées. Vous pouvez cliquer avec le bouton droit sur n’importe quelle cellule de la visualisation pour [afficher les données de tendance](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#view-trend-data).
 
 | Informations | Exemples | Configuration de la matrice |
 |---------|----------|---------|
@@ -93,7 +93,7 @@ Choisissez [!UICONTROL **Force de corrélation**] lorsque vous créez la visuali
 
 ## Choisissez entre les visualisations Matrice, Tableau à structure libre, Venn ou Nuage de points
 
-La visualisation de la matrice présente des similitudes avec [l’utilisation de plusieurs colonnes de dimensions dans un tableau à structure libre](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md), la visualisation de Venn [&#128279;](/help/analysis-workspace/visualizations/scatterplot.md)3&rbrace; et la visualisation de dispersion [5&rbrace;. &#x200B;](/help/analysis-workspace/visualizations/venn.md)Chaque visualisation montre comment les composants sont liés les uns aux autres, mais ils diffèrent par les composants qu’ils utilisent et par la manière dont ils affichent les résultats.
+La visualisation de la matrice présente des similitudes avec [l’utilisation de plusieurs colonnes de dimensions dans un tableau à structure libre](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md), la visualisation de Venn [&#128279;](/help/analysis-workspace/visualizations/scatterplot.md)3&rbrace; et la visualisation de dispersion [5&rbrace;. &#x200B;](/help/analysis-workspace/visualizations/venn.md)Toutes ces visualisations montrent la manière dont les composants sont liés les uns aux autres, mais ils diffèrent par les composants qu’ils utilisent et par la manière dont ils affichent les résultats.
 
 ### Quand utiliser chaque visualisation
 
