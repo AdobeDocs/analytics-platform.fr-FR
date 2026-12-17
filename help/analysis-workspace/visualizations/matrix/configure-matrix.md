@@ -18,15 +18,15 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
+source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
-source-wordcount: '2073'
-ht-degree: 9%
+source-wordcount: '2077'
+ht-degree: 8%
 ---
 
 # Configuration d’une visualisation de matrice
 
-La visualisation Matrice est une grille de valeurs qui montre comment les éléments de dimension de deux dimensions se chevauchent ou se corrélent. Chaque cellule affiche l’intersection de l’élément de dimension de la ligne avec celui de l’élément de dimension de la colonne.
+La visualisation Matrice est une grille de valeurs qui montre comment les éléments de dimension de deux dimensions se chevauchent ou se corrélent. Chaque cellule affiche l’intersection d’un élément de dimension de ligne et d’un élément de dimension de colonne.
 
 ![Visualisation de la matrice](assets/matrix-overview.png)
 
@@ -54,7 +54,7 @@ Voir [Présentation de la matrice](/help/analysis-workspace/visualizations/matri
 
    | Champ | Fonction |
    |---------|----------|
-   | [!UICONTROL **Type de matrice**] | Indique si la visualisation de la matrice affiche le nombre de chevauchements ou la force de corrélation. Certains paramètres ne sont disponibles que pour un seul type.<ul><li>[!UICONTROL **Nombre de chevauchements**] : chaque cellule indique le chevauchement de l’élément de dimension de ligne et de l’élément de dimension de colonne, en tant que valeur de la mesure sélectionnée.</li><li>[!UICONTROL **Force de la corrélation**] : chaque cellule montre à quel point la mesure sélectionnée pour l’élément de dimension de ligne et l’élément de dimension de colonne évolue ensemble au fil du temps.</li></ul><p>Pour plus d&#39;informations, voir [Comprendre le nombre de chevauchements et l&#39;intensité de la corrélation](#understand-overlap-count-and-correlation-strength).</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
+   | [!UICONTROL **Type de matrice**] | Indique si la visualisation de la matrice affiche le nombre de chevauchements ou la force de corrélation. Certains paramètres ne sont disponibles que pour un seul type.<ul><li>[!UICONTROL **Nombre de chevauchements**] : chaque cellule indique le chevauchement de l’élément de dimension de ligne et de l’élément de dimension de colonne, en tant que valeur de la mesure sélectionnée.</li><li>[!UICONTROL **Force de la corrélation**] : chaque cellule montre la tendance au fil du temps de l’élément de dimension de ligne et de l’élément de dimension de colonne pour la mesure sélectionnée.</li></ul><p>Pour plus d&#39;informations, voir [Comprendre le nombre de chevauchements et l&#39;intensité de la corrélation](#understand-overlap-count-and-correlation-strength).</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
    | [!UICONTROL **Dimension de ligne**] | Dimension dont les éléments apparaissent sous forme de lignes dans la matrice. |
    | [!UICONTROL **Dimension de colonne**] | Dimension dont les éléments apparaissent sous forme de colonnes dans la matrice. <p>Si vous sélectionnez la même dimension pour les dimensions de ligne et de colonne, la visualisation de la matrice compare les éléments de dimension les uns aux autres. Par exemple, si les deux dimensions sont _Type d’appareil_, chaque cellule affiche le chevauchement ou la corrélation entre deux types d’appareils, tels que _Téléphone mobile_ et _Tablette_. Les valeurs au-dessus et au-dessous de la diagonale se reflètent.</p> |
    | [!UICONTROL **Mesure**] | Mesure affichée par chaque cellule pour la combinaison de son élément de dimension de ligne et de son élément de dimension de colonne.<ul><li>**Nombre de chevauchements :** la mesure est calculée pour les personnes, les sessions ou les événements (selon le conteneur) qui contenaient à la fois l’élément de dimension de ligne et l’élément de dimension de colonne. Avec le conteneur Personne ou Session , cela inclut tous les événements de ces personnes ou sessions, y compris les événements avec d’autres éléments de dimension. Pour comptabiliser les personnes ou les sessions elles-mêmes, choisissez _Personnes_ ou _Sessions_.</li><li>**Force de la corrélation :** La mesure affiche une tendance dans le temps pour chaque élément de dimension.</li></ul><p>Pour plus d&#39;informations, voir [Comprendre le nombre de chevauchements et l&#39;intensité de la corrélation](#understand-overlap-count-and-correlation-strength).</p> |
@@ -62,7 +62,7 @@ Voir [Présentation de la matrice](/help/analysis-workspace/visualizations/matri
 
 1. (Facultatif) Choisissez les éléments de dimension qui apparaissent sous forme de lignes ou de colonnes. Par défaut, la visualisation de la matrice affiche les éléments de dimension avec les valeurs les plus élevées pour la mesure sélectionnée. Pour afficher des éléments de dimension spécifiques à la place, ou uniquement les éléments de dimension correspondant à une recherche :
 
-   1. Select de l’icône **Filtrer** ![Filtrer](/help/assets/icons/Filter.svg) en regard des champs [!UICONTROL **Dimension de ligne**] ou [!UICONTROL **Dimension de colonne**]. L’icône s’affiche après avoir sélectionné une dimension. Elle n’est pas disponible pour les dimensions temporelles, telles que _Jour_ ou _Semaine_.
+   1. Select de l’icône **Filtrer** ![Filtrer](/help/assets/icons/Filter.svg) en regard du champ [!UICONTROL **Dimension de ligne**] ou du champ [!UICONTROL **Dimension de colonne**]. L’icône s’affiche après avoir sélectionné une dimension. Elle n’est pas disponible pour les dimensions temporelles, telles que _Jour_ ou _Semaine_.
 
    1. Dans la boîte de dialogue [!UICONTROL **Rechercher**], saisissez un mot ou une expression dans [!UICONTROL **Chercher un mot ou une expression**].
 
@@ -99,7 +99,7 @@ Voir [Présentation de la matrice](/help/analysis-workspace/visualizations/matri
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="Nombre de chevauchements par rapport à l’intensité de corrélation"
->abstract="<p>**Le nombre de chevauchements** est la valeur de la mesure sélectionnée pour les personnes, les sessions ou les événements (selon le conteneur) qui avaient à la fois l’élément de dimension de ligne et l’élément de dimension de colonne. Pour les personnes et les sessions, cela inclut tous leurs événements, et pas seulement les événements avec ces deux éléments de dimension.</p><p>**L’intensité de la corrélation** est une corrélation linéaire, de -1 à +1, de la proximité de la mesure pour les deux éléments de dimension qui se déplacent ensemble au fil du temps. Une valeur de +1 signifie qu’ils s’élèvent et baissent ensemble, 0 signifie qu’il n’y a aucune relation, et -1 signifie qu’ils se déplacent dans des directions opposées. L’intensité de corrélation est calculée séparément du chevauchement, de sorte que les éléments de dimension avec peu de chevauchement peuvent toujours avoir une forte corrélation.</p>"
+>abstract="<p>**Le nombre de chevauchements** est la valeur de la mesure sélectionnée pour les personnes, les sessions ou les événements (selon le conteneur) qui avaient à la fois l’élément de dimension de ligne et l’élément de dimension de colonne. Pour les personnes et les sessions, cela inclut tous leurs événements, et pas seulement les événements avec ces deux éléments de dimension.</p><p>**L’intensité de la corrélation** est une corrélation linéaire, de -1 à +1, de la proximité entre les deux éléments de dimension au fil du temps pour la mesure. Une valeur de +1 signifie qu’ils s’élèvent et baissent ensemble, 0 signifie qu’il n’y a aucune relation, et -1 signifie qu’ils se déplacent dans des directions opposées. L’intensité de corrélation est calculée séparément du chevauchement, de sorte que les éléments de dimension avec peu de chevauchement peuvent toujours avoir une forte corrélation.</p>"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -107,7 +107,7 @@ Lorsque vous [créez une visualisation de matrice](#build-a-matrix-visualization
 
 * [!UICONTROL **Nombre de chevauchements**] : indique le niveau de chevauchement de chaque élément de dimension de ligne avec chaque élément de dimension de colonne, dans le conteneur sélectionné. Chaque cellule affiche la valeur de la mesure sélectionnée pour les personnes, sessions ou événements (selon le conteneur) qui contenaient à la fois l’élément de dimension Ligne et l’élément de dimension Colonne. Avec le conteneur Personne ou Session , cela inclut tous les événements de ces personnes ou sessions, y compris les événements avec d’autres éléments de dimension. Pour modifier les personnes, sessions ou événements qui comptent comme chevauchements, modifiez le paramètre [!UICONTROL **Conteneur**]. Pour plus d’informations, voir [Création d’une visualisation de matrice](#build-a-matrix-visualization).
 
-* [!UICONTROL **Intensité de la corrélation**] : indique la proximité de la mesure sélectionnée pour chaque élément de dimension de ligne et chaque élément de dimension de colonne se déplace ensemble sur la période du panneau, sous la forme d’une corrélation linéaire de -1 à +1. Une valeur de +1 signifie que les deux éléments de dimension montent et descendent toujours ensemble, 0 signifie qu’il n’y a aucune relation, et -1 signifie qu’ils se déplacent toujours dans des directions opposées. La force de corrélation est calculée séparément du chevauchement, de sorte que les éléments de dimension avec peu de chevauchement peuvent toujours avoir une forte corrélation. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+* [!UICONTROL **Intensité de la corrélation**] : indique à quel point chaque élément de dimension de ligne et chaque élément de dimension de colonne se déplacent ensemble sur la période du panneau pour la mesure sélectionnée, sous la forme d’une corrélation linéaire de -1 à +1. Une valeur de +1 signifie que les deux éléments de dimension montent et descendent toujours ensemble, 0 signifie qu’il n’y a aucune relation, et -1 signifie qu’ils se déplacent toujours dans des directions opposées. La force de corrélation est calculée séparément du chevauchement, de sorte que les éléments de dimension avec peu de chevauchement peuvent toujours avoir une forte corrélation. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
   La corrélation est calculée à l’aide de la granularité temporelle sélectionnée dans le paramètre [!UICONTROL **Granularité de la corrélation**], ce qui peut affecter le résultat. Par exemple, les données quotidiennes fluctuent généralement plus que les données mensuelles. De ce fait, les deux mêmes éléments de dimension peuvent présenter une corrélation plus faible avec la granularité quotidienne et une corrélation plus forte avec la granularité mensuelle. Par défaut, la granularité est basée sur la période du panneau. La modification de la période peut donc également modifier l’intensité de la corrélation. Pour voir la corrélation avec une granularité différente, modifiez le paramètre [!UICONTROL **Granularité de la corrélation**]. Pour plus d&#39;informations, voir [Modifier les paramètres de la matrice](#edit-the-matrix-settings).
 
@@ -135,7 +135,7 @@ Après avoir créé une visualisation de la matrice, vous pouvez modifier ses pa
 
 Pour modifier les paramètres de la matrice :
 
-1. Dans une visualisation de matrice, sélectionnez ![Modifier](/help/assets/icons/Edit.svg) en regard du sous-titre en haut de la visualisation. Le sous-titre résume les paramètres actuels, tels que la mesure et les dimensions.
+1. Dans une visualisation de matrice, sélectionnez l’icône **Modifier** ![Modifier](/help/assets/icons/Edit.svg) en regard du sous-titre en haut de la visualisation. Le sous-titre résume les paramètres actuels, tels que la mesure et les dimensions.
 
 1. Modifiez l’un des paramètres décrits dans [Créer une visualisation de matrice](#build-a-matrix-visualization).
 
@@ -201,7 +201,7 @@ Pour créer un segment, procédez comme suit :
 
 1. Select [!UICONTROL **Créer un segment**].
 
-   Le Créateur de segments s’ouvre. Dans la section [!UICONTROL **Définition**], la définition de segment est créée en fonction de l’élément de dimension de ligne et de l’élément de dimension de colonne pour la cellule que vous avez sélectionnée.
+   Le créateur de segments s’ouvre. Dans la section [!UICONTROL **Définition**], la définition de segment est créée en fonction de l’élément de dimension de ligne et de l’élément de dimension de colonne pour la cellule que vous avez sélectionnée.
 
 1. Indiquez un titre pour le segment et apportez toute autre modification. Pour plus d’informations sur la création d’un segment, voir [Créateur de segments](/help/components/segments/seg-builder.md).
 
