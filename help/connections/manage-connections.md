@@ -6,6 +6,7 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -35,10 +36,10 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
 workflow-type: tm+mt
-source-wordcount: '7127'
-ht-degree: 86%
+source-wordcount: '7300'
+ht-degree: 83%
 ---
 # Gérer des connexions {#manage-connections}
 
@@ -469,22 +470,22 @@ Lorsqu’une ligne de jeu de données est sélectionnée dans le tableau des jeu
 
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_coreportablebpp"
+>id="connections_b2b_coreportablebusinessperson profiles"
 >title="Principales lignes de profil professionnel pour le reporting"
 >abstract="Nombre total de lignes de profil professionnel pour le reporting disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de lignes disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024."
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_historicalreportablebpp"
+>id="connections_b2b_historicalreportablebusinessperson profiles"
 >title="Lignes de profil professionnel historiques pour le reporting"
 >abstract="Nombre total de lignes de profil professionnel pour le reporting disponibles sur une période de plus de 13 mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent. Par exemple, le 1er février 2024, le nombre affiche le nombre total de lignes disponibles avec une date et heure d’événement antérieur à janvier 2023."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_corereportablebpp"
+>id="connections_breakdown_b2b_corereportablebusinessperson profiles"
 >title="Principales lignes de profil professionnel pour le reporting"
 >abstract="Les principales lignes de profil professionnel pour le reporting sont des valeurs instantanées et non des totaux agrégés. Ces valeurs sont mises à jour de manière dynamique en fonction du dernier mois de la période sélectionnée. Les valeurs reflètent l’instantané du mois sélectionné."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_historicalreportablebpp"
+>id="connections_breakdown_b2b_historicalreportablebusinessperson profiles"
 >title="Lignes de profil professionnel historiques pour le reporting"
 >abstract="Les lignes historiques de profil professionnel pour le reporting sont des valeurs instantanées et non des totaux agrégés. Ces valeurs sont mises à jour de manière dynamique en fonction du dernier mois de la période sélectionnée. Les valeurs reflètent l’instantané du mois sélectionné."
 
@@ -512,26 +513,25 @@ Cette interface vous aide à déterminer si votre utilisation de Customer Journe
 
 Pour chaque module auquel vous avez droit, une section réductible est disponible avec des détails d’utilisation.
 
-### Utilisation de CJA
+### Utilisation de Customer Journey Analytics
 
-L’interface **[!UICONTROL Utilisation de CJA]** utilise les mesures suivantes :
+
+L’interface **[!UICONTROL Utilisation de Customer Journey Analytics]** utilise les mesures suivantes :
 
 | Nom de la mesure | Description |
 |---|---|
-| **Lignes d’historique à déclarer** | Nombre de lignes pour la période au-delà de 13 mois. |
-| **Lignes principales à inclure dans un rapport** | Nombre de lignes au cours des 13 derniers mois. |
+| **Lignes de données de base à signaler** | Nombre de lignes au cours des 13 derniers mois. |
+| **Capacité de données étendue des lignes** | Nombre de lignes disponibles sur une période de plus de 13 mois. |
+| **Lignes ingérées** | Nombre de lignes ingérées sur une période spécifique. |
 | **Volume de données principal** | Quantité totale de données stockées sur le disque. |
 | **Taille moyenne des lignes** | Quantité moyenne de stockage consommée pour chaque ligne de données ingérées et stockées. |
-| **Lignes ingérées** | Nombre de lignes ingérées pour la période spécifique. |
-| **Lignes à déclarer** | Nombre de lignes de données que vous avez dans le cadre de la connexion pour la période spécifique. |
-| **Lignes cumulées** | Nombre de lignes ingérées jusqu’au mois spécifique. |
 
 >[!NOTE]
 >
 >Les données sont collectées à partir de juillet 2024 pour les enregistrements principaux, historiques et totaux. Contactez votre gestionnaire de compte pour obtenir des données historiques antérieures.
 >
 
-L’interface **[!UICONTROL Utilisation de CJA]** se compose de deux panneaux :
+L’interface **[!UICONTROL Utilisation de Customer Journey Analytics]** se compose de deux panneaux :
 
 * Le panneau **[!UICONTROL Mesures d’utilisation des clés]** qui affiche :
 
@@ -608,8 +608,8 @@ L’interface **[!UICONTROL Utilisation de Content Analytics]** se compose de de
 
   * Deux visualisations de synthèse qui affichent les modifications totales et en pourcentage par rapport au mois précédent pour :
 
-    * **[!UICONTROL Lignes Core Analytics À Signaler]**. Nombre total de lignes spécifiques à Content Analytics disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de lignes disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024.
-    * **Lignes Content Analytics mensuelles**. Cette option effectue le suivi du nombre de lignes Content Analytics disponibles pour la création de rapports. Les lignes sur lesquelles effectuer des rapports sont les lignes ingérées moins les lignes ignorées et supprimées lors de l’ingestion. Les lignes sur lesquelles effectuer des rapports servent de mesure clé pour la facturation et l’utilisation des données.
+    * **[!UICONTROL Lignes à signaler principales Analytics]**. Nombre total de lignes spécifiques à Content Analytics disponibles au cours des 13 derniers mois pour le mois en cours, avec un pourcentage de variation par rapport au mois précédent.  Par exemple, le 1er février 2024, le nombre affiche le nombre total de lignes disponibles avec une date et heure d’événement de janvier 2023 à janvier 2024.
+    * **[!UICONTROL Lignes Content Analytics mensuelles]**. Cette option effectue le suivi du nombre de lignes Content Analytics disponibles pour la création de rapports. Les lignes sur lesquelles effectuer des rapports sont les lignes ingérées moins les lignes ignorées et supprimées lors de l’ingestion. Les lignes sur lesquelles effectuer des rapports servent de mesure clé pour la facturation et l’utilisation des données.
 
   * Visualisation sous forme de barres verticales empilées qui affiche les **[!UICONTROL lignes principales à signaler de Content Analytics]** au cours des 13 derniers mois.
 
@@ -645,35 +645,39 @@ L’interface **[!UICONTROL Utilisation de Content Analytics]** se compose de de
   +++
 
 
-### Utilisation de CJA B2B Edition
+### Utilisation de Customer Journey Analytics B2B Edition
 
-L’interface **[!UICONTROL Utilisation du B2B edition CJA]** utilise les mesures suivantes :
+L’interface **[!UICONTROL Utilisation du B2B edition Customer Journey Analytics]** utilise les mesures suivantes :
 
 | Nom de la mesure | Description |
 |---|---|
-| **BPP à déclaration obligatoire principale** | Nombre total de lignes à déclarer de profil professionnel disponibles au cours des 13 derniers mois pour le mois en cours, avec une variation en pourcentage par rapport au mois précédent.  Par exemple, au 1er février 2024, ce nombre indique le nombre total de lignes disponibles dont la date et l’heure d’événement sont comprises entre janvier 2023 et janvier 2024. |
-| **BPP historique à signaler** | Nombre total de lignes à déclarer de profil professionnel disponibles sur une période de plus de 13 mois pour le mois en cours, avec une variation en pourcentage par rapport au mois précédent. Par exemple, au 1er février 2024, ce nombre indique le nombre total de lignes disponibles dont la date et l’heure d’événement sont antérieures à janvier 2023. |
+| **Principaux profils professionnels à présenter** | Nombre total de lignes à déclarer de profil professionnel disponibles au cours des 13 derniers mois pour le mois en cours, avec une variation en pourcentage par rapport au mois précédent.  Par exemple, au 1er février 2024, ce nombre indique le nombre total de lignes disponibles dont la date et l’heure d’événement sont comprises entre janvier 2023 et janvier 2024. |
+| **Profils professionnels à déclaration historique** | Nombre total de lignes à déclarer de profil professionnel disponibles sur une période de plus de 13 mois pour le mois en cours, avec une variation en pourcentage par rapport au mois précédent. Par exemple, au 1er février 2024, ce nombre indique le nombre total de lignes disponibles dont la date et l’heure d’événement sont antérieures à janvier 2023. |
+
+>[!IMPORTANT]
+>
+>Les numéros de profils professionnels signalés sont la somme des profils professionnels pour chaque connexion. les profils professionnels ne sont pas dédupliqués sur les connexions, mais s’ajoutent.
 
 >[!NOTE]
 >
 >Les données sont collectées à partir de juillet 2024 pour les enregistrements principaux, historiques et totaux. Contactez votre gestionnaire de compte pour obtenir des données historiques antérieures.
 >
 
-L’interface **[!UICONTROL Utilisation du B2B edition CJA]** se compose d’un panneau qui affiche des sous-panneaux pour :
+L’interface **[!UICONTROL Utilisation du B2B edition Customer Journey Analytics]** se compose d’un panneau qui affiche des sous-panneaux pour :
 
-+++ BPP à déclaration obligatoire principale.
++++ Principaux profils professionnels à déclaration obligatoire.
 
-Le sous-panneau **[!UICONTROL BPP à déclaration obligatoire de base]** mesure le nombre total d’enregistrements mensuels de profil professionnel à déclaration obligatoire de base ajoutés au système chaque mois, fournissant insight dans la croissance des données et les taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
+Le sous-panneau **[!UICONTROL Profils principaux d’hommes d’affaires à signaler]** mesure le nombre total d’enregistrements mensuels principaux de profils d’hommes d’affaires à signaler ajoutés au système chaque mois, fournissant ainsi insight sur la croissance des données et les taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
 
-Vous pouvez pointer sur les points de données dans la visualisation pour afficher une fenêtre contextuelle avec plus de détails qui s’applique à la fois aux **[!UICONTROL BPP à déclaration obligatoire principaux]** et aux **[!UICONTROL BPP à déclaration historique]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
+Vous pouvez pointer sur des points de données dans la visualisation pour afficher une fenêtre contextuelle avec plus de détails qui s’applique à la fois aux **[!UICONTROL profils principaux d’hommes d’affaires à déclarer]** et aux **[!UICONTROL profils historiques d’hommes d’affaires à déclarer]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
 
 +++
 
-+++ Historique BPP à déclarer.
++++ Historique des profils professionnels à signaler.
 
-Le sous-panneau **[!UICONTROL Historique à signaler]** mesure le nombre total d’enregistrements mensuels historiques à signaler du profil professionnel ajoutés au système chaque mois, fournissant ainsi insight sur la croissance des données et les taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
+Le sous-panneau **[!UICONTROL Profils professionnels historiques à signaler]** mesure le nombre total d’enregistrements mensuels de profils professionnels historiques à signaler ajoutés au système chaque mois, fournissant ainsi insight sur la croissance des données et les taux d’ingestion. Le sous-panneau fournit un résumé du nombre total de lignes ingérées de ce mois et de la modification par rapport au mois précédent.
 
-Vous pouvez pointer sur les points de données dans la visualisation pour afficher une fenêtre contextuelle avec plus de détails qui s’applique à la fois aux **[!UICONTROL BPP à déclaration obligatoire principaux]** et aux **[!UICONTROL BPP à déclaration historique]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
+Vous pouvez pointer sur des points de données dans la visualisation pour afficher une fenêtre contextuelle avec plus de détails qui s’applique à la fois aux **[!UICONTROL profils principaux d’hommes d’affaires à déclarer]** et aux **[!UICONTROL profils historiques d’hommes d’affaires à déclarer]**. Utilisez ![Calendrier](/help/assets/icons/Calendar.svg) pour sélectionner la période.
 
 +++
 
@@ -688,7 +692,6 @@ Pour les mois précédant septembre 2024, les données ont été collectées au
   | Options **[!UICONTROL Afficher par]** | Options **[!UICONTROL Répartir par]** |
   |---|---|
   | **[!UICONTROL Connexion]** | **[!UICONTROL -]** et **[!UICONTROL jeu de données]** |
-  | **[!UICONTROL Jeu de données]** | **[!UICONTROL -]** |
   | **[!UICONTROL Sandbox]** | **[!UICONTROL Connexion]** |
   | **[!UICONTROL Étiquette]** | **[!UICONTROL Connexion]** |
 
@@ -696,6 +699,24 @@ Vous pouvez sélectionner le mois pour lequel vous souhaitez obtenir la réparti
 
 +++
 
+
+#### Signaler les profils d’hommes d’affaires pour une connexion
+
+Grâce à un rapport simple, vous pouvez obtenir un profil professionnel approximatif pour une connexion unique dans Analysis Workspace.
+
+1. Utilisez une vue de données contenant tous les événements d’une seule connexion sans appliquer de filtres d’événement.
+1. Créez un tableau à structure libre.
+   1. Utilisez la dimension **[!UICONTROL Mois]**.
+   1. Utilisez la mesure **[!UICONTROL Personnes]**.
+   1. Appliquez une segmentation par jeu de données pour afficher les profils professionnels par jeu de données.
+
+
+   ![Projet Workspace pour créer des rapports sur les profils professionnels sur une seule connexion](assets/report-bpp-connection.png)
+
+La mesure mensuelle **[!UICONTROL Personnes]** correspond aux profils professionnels pour les raisons suivantes :
+
+* Dans une connexion basée sur un compte, lorsque les données sont ingérées, un identifiant unique est créé pour chaque paire compte + personne trouvée dans le jeu de données d’événement. Cette paire compte + personne est utilisée comme identifiant de personne pour la mesure Personnes . Si un ID de personne est lié à deux comptes différents, il est traité comme deux personnes.
+* Analysis Workspace génère des rapports uniquement sur le nombre d’événements et la facturation Adobe ne regarde que les jeux de données d’événement.
 
 ### Utilisation du streaming multimédia
 
